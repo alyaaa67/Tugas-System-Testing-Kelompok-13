@@ -1,0 +1,25 @@
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.token
+*.pem
+*.key
+
+# Personal identity - NEVER publish
+identitas.txt
+identitas.xlsx
+identitas.csv
+
+# Temporary files
+.DS_Store
+Thumbs.db
+*.log
+
+# Raw HAR files
+**/HAR_RAW/
+**/*_raw.har
+
+# Local Katalon temporary files
+**/.cache/
