@@ -1,0 +1,267 @@
+{
+  "info": {
+    "_postman_id": "fb39ead2-4891-47dd-a1f0-3b08febf6c6c",
+    "name": "TSI-K13-ARA-API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60813353",
+    "_collection_link": "https://go.postman.co/collection/60813353-fb39ead2-4891-47dd-a1f0-3b08febf6c6c?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "ARA-API-01 Get album valid",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"ID dan URI sesuai\", () => {",
+              "    pm.expect(body.id).to.eql(pm.collectionVariables.get(\"albumId\"));",
+              "    pm.expect(body.uri).to.eql(\"spotify:album:\" + body.id);",
+              "});",
+              "pm.test(\"Punya nama, artist, images, dan tracks\", () => {",
+              "    pm.expect(body.name).to.be.a(\"string\").and.not.empty;",
+              "    pm.expect(body.artists).to.be.an(\"array\").that.is.not.empty;",
+              "    pm.expect(body.images).to.be.an(\"array\").that.is.not.empty;",
+              "    pm.expect(body.tracks.items).to.be.an(\"array\");",
+              "    pm.expect(body.total_tracks).to.eql(body.tracks.total);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/albums/{{albumId}}?market={{market}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "albums",
+            "{{albumId}}"
+          ],
+          "query": [
+            {
+              "key": "market",
+              "value": "{{market}}"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ARA-API-02 Get album tracks pagination",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"Paginasi limit dan offset sesuai\", () => {",
+              "    pm.expect(body.limit).to.eql(5);",
+              "    pm.expect(body.offset).to.eql(5);",
+              "    pm.expect(body.items).to.be.an(\"array\").with.lengthOf(5);",
+              "    pm.expect(body.total).to.eql(12);",
+              "    pm.expect(body.previous).to.not.be.null;",
+              "    pm.expect(body.next).to.not.be.null;",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/albums/{{albumId}}/tracks?market={{market}}&limit=5&offset=5",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "albums",
+            "{{albumId}}",
+            "tracks"
+          ],
+          "query": [
+            {
+              "key": "market",
+              "value": "{{market}}"
+            },
+            {
+              "key": "limit",
+              "value": "5"
+            },
+            {
+              "key": "offset",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ARA-API-03 Get album different market",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"Response album market ES valid\", () => {",
+              "    pm.expect(body.id).to.eql(pm.collectionVariables.get(\"albumId\"));",
+              "    pm.expect(body.href).to.include(\"market=ES\");",
+              "    pm.expect(body.is_playable).to.be.a(\"boolean\");",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/albums/{{albumId}}?market=ES",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "albums",
+            "{{albumId}}"
+          ],
+          "query": [
+            {
+              "key": "market",
+              "value": "ES"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ARA-API-04 Get album invalid ID",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status error 400 atau 404 untuk ID tidak valid\", () => {",
+              "    pm.expect(pm.response.code).to.be.oneOf([400, 404]);",
+              "});",
+              "const body = pm.response.json();",
+              "pm.test(\"Memiliki objek error\", () => {",
+              "    pm.expect(body).to.have.property(\"error\");",
+              "    pm.expect(body.error.message).to.be.a(\"string\").and.not.empty;",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/albums/invalidAlbumId123?market={{market}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "albums",
+            "invalidAlbumId123"
+          ],
+          "query": [
+            {
+              "key": "market",
+              "value": "{{market}}"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ARA-API-05 Get album without token",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 401 Unauthorized tanpa token\", () => {",
+              "    pm.response.to.have.status(401);",
+              "});",
+              "const body = pm.response.json();",
+              "pm.test(\"Pesan error 401 sesuai\", () => {",
+              "    pm.expect(body.error.status).to.eql(401);",
+              "    pm.expect(body.error.message).to.be.a(\"string\").and.not.empty;",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/albums/{{albumId}}?market={{market}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "albums",
+            "{{albumId}}"
+          ],
+          "query": [
+            {
+              "key": "market",
+              "value": "{{market}}"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": ""
+    },
+    {
+      "key": "market",
+      "value": ""
+    },
+    {
+      "key": "albumId",
+      "value": ""
+    },
+    {
+      "key": "token",
+      "value": ""
+    }
+  ]
+}
