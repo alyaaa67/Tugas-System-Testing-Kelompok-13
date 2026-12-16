@@ -1,0 +1,4 @@
+baseUrl=https://api.spotify.com/v1
+market=ID
+albumId=0TMmGHybMKtsjBBEmwXHkF
+token=
