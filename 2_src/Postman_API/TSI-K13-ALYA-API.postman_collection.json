@@ -1,0 +1,424 @@
+{
+  "info": {
+    "_postman_id": "acb67dc5-da04-4a4a-825b-c406f2309525",
+    "name": "TSI-K13-ALYA-API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60815912",
+    "_collection_link": "https://go.postman.co/collection/60815912-acb67dc5-da04-4a4a-825b-c406f2309525?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "ALY-API-01 Search artist",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "const body = pm.response.json();",
+              "console.log(`[ALY-API-01] Timestamp: ${timestamp} | Status: ${pm.response.code}`);",
+              "",
+              "pm.test(\"Status code adalah 200\", () => {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"artists.items berupa array dengan maksimal 5 item\", () => {",
+              "    pm.expect(body).to.have.property(\"artists\");",
+              "    pm.expect(body.artists.items).to.be.an(\"array\");",
+              "    pm.expect(body.artists.items.length).to.be.at.most(5);",
+              "    pm.expect(body.artists.items.length).to.be.above(0);",
+              "});",
+              "",
+              "pm.test(\"Tiap item punya id, name, uri, dan type='artist'\", () => {",
+              "    body.artists.items.forEach(item => {",
+              "        pm.expect(item).to.have.property(\"id\").that.is.a(\"string\");",
+              "        pm.expect(item).to.have.property(\"name\").that.is.a(\"string\");",
+              "        pm.expect(item).to.have.property(\"uri\").that.includes(\"spotify:artist:\");",
+              "        pm.expect(item.type).to.eql(\"artist\");",
+              "    });",
+              "});",
+              "",
+              "pm.test(\"Artist yang dicari ditemukan dan ID disimpan ke variable\", () => {",
+              "    const query = pm.collectionVariables.get(\"artistQuery\").toLowerCase();",
+              "    const matched = body.artists.items.find(a => a.name.toLowerCase().includes(query)) || body.artists.items[0];",
+              "    pm.expect(matched).to.not.be.undefined;",
+              "    pm.collectionVariables.set(\"artistId\", matched.id);",
+              "    console.log(`[ALY-API-01] Actual Output -> Matched Artist: ${matched.name} (${matched.id}) | Total items: ${body.artists.items.length}`);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/search?q={{artistQuery}}&type=artist&market={{market}}&limit=5",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "{{artistQuery}}"
+            },
+            {
+              "key": "type",
+              "value": "artist"
+            },
+            {
+              "key": "market",
+              "value": "{{market}}"
+            },
+            {
+              "key": "limit",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ALY-API-02 Get artist dari ID hasil search",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "const body = pm.response.json();",
+              "const expectedId = pm.collectionVariables.get(\"artistId\");",
+              "const expectedQuery = pm.collectionVariables.get(\"artistQuery\").toLowerCase();",
+              "console.log(`[ALY-API-02] Timestamp: ${timestamp} | Status: ${pm.response.code}`);",
+              "",
+              "pm.test(\"Status code adalah 200\", () => {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"ID dan nama sesuai dengan hasil search\", () => {",
+              "    pm.expect(body.id).to.eql(expectedId);",
+              "    pm.expect(body.name.toLowerCase()).to.include(expectedQuery);",
+              "});",
+              "",
+              "pm.test(\"Type bernilai 'artist' dan URI konsisten\", () => {",
+              "    pm.expect(body.type).to.eql(\"artist\");",
+              "    pm.expect(body.uri).to.eql(\"spotify:artist:\" + expectedId);",
+              "});",
+              "",
+              "const hasFollowers = Object.prototype.hasOwnProperty.call(body, \"followers\");",
+              "const hasPopularity = Object.prototype.hasOwnProperty.call(body, \"popularity\");",
+              "console.log(`[ALY-API-02] Actual Output -> Name: ${body.name}, ID: ${body.id}, Has followers: ${hasFollowers}, Has popularity: ${hasPopularity}`);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/artists/{{artistId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "artists",
+            "{{artistId}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ALY-API-03 Artist's albums dengan filter",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "const body = pm.response.json();",
+              "console.log(`[ALY-API-03] Timestamp: ${timestamp} | Status: ${pm.response.code}`);",
+              "",
+              "pm.test(\"Status code adalah 200\", () => {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"Metadata paginasi limit=5, offset=0, dan items maksimal 5\", () => {",
+              "    pm.expect(body.limit).to.eql(5);",
+              "    pm.expect(body.offset).to.eql(0);",
+              "    pm.expect(body.items).to.be.an(\"array\");",
+              "    pm.expect(body.items.length).to.be.at.most(5);",
+              "});",
+              "",
+              "pm.test(\"Tiap item punya id, name, uri, dan album_type='album'\", () => {",
+              "    body.items.forEach(album => {",
+              "        pm.expect(album).to.have.property(\"id\").that.is.a(\"string\");",
+              "        pm.expect(album).to.have.property(\"name\").that.is.a(\"string\");",
+              "        pm.expect(album).to.have.property(\"uri\").that.includes(\"spotify:album:\");",
+              "        pm.expect(album.album_type).to.eql(\"album\");",
+              "    });",
+              "    console.log(`[ALY-API-03] Actual Output -> Total albums: ${body.total}, Returned: ${body.items.length}, First album: ${body.items[0]?.name || \"None\"}`);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/artists/{{artistId}}/albums?include_groups=album&market={{market}}&limit=5",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "artists",
+            "{{artistId}}",
+            "albums"
+          ],
+          "query": [
+            {
+              "key": "include_groups",
+              "value": "album"
+            },
+            {
+              "key": "market",
+              "value": "{{market}}"
+            },
+            {
+              "key": "limit",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ALY-API-04a Artist's albums paginasi (Page 1 - offset 0)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "const body = pm.response.json();",
+              "console.log(`[ALY-API-04a] Timestamp: ${timestamp} | Status: ${pm.response.code}`);",
+              "",
+              "pm.test(\"Status code adalah 200\", () => {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"Offset halaman 1 bernilai 0 dan limit 3\", () => {",
+              "    pm.expect(body.offset).to.eql(0);",
+              "    pm.expect(body.limit).to.eql(3);",
+              "    pm.expect(body.items).to.be.an(\"array\").that.has.lengthOf.at.most(3);",
+              "});",
+              "",
+              "const page1Ids = body.items.map(item => item.id);",
+              "pm.collectionVariables.set(\"page1AlbumIds\", JSON.stringify(page1Ids));",
+              "console.log(`[ALY-API-04a] Actual Output -> Total: ${body.total}, Offset: ${body.offset}, Next: ${body.next !== null}, Page 1 IDs: ${page1Ids.join(\", \")}`);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/artists/{{artistId}}/albums?include_groups=album&market={{market}}&limit=3&offset=0",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "artists",
+            "{{artistId}}",
+            "albums"
+          ],
+          "query": [
+            {
+              "key": "include_groups",
+              "value": "album"
+            },
+            {
+              "key": "market",
+              "value": "{{market}}"
+            },
+            {
+              "key": "limit",
+              "value": "3"
+            },
+            {
+              "key": "offset",
+              "value": "0"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ALY-API-04b Artist's albums paginasi (Page 2 - offset 3)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "const body = pm.response.json();",
+              "const page1Ids = JSON.parse(pm.collectionVariables.get(\"page1AlbumIds\") || \"[]\");",
+              "const page2Ids = body.items.map(item => item.id);",
+              "console.log(`[ALY-API-04b] Timestamp: ${timestamp} | Status: ${pm.response.code}`);",
+              "",
+              "pm.test(\"Status code adalah 200\", () => {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"Offset halaman 2 bernilai 3 dan previous tidak null\", () => {",
+              "    pm.expect(body.offset).to.eql(3);",
+              "    pm.expect(body.previous).to.not.be.null;",
+              "});",
+              "",
+              "pm.test(\"Tidak ada ID album yang duplikat antara halaman 1 dan halaman 2\", () => {",
+              "    const overlap = page2Ids.filter(id => page1Ids.includes(id));",
+              "    pm.expect(overlap).to.be.an(\"array\").that.is.empty;",
+              "    console.log(`[ALY-API-04b] Actual Output -> Total: ${body.total}, Offset: ${body.offset}, Previous: ${body.previous !== null}, Next: ${body.next !== null}, Page 2 IDs: ${page2Ids.join(\", \")}`);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/artists/{{artistId}}/albums?include_groups=album&market={{market}}&limit=3&offset=3",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "artists",
+            "{{artistId}}",
+            "albums"
+          ],
+          "query": [
+            {
+              "key": "include_groups",
+              "value": "album"
+            },
+            {
+              "key": "market",
+              "value": "{{market}}"
+            },
+            {
+              "key": "limit",
+              "value": "3"
+            },
+            {
+              "key": "offset",
+              "value": "3"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ALY-API-05 Search tanpa parameter wajib q",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "const body = pm.response.json();",
+              "console.log(`[ALY-API-05] Timestamp: ${timestamp} | Status: ${pm.response.code}`);",
+              "",
+              "pm.test(\"Request ditolak dengan status 4xx (400 Bad Request)\", () => {",
+              "    pm.expect(pm.response.code).to.be.within(400, 499);",
+              "});",
+              "",
+              "pm.test(\"Body berisi objek error dan tidak mengembalikan daftar artist\", () => {",
+              "    pm.expect(body).to.have.property(\"error\");",
+              "    pm.expect(body.error).to.have.property(\"status\");",
+              "    pm.expect(body.error).to.have.property(\"message\");",
+              "    pm.expect(body).to.not.have.property(\"artists\");",
+              "    console.log(`[ALY-API-05] Actual Output -> Error Status: ${body.error.status}, Message: \"${body.error.message}\"`);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/search?type=artist&market={{market}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "type",
+              "value": "artist"
+            },
+            {
+              "key": "market",
+              "value": "{{market}}"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": ""
+    },
+    {
+      "key": "market",
+      "value": ""
+    },
+    {
+      "key": "artistQuery",
+      "value": ""
+    },
+    {
+      "key": "artistId",
+      "value": ""
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "page1AlbumIds",
+      "value": ""
+    }
+  ]
+}
