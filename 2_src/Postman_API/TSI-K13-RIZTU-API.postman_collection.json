@@ -1,0 +1,736 @@
+{
+  "info": {
+    "_postman_id": "c3b5678b-91ae-46a0-ae8b-ecbd4b594547",
+    "name": "TSI-K13-RIZTU-API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60805022",
+    "_collection_link": "https://go.postman.co/collection/60805022-c3b5678b-91ae-46a0-ae8b-ecbd4b594547?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "RIZ-API-01 Search track valid",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "let body = {};",
+              "",
+              "try {",
+              "    body = pm.response.json();",
+              "} catch (e) {",
+              "    body = {};",
+              "}",
+              "",
+              "pm.test(\"Status code adalah 200 OK\", () => {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"Struktur tracks.items valid dan tidak kosong\", () => {",
+              "    pm.expect(body).to.have.property(\"tracks\");",
+              "    pm.expect(body.tracks.items).to.be.an(\"array\").that.is.not.empty;",
+              "});",
+              "",
+              "pm.test(\"Item pertama memiliki field utama yang valid\", () => {",
+              "    const items = body.tracks && body.tracks.items ? body.tracks.items : [];",
+              "    pm.expect(items.length).to.be.above(0);",
+              "",
+              "    const first = items[0];",
+              "    pm.expect(first.id).to.be.a(\"string\").and.not.be.empty;",
+              "    pm.expect(first.name).to.be.a(\"string\").and.not.be.empty;",
+              "    pm.expect(first.artists).to.be.an(\"array\").that.is.not.empty;",
+              "    pm.expect(first.album).to.be.an(\"object\");",
+              "    pm.expect(first.uri).to.match(/^spotify:track:[A-Za-z0-9]+$/);",
+              "    pm.expect(first.type).to.eql(\"track\");",
+              "});",
+              "",
+              "if (pm.response.code === 200 && body.tracks && Array.isArray(body.tracks.items) && body.tracks.items.length > 0) {",
+              "    pm.collectionVariables.set(\"trackId\", body.tracks.items[0].id);",
+              "    pm.collectionVariables.set(\"firstTrackName\", body.tracks.items[0].name);",
+              "}",
+              "",
+              "console.log(JSON.stringify({",
+              "    scenario: \"RIZ-API-01\",",
+              "    timestamp,",
+              "    expected_output: \"200 OK, tracks.items tidak kosong, field id/name/artists/album/uri valid\",",
+              "    actual_output: {",
+              "        status: pm.response.code,",
+              "        items_count: body.tracks && Array.isArray(body.tracks.items) ? body.tracks.items.length : 0,",
+              "        saved_trackId: pm.collectionVariables.get(\"trackId\") || null,",
+              "        saved_firstTrackName: pm.collectionVariables.get(\"firstTrackName\") || null,",
+              "        error: body.error || null",
+              "    }",
+              "}, null, 2));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/search?q={{queryTrack}}&type=track&market={{market}}&limit=5",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "{{queryTrack}}"
+            },
+            {
+              "key": "type",
+              "value": "track"
+            },
+            {
+              "key": "market",
+              "value": "{{market}}"
+            },
+            {
+              "key": "limit",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RIZ-API-02d Search track valid",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "let body = {};",
+              "",
+              "try {",
+              "    body = pm.response.json();",
+              "} catch (e) {",
+              "    body = {};",
+              "}",
+              "",
+              "pm.test(\"Status code adalah 200 OK\", () => {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"Struktur tracks.items valid dan tidak kosong\", () => {",
+              "    pm.expect(body).to.have.property(\"tracks\");",
+              "    pm.expect(body.tracks.items).to.be.an(\"array\").that.is.not.empty;",
+              "});",
+              "",
+              "pm.test(\"Item pertama memiliki field utama yang valid\", () => {",
+              "    const items = body.tracks && body.tracks.items ? body.tracks.items : [];",
+              "    pm.expect(items.length).to.be.above(0);",
+              "",
+              "    const first = items[0];",
+              "    pm.expect(first.id).to.be.a(\"string\").and.not.be.empty;",
+              "    pm.expect(first.name).to.be.a(\"string\").and.not.be.empty;",
+              "    pm.expect(first.artists).to.be.an(\"array\").that.is.not.empty;",
+              "    pm.expect(first.album).to.be.an(\"object\");",
+              "    pm.expect(first.uri).to.match(/^spotify:track:[A-Za-z0-9]+$/);",
+              "    pm.expect(first.type).to.eql(\"track\");",
+              "});",
+              "",
+              "if (pm.response.code === 200 && body.tracks && Array.isArray(body.tracks.items) && body.tracks.items.length > 0) {",
+              "    pm.collectionVariables.set(\"trackId\", body.tracks.items[0].id);",
+              "    pm.collectionVariables.set(\"firstTrackName\", body.tracks.items[0].name);",
+              "}",
+              "",
+              "console.log(JSON.stringify({",
+              "    scenario: \"RIZ-API-01\",",
+              "    timestamp,",
+              "    expected_output: \"200 OK, tracks.items tidak kosong, field id/name/artists/album/uri valid\",",
+              "    actual_output: {",
+              "        status: pm.response.code,",
+              "        items_count: body.tracks && Array.isArray(body.tracks.items) ? body.tracks.items.length : 0,",
+              "        saved_trackId: pm.collectionVariables.get(\"trackId\") || null,",
+              "        saved_firstTrackName: pm.collectionVariables.get(\"firstTrackName\") || null,",
+              "        error: body.error || null",
+              "    }",
+              "}, null, 2));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/search?q={{queryTrack}}&type=track&market={{market}}&limit=5&offset=5",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "{{queryTrack}}"
+            },
+            {
+              "key": "type",
+              "value": "track"
+            },
+            {
+              "key": "market",
+              "value": "{{market}}"
+            },
+            {
+              "key": "limit",
+              "value": "5"
+            },
+            {
+              "key": "offset",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RIZ-API-02c Search track valid",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "let body = {};",
+              "",
+              "try {",
+              "    body = pm.response.json();",
+              "} catch (e) {",
+              "    body = {};",
+              "}",
+              "",
+              "const urlLimit = Number(pm.request.url.query.get(\"limit\"));",
+              "const urlOffset = Number(pm.request.url.query.get(\"offset\"));",
+              "",
+              "pm.test(\"Status code adalah 200 OK\", () => {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"Limit & offset sesuai parameter request\", () => {",
+              "    pm.expect(body).to.have.property(\"tracks\");",
+              "    pm.expect(body.tracks.limit).to.eql(urlLimit);",
+              "    pm.expect(body.tracks.offset).to.eql(urlOffset);",
+              "    pm.expect(body.tracks.items).to.be.an(\"array\");",
+              "    pm.expect(body.tracks.items.length).to.be.at.most(urlLimit);",
+              "});",
+              "",
+              "if (pm.response.code === 200 && urlLimit === 5 && urlOffset === 0 && Array.isArray(body.tracks?.items)) {",
+              "    pm.collectionVariables.set(\"offset0_ids\", JSON.stringify(body.tracks.items.map(i => i.id)));",
+              "}",
+              "",
+              "console.log(JSON.stringify({",
+              "    scenario: `RIZ-API-02 (limit=${urlLimit}, offset=${urlOffset})`,",
+              "    timestamp,",
+              "    expected_output: `200 OK, tracks.limit=${urlLimit}, tracks.offset=${urlOffset}, items <= ${urlLimit}`,",
+              "    actual_output: {",
+              "        status: pm.response.code,",
+              "        limit: body.tracks?.limit ?? null,",
+              "        offset: body.tracks?.offset ?? null,",
+              "        items_count: Array.isArray(body.tracks?.items) ? body.tracks.items.length : 0,",
+              "        saved_offset0_ids: pm.collectionVariables.get(\"offset0_ids\") || null,",
+              "        error: body.error || null",
+              "    }",
+              "}, null, 2));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/search?q={{queryTrack}}&type=track&market={{market}}&limit=5&offset=0",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "{{queryTrack}}"
+            },
+            {
+              "key": "type",
+              "value": "track"
+            },
+            {
+              "key": "market",
+              "value": "{{market}}"
+            },
+            {
+              "key": "limit",
+              "value": "5"
+            },
+            {
+              "key": "offset",
+              "value": "0"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RIZ-API-02b Search track valid",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "let body = {};",
+              "",
+              "try {",
+              "    body = pm.response.json();",
+              "} catch (e) {",
+              "    body = {};",
+              "}",
+              "",
+              "pm.test(\"Status code adalah 200 OK\", () => {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"Struktur tracks.items valid dan tidak kosong\", () => {",
+              "    pm.expect(body).to.have.property(\"tracks\");",
+              "    pm.expect(body.tracks.items).to.be.an(\"array\").that.is.not.empty;",
+              "});",
+              "",
+              "pm.test(\"Item pertama memiliki field utama yang valid\", () => {",
+              "    const items = body.tracks && body.tracks.items ? body.tracks.items : [];",
+              "    pm.expect(items.length).to.be.above(0);",
+              "",
+              "    const first = items[0];",
+              "    pm.expect(first.id).to.be.a(\"string\").and.not.be.empty;",
+              "    pm.expect(first.name).to.be.a(\"string\").and.not.be.empty;",
+              "    pm.expect(first.artists).to.be.an(\"array\").that.is.not.empty;",
+              "    pm.expect(first.album).to.be.an(\"object\");",
+              "    pm.expect(first.uri).to.match(/^spotify:track:[A-Za-z0-9]+$/);",
+              "    pm.expect(first.type).to.eql(\"track\");",
+              "});",
+              "",
+              "if (pm.response.code === 200 && body.tracks && Array.isArray(body.tracks.items) && body.tracks.items.length > 0) {",
+              "    pm.collectionVariables.set(\"trackId\", body.tracks.items[0].id);",
+              "    pm.collectionVariables.set(\"firstTrackName\", body.tracks.items[0].name);",
+              "}",
+              "",
+              "console.log(JSON.stringify({",
+              "    scenario: \"RIZ-API-01\",",
+              "    timestamp,",
+              "    expected_output: \"200 OK, tracks.items tidak kosong, field id/name/artists/album/uri valid\",",
+              "    actual_output: {",
+              "        status: pm.response.code,",
+              "        items_count: body.tracks && Array.isArray(body.tracks.items) ? body.tracks.items.length : 0,",
+              "        saved_trackId: pm.collectionVariables.get(\"trackId\") || null,",
+              "        saved_firstTrackName: pm.collectionVariables.get(\"firstTrackName\") || null,",
+              "        error: body.error || null",
+              "    }",
+              "}, null, 2));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/search?q={{queryTrack}}&type=track&market={{market}}&limit=5",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "{{queryTrack}}"
+            },
+            {
+              "key": "type",
+              "value": "track"
+            },
+            {
+              "key": "market",
+              "value": "{{market}}"
+            },
+            {
+              "key": "limit",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RIZ-API-02a Search track valid",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "let body = {};",
+              "",
+              "try {",
+              "    body = pm.response.json();",
+              "} catch (e) {",
+              "    body = {};",
+              "}",
+              "",
+              "const rawLimit = pm.request.url.query.get(\"limit\");",
+              "const rawOffset = pm.request.url.query.get(\"offset\");",
+              "const urlLimit = rawLimit !== null ? Number(rawLimit) : null;",
+              "const urlOffset = rawOffset !== null && rawOffset !== \"\" ? Number(rawOffset) : 0;",
+              "",
+              "pm.test(\"Status code adalah 200 OK\", () => {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"Limit & offset sesuai parameter request\", () => {",
+              "    pm.expect(body).to.have.property(\"tracks\");",
+              "    if (urlLimit !== null) {",
+              "        pm.expect(body.tracks.limit).to.eql(urlLimit);",
+              "        pm.expect(body.tracks.items.length).to.be.at.most(urlLimit);",
+              "    }",
+              "    pm.expect(body.tracks.offset).to.eql(urlOffset);",
+              "    pm.expect(body.tracks.items).to.be.an(\"array\");",
+              "});",
+              "",
+              "if (pm.response.code === 200 && urlLimit === 5 && urlOffset === 0 && Array.isArray(body.tracks?.items)) {",
+              "    pm.collectionVariables.set(\"offset0_ids\", JSON.stringify(body.tracks.items.map(i => i.id)));",
+              "}",
+              "",
+              "console.log(JSON.stringify({",
+              "    scenario: `RIZ-API-02 (limit=${urlLimit}, offset=${urlOffset})`,",
+              "    timestamp,",
+              "    expected_output: `200 OK, tracks.limit=${urlLimit}, tracks.offset=${urlOffset}`,",
+              "    actual_output: {",
+              "        status: pm.response.code,",
+              "        limit: body.tracks?.limit ?? null,",
+              "        offset: body.tracks?.offset ?? null,",
+              "        items_count: Array.isArray(body.tracks?.items) ? body.tracks.items.length : 0,",
+              "        error: body.error || null",
+              "    }",
+              "}, null, 2));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/search?q={{queryTrack}}&type=track&market={{market}}&limit=1&offset=0",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "{{queryTrack}}"
+            },
+            {
+              "key": "type",
+              "value": "track"
+            },
+            {
+              "key": "market",
+              "value": "{{market}}"
+            },
+            {
+              "key": "limit",
+              "value": "1"
+            },
+            {
+              "key": "offset",
+              "value": "0"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RIZ-API-03 Search track valid",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "let body = {};",
+              "",
+              "try {",
+              "    body = pm.response.json();",
+              "} catch (e) {",
+              "    body = {};",
+              "}",
+              "",
+              "const expectedId = pm.collectionVariables.get(\"trackId\");",
+              "const expectedName = pm.collectionVariables.get(\"firstTrackName\");",
+              "",
+              "pm.test(\"Status code adalah 200 OK\", () => {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test(\"Detail track sesuai hasil search RIZ-API-01\", () => {",
+              "    pm.expect(expectedId, \"trackId belum tersimpan; jalankan RIZ-API-01 dulu\").to.be.a(\"string\").and.not.be.empty;",
+              "    pm.expect(body.id).to.eql(expectedId);",
+              "    if (expectedName) {",
+              "        pm.expect(body.name).to.eql(expectedName);",
+              "    }",
+              "    pm.expect(body.artists).to.be.an(\"array\").that.is.not.empty;",
+              "    pm.expect(body.album).to.be.an(\"object\");",
+              "    pm.expect(body.uri).to.eql(`spotify:track:${expectedId}`);",
+              "});",
+              "",
+              "console.log(JSON.stringify({",
+              "    scenario: \"RIZ-API-03\",",
+              "    timestamp,",
+              "    expected_output: \"200 OK, id & name sama dengan hasil search, artists/album/uri valid\",",
+              "    actual_output: {",
+              "        status: pm.response.code,",
+              "        id: body.id ?? null,",
+              "        name: body.name ?? null,",
+              "        uri: body.uri ?? null,",
+              "        error: body.error || null",
+              "    }",
+              "}, null, 2));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/tracks/{{trackId}}?market={{market}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tracks",
+            "{{trackId}}"
+          ],
+          "query": [
+            {
+              "key": "market",
+              "value": "{{market}}"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RIZ-API-04 Search track valid",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "let body = {};",
+              "",
+              "try {",
+              "    body = pm.response.json();",
+              "} catch (e) {",
+              "    body = {};",
+              "}",
+              "",
+              "pm.test(\"Status code adalah 400 atau 200\", () => {",
+              "    pm.expect(pm.response.code).to.be.oneOf([400, 200]);",
+              "});",
+              "",
+              "pm.test(\"Struktur respons sesuai (error 400 atau tracks 200)\", () => {",
+              "    if (pm.response.code === 400) {",
+              "        pm.expect(body).to.have.property(\"error\");",
+              "        pm.expect(body.error.status).to.eql(400);",
+              "        pm.expect(body.error.message).to.be.a(\"string\").and.not.be.empty;",
+              "    } else {",
+              "        pm.expect(body).to.have.property(\"tracks\");",
+              "        pm.expect(body.tracks.items).to.be.an(\"array\");",
+              "    }",
+              "});",
+              "",
+              "console.log(JSON.stringify({",
+              "    scenario: \"RIZ-API-04\",",
+              "    timestamp,",
+              "    expected_output: \"400 Bad Request (atau 200 jika di-clamp server)\",",
+              "    actual_output: {",
+              "        status: pm.response.code,",
+              "        limit_in_response: body.tracks?.limit ?? null,",
+              "        error: body.error || null",
+              "    }",
+              "}, null, 2));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/search?q={{queryTrack}}&type=track&market={{market}}&limit=11",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "{{queryTrack}}"
+            },
+            {
+              "key": "type",
+              "value": "track"
+            },
+            {
+              "key": "market",
+              "value": "{{market}}"
+            },
+            {
+              "key": "limit",
+              "value": "11"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RIZ-API-05 Search track valid",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const timestamp = new Date().toISOString();",
+              "let body = {};",
+              "",
+              "try {",
+              "    body = pm.response.json();",
+              "} catch (e) {",
+              "    body = {};",
+              "}",
+              "",
+              "pm.test(\"Status code adalah 400 atau 404\", () => {",
+              "    pm.expect(pm.response.code).to.be.oneOf([400, 404]);",
+              "});",
+              "",
+              "pm.test(\"Response berisi objek error dan tidak mengembalikan data track\", () => {",
+              "    pm.expect(body).to.have.property(\"error\");",
+              "    pm.expect(body.error.status).to.be.oneOf([400, 404]);",
+              "    pm.expect(body.error.message).to.be.a(\"string\").and.not.be.empty;",
+              "    pm.expect(body).to.not.have.property(\"album\");",
+              "    pm.expect(body).to.not.have.property(\"artists\");",
+              "});",
+              "",
+              "console.log(JSON.stringify({",
+              "    scenario: \"RIZ-API-05\",",
+              "    timestamp,",
+              "    expected_output: \"400 atau 404, objek error berisi status & message, tanpa data track\",",
+              "    actual_output: {",
+              "        status: pm.response.code,",
+              "        error: body.error || body",
+              "    }",
+              "}, null, 2));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/tracks/invalidTrackId123?market={{market}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tracks",
+            "invalidTrackId123"
+          ],
+          "query": [
+            {
+              "key": "market",
+              "value": "{{market}}"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": ""
+    },
+    {
+      "key": "market",
+      "value": ""
+    },
+    {
+      "key": "queryTrack",
+      "value": ""
+    },
+    {
+      "key": "trackId",
+      "value": ""
+    },
+    {
+      "key": "firstTrackName",
+      "value": ""
+    },
+    {
+      "key": "offset0_ids",
+      "value": ""
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "value": ""
+    }
+  ]
+}
