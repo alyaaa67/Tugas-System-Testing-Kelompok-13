@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ARA-UI-02_Remove_Album_From_Your_Library</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Fahira Nazwa Subandi</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Fahira Nazwa Subandi</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>7c7c2ff3-6bc7-478a-8cc6-8d3b952a01f6</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7c7c2ff3-6bc7-478a-8cc6-8d3b952a01f6</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0ea3ff5b-4a9f-4849-8c85-24ea32617865</testCaseGuid>
+</TestCaseEntity>

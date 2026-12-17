@@ -52,7 +52,110 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "200 OK - Valid Album",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/albums/{{albumId}}?market={{market}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "albums",
+                "{{albumId}}"
+              ],
+              "query": [
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-IjhiZTFjOTY3NDg2YmNkMGEwZjBmNzc3MTJmOTU2YzNmIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"8be1c967486bcd0a0f0f77712f956c3f\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=42"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Thu, 17 Dec 2026 09:00:34 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"album_type\": \"album\",\n  \"total_tracks\": 12,\n  \"is_playable\": true,\n  \"external_urls\": {\n    \"spotify\": \"https://open.spotify.com/album/0TMmGHybMKtsjBBEmwXHkF\"\n  },\n  \"href\": \"https://api.spotify.com/v1/albums/0TMmGHybMKtsjBBEmwXHkF?market=ID\",\n  \"id\": \"0TMmGHybMKtsjBBEmwXHkF\",\n  \"images\": [\n    {\n      \"url\": \"https://i.scdn.co/image/ab67616d0000b27389aa3d00d339b8948374782b\",\n      \"height\": 640,\n      \"width\": 640\n    },\n    {\n      \"url\": \"https://i.scdn.co/image/ab67616d00001e0289aa3d00d339b8948374782b\",\n      \"height\": 300,\n      \"width\": 300\n    },\n    {\n      \"url\": \"https://i.scdn.co/image/ab67616d0000485189aa3d00d339b8948374782b\",\n      \"height\": 64,\n      \"width\": 64\n    }\n  ],\n  \"name\": \"Nicole\",\n  \"release_date\": \"2022-08-12\",\n  \"release_date_precision\": \"day\",\n  \"type\": \"album\",\n  \"uri\": \"spotify:album:0TMmGHybMKtsjBBEmwXHkF\",\n  \"artists\": [\n    {\n      \"external_urls\": {\n        \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n      },\n      \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n      \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n      \"name\": \"NIKI\",\n      \"type\": \"artist\",\n      \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n    }\n  ],\n  \"tracks\": {\n    \"href\": \"https://api.spotify.com/v1/albums/0TMmGHybMKtsjBBEmwXHkF/tracks?offset=0&limit=50&market=ID\",\n    \"limit\": 50,\n    \"next\": null,\n    \"offset\": 0,\n    \"previous\": null,\n    \"total\": 12,\n    \"items\": [\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 234053,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/411r7ntYLQGQEvN7FHWEpW\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/411r7ntYLQGQEvN7FHWEpW\",\n        \"id\": \"411r7ntYLQGQEvN7FHWEpW\",\n        \"is_playable\": true,\n        \"name\": \"Before\",\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:411r7ntYLQGQEvN7FHWEpW\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 219040,\n        \"explicit\": true,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/6fNQDsCq6LWfwTZnXl2Xsg\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/6fNQDsCq6LWfwTZnXl2Xsg\",\n        \"id\": \"6fNQDsCq6LWfwTZnXl2Xsg\",\n        \"is_playable\": true,\n        \"name\": \"High School in Jakarta\",\n        \"preview_url\": null,\n        \"track_number\": 2,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:6fNQDsCq6LWfwTZnXl2Xsg\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 236533,\n        \"explicit\": true,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/4x2PkqSLtuwv53hLqq4GiY\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/4x2PkqSLtuwv53hLqq4GiY\",\n        \"id\": \"4x2PkqSLtuwv53hLqq4GiY\",\n        \"is_playable\": true,\n        \"name\": \"Backburner\",\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:4x2PkqSLtuwv53hLqq4GiY\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 177720,\n        \"explicit\": true,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/5nyVWaY7wfKMQh9l75iQ5r\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/5nyVWaY7wfKMQh9l75iQ5r\",\n        \"id\": \"5nyVWaY7wfKMQh9l75iQ5r\",\n        \"is_playable\": true,\n        \"name\": \"Keeping Tabs\",\n        \"preview_url\": null,\n        \"track_number\": 4,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:5nyVWaY7wfKMQh9l75iQ5r\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 149840,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/5ocEOqIzIzUEG0WKocGOgJ\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/5ocEOqIzIzUEG0WKocGOgJ\",\n        \"id\": \"5ocEOqIzIzUEG0WKocGOgJ\",\n        \"is_playable\": true,\n        \"name\": \"The Apartment We Won't Share\",\n        \"preview_url\": null,\n        \"track_number\": 5,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:5ocEOqIzIzUEG0WKocGOgJ\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 237080,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/0rodCWbNeL4vKGI6l3lhv9\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/0rodCWbNeL4vKGI6l3lhv9\",\n        \"id\": \"0rodCWbNeL4vKGI6l3lhv9\",\n        \"is_playable\": true,\n        \"name\": \"Facebook Friends\",\n        \"preview_url\": null,\n        \"track_number\": 6,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:0rodCWbNeL4vKGI6l3lhv9\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 254280,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/2kOfCS0UobaSVghXHOluqr\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/2kOfCS0UobaSVghXHOluqr\",\n        \"id\": \"2kOfCS0UobaSVghXHOluqr\",\n        \"is_playable\": true,\n        \"name\": \"Anaheim\",\n        \"preview_url\": null,\n        \"track_number\": 7,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:2kOfCS0UobaSVghXHOluqr\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 170626,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/0NBcXvAsRQzsaR7JnPvd6C\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/0NBcXvAsRQzsaR7JnPvd6C\",\n        \"id\": \"0NBcXvAsRQzsaR7JnPvd6C\",\n        \"is_playable\": true,\n        \"name\": \"Milk Teeth\",\n        \"preview_url\": null,\n        \"track_number\": 8,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:0NBcXvAsRQzsaR7JnPvd6C\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 232800,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/3xTViHPDBkz2QO3GSHaIjv\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/3xTViHPDBkz2QO3GSHaIjv\",\n        \"id\": \"3xTViHPDBkz2QO3GSHaIjv\",\n        \"is_playable\": true,\n        \"name\": \"Autumn\",\n        \"preview_url\": null,\n        \"track_number\": 9,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:3xTViHPDBkz2QO3GSHaIjv\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 336000,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/4hlLlZMGyNAarQYZSRTjHA\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/4hlLlZMGyNAarQYZSRTjHA\",\n        \"id\": \"4hlLlZMGyNAarQYZSRTjHA\",\n        \"is_playable\": true,\n        \"name\": \"Oceans & Engines\",\n        \"preview_url\": null,\n        \"track_number\": 10,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:4hlLlZMGyNAarQYZSRTjHA\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 256346,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/073EciiFnlbOepR77hUQfV\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/073EciiFnlbOepR77hUQfV\",\n        \"id\": \"073EciiFnlbOepR77hUQfV\",\n        \"is_playable\": true,\n        \"name\": \"On The Drive Home\",\n        \"preview_url\": null,\n        \"track_number\": 11,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:073EciiFnlbOepR77hUQfV\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 303933,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/4s5B70nF4StXSaCwP6C0AU\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/4s5B70nF4StXSaCwP6C0AU\",\n        \"id\": \"4s5B70nF4StXSaCwP6C0AU\",\n        \"is_playable\": true,\n        \"name\": \"Take A Chance With Me\",\n        \"preview_url\": null,\n        \"track_number\": 12,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:4s5B70nF4StXSaCwP6C0AU\",\n        \"is_local\": false\n      }\n    ]\n  },\n  \"copyrights\": [\n    {\n      \"text\": \"(C) 2022 88rising Records LLC\",\n      \"type\": \"C\"\n    },\n    {\n      \"text\": \"(P) 2022 88rising Records LLC\",\n      \"type\": \"P\"\n    }\n  ],\n  \"external_ids\": {\n    \"upc\": \"190296084300\"\n  },\n  \"genres\": [],\n  \"label\": \"88rising Music\",\n  \"popularity\": 77\n}"
+        }
+      ]
     },
     {
       "name": "ARA-API-02 Get album tracks pagination",
@@ -105,7 +208,119 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "200 OK - Tracks Pagination",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/albums/{{albumId}}/tracks?market={{market}}&limit=5&offset=5",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "albums",
+                "{{albumId}}",
+                "tracks"
+              ],
+              "query": [
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                },
+                {
+                  "key": "limit",
+                  "value": "5"
+                },
+                {
+                  "key": "offset",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-ImM1YTEzNTg5ZTY0OTFiMzFmZmZiYzBkOWViOTJlMmRmIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"c5a13589e6491b31fffbc0d9eb92e2df\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=26"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Thu, 17 Dec 2026 09:06:18 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"href\": \"https://api.spotify.com/v1/albums/0TMmGHybMKtsjBBEmwXHkF/tracks?offset=5&limit=5&market=ID\",\n  \"items\": [\n    {\n      \"artists\": [\n        {\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n          },\n          \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n          \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n          \"name\": \"NIKI\",\n          \"type\": \"artist\",\n          \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n        }\n      ],\n      \"disc_number\": 1,\n      \"duration_ms\": 237080,\n      \"explicit\": false,\n      \"external_urls\": {\n        \"spotify\": \"https://open.spotify.com/track/0rodCWbNeL4vKGI6l3lhv9\"\n      },\n      \"href\": \"https://api.spotify.com/v1/tracks/0rodCWbNeL4vKGI6l3lhv9\",\n      \"id\": \"0rodCWbNeL4vKGI6l3lhv9\",\n      \"is_playable\": true,\n      \"name\": \"Facebook Friends\",\n      \"preview_url\": null,\n      \"track_number\": 6,\n      \"type\": \"track\",\n      \"uri\": \"spotify:track:0rodCWbNeL4vKGI6l3lhv9\",\n      \"is_local\": false\n    },\n    {\n      \"artists\": [\n        {\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n          },\n          \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n          \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n          \"name\": \"NIKI\",\n          \"type\": \"artist\",\n          \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n        }\n      ],\n      \"disc_number\": 1,\n      \"duration_ms\": 254280,\n      \"explicit\": false,\n      \"external_urls\": {\n        \"spotify\": \"https://open.spotify.com/track/2kOfCS0UobaSVghXHOluqr\"\n      },\n      \"href\": \"https://api.spotify.com/v1/tracks/2kOfCS0UobaSVghXHOluqr\",\n      \"id\": \"2kOfCS0UobaSVghXHOluqr\",\n      \"is_playable\": true,\n      \"name\": \"Anaheim\",\n      \"preview_url\": null,\n      \"track_number\": 7,\n      \"type\": \"track\",\n      \"uri\": \"spotify:track:2kOfCS0UobaSVghXHOluqr\",\n      \"is_local\": false\n    },\n    {\n      \"artists\": [\n        {\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n          },\n          \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n          \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n          \"name\": \"NIKI\",\n          \"type\": \"artist\",\n          \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n        }\n      ],\n      \"disc_number\": 1,\n      \"duration_ms\": 170626,\n      \"explicit\": false,\n      \"external_urls\": {\n        \"spotify\": \"https://open.spotify.com/track/0NBcXvAsRQzsaR7JnPvd6C\"\n      },\n      \"href\": \"https://api.spotify.com/v1/tracks/0NBcXvAsRQzsaR7JnPvd6C\",\n      \"id\": \"0NBcXvAsRQzsaR7JnPvd6C\",\n      \"is_playable\": true,\n      \"name\": \"Milk Teeth\",\n      \"preview_url\": null,\n      \"track_number\": 8,\n      \"type\": \"track\",\n      \"uri\": \"spotify:track:0NBcXvAsRQzsaR7JnPvd6C\",\n      \"is_local\": false\n    },\n    {\n      \"artists\": [\n        {\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n          },\n          \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n          \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n          \"name\": \"NIKI\",\n          \"type\": \"artist\",\n          \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n        }\n      ],\n      \"disc_number\": 1,\n      \"duration_ms\": 232800,\n      \"explicit\": false,\n      \"external_urls\": {\n        \"spotify\": \"https://open.spotify.com/track/3xTViHPDBkz2QO3GSHaIjv\"\n      },\n      \"href\": \"https://api.spotify.com/v1/tracks/3xTViHPDBkz2QO3GSHaIjv\",\n      \"id\": \"3xTViHPDBkz2QO3GSHaIjv\",\n      \"is_playable\": true,\n      \"name\": \"Autumn\",\n      \"preview_url\": null,\n      \"track_number\": 9,\n      \"type\": \"track\",\n      \"uri\": \"spotify:track:3xTViHPDBkz2QO3GSHaIjv\",\n      \"is_local\": false\n    },\n    {\n      \"artists\": [\n        {\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n          },\n          \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n          \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n          \"name\": \"NIKI\",\n          \"type\": \"artist\",\n          \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n        }\n      ],\n      \"disc_number\": 1,\n      \"duration_ms\": 336000,\n      \"explicit\": false,\n      \"external_urls\": {\n        \"spotify\": \"https://open.spotify.com/track/4hlLlZMGyNAarQYZSRTjHA\"\n      },\n      \"href\": \"https://api.spotify.com/v1/tracks/4hlLlZMGyNAarQYZSRTjHA\",\n      \"id\": \"4hlLlZMGyNAarQYZSRTjHA\",\n      \"is_playable\": true,\n      \"name\": \"Oceans & Engines\",\n      \"preview_url\": null,\n      \"track_number\": 10,\n      \"type\": \"track\",\n      \"uri\": \"spotify:track:4hlLlZMGyNAarQYZSRTjHA\",\n      \"is_local\": false\n    }\n  ],\n  \"limit\": 5,\n  \"next\": \"https://api.spotify.com/v1/albums/0TMmGHybMKtsjBBEmwXHkF/tracks?offset=10&limit=5&market=ID\",\n  \"offset\": 5,\n  \"previous\": \"https://api.spotify.com/v1/albums/0TMmGHybMKtsjBBEmwXHkF/tracks?offset=0&limit=5&market=ID\",\n  \"total\": 12\n}"
+        }
+      ]
     },
     {
       "name": "ARA-API-03 Get album different market",
@@ -146,7 +361,110 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "200 OK - Different Market",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/albums/{{albumId}}?market=ES",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "albums",
+                "{{albumId}}"
+              ],
+              "query": [
+                {
+                  "key": "market",
+                  "value": "ES"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-ImU3M2M5ZTdiY2UxNDRhNWEwNDdmNzNjOTgxMmU5OGMzIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"e73c9e7bce144a5a047f73c9812e98c3\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=23"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Thu, 17 Dec 2026 09:08:28 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"album_type\": \"album\",\n  \"total_tracks\": 12,\n  \"is_playable\": true,\n  \"external_urls\": {\n    \"spotify\": \"https://open.spotify.com/album/0TMmGHybMKtsjBBEmwXHkF\"\n  },\n  \"href\": \"https://api.spotify.com/v1/albums/0TMmGHybMKtsjBBEmwXHkF?market=ES\",\n  \"id\": \"0TMmGHybMKtsjBBEmwXHkF\",\n  \"images\": [\n    {\n      \"url\": \"https://i.scdn.co/image/ab67616d0000b27389aa3d00d339b8948374782b\",\n      \"height\": 640,\n      \"width\": 640\n    },\n    {\n      \"url\": \"https://i.scdn.co/image/ab67616d00001e0289aa3d00d339b8948374782b\",\n      \"height\": 300,\n      \"width\": 300\n    },\n    {\n      \"url\": \"https://i.scdn.co/image/ab67616d0000485189aa3d00d339b8948374782b\",\n      \"height\": 64,\n      \"width\": 64\n    }\n  ],\n  \"name\": \"Nicole\",\n  \"release_date\": \"2022-08-12\",\n  \"release_date_precision\": \"day\",\n  \"type\": \"album\",\n  \"uri\": \"spotify:album:0TMmGHybMKtsjBBEmwXHkF\",\n  \"artists\": [\n    {\n      \"external_urls\": {\n        \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n      },\n      \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n      \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n      \"name\": \"NIKI\",\n      \"type\": \"artist\",\n      \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n    }\n  ],\n  \"tracks\": {\n    \"href\": \"https://api.spotify.com/v1/albums/0TMmGHybMKtsjBBEmwXHkF/tracks?offset=0&limit=50&market=ES\",\n    \"limit\": 50,\n    \"next\": null,\n    \"offset\": 0,\n    \"previous\": null,\n    \"total\": 12,\n    \"items\": [\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 234053,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/411r7ntYLQGQEvN7FHWEpW\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/411r7ntYLQGQEvN7FHWEpW\",\n        \"id\": \"411r7ntYLQGQEvN7FHWEpW\",\n        \"is_playable\": true,\n        \"name\": \"Before\",\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:411r7ntYLQGQEvN7FHWEpW\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 219040,\n        \"explicit\": true,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/6fNQDsCq6LWfwTZnXl2Xsg\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/6fNQDsCq6LWfwTZnXl2Xsg\",\n        \"id\": \"6fNQDsCq6LWfwTZnXl2Xsg\",\n        \"is_playable\": true,\n        \"name\": \"High School in Jakarta\",\n        \"preview_url\": null,\n        \"track_number\": 2,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:6fNQDsCq6LWfwTZnXl2Xsg\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 236533,\n        \"explicit\": true,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/4x2PkqSLtuwv53hLqq4GiY\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/4x2PkqSLtuwv53hLqq4GiY\",\n        \"id\": \"4x2PkqSLtuwv53hLqq4GiY\",\n        \"is_playable\": true,\n        \"name\": \"Backburner\",\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:4x2PkqSLtuwv53hLqq4GiY\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 177720,\n        \"explicit\": true,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/5nyVWaY7wfKMQh9l75iQ5r\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/5nyVWaY7wfKMQh9l75iQ5r\",\n        \"id\": \"5nyVWaY7wfKMQh9l75iQ5r\",\n        \"is_playable\": true,\n        \"name\": \"Keeping Tabs\",\n        \"preview_url\": null,\n        \"track_number\": 4,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:5nyVWaY7wfKMQh9l75iQ5r\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 149840,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/5ocEOqIzIzUEG0WKocGOgJ\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/5ocEOqIzIzUEG0WKocGOgJ\",\n        \"id\": \"5ocEOqIzIzUEG0WKocGOgJ\",\n        \"is_playable\": true,\n        \"name\": \"The Apartment We Won't Share\",\n        \"preview_url\": null,\n        \"track_number\": 5,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:5ocEOqIzIzUEG0WKocGOgJ\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 237080,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/0rodCWbNeL4vKGI6l3lhv9\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/0rodCWbNeL4vKGI6l3lhv9\",\n        \"id\": \"0rodCWbNeL4vKGI6l3lhv9\",\n        \"is_playable\": true,\n        \"name\": \"Facebook Friends\",\n        \"preview_url\": null,\n        \"track_number\": 6,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:0rodCWbNeL4vKGI6l3lhv9\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 254280,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/2kOfCS0UobaSVghXHOluqr\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/2kOfCS0UobaSVghXHOluqr\",\n        \"id\": \"2kOfCS0UobaSVghXHOluqr\",\n        \"is_playable\": true,\n        \"name\": \"Anaheim\",\n        \"preview_url\": null,\n        \"track_number\": 7,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:2kOfCS0UobaSVghXHOluqr\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 170626,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/0NBcXvAsRQzsaR7JnPvd6C\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/0NBcXvAsRQzsaR7JnPvd6C\",\n        \"id\": \"0NBcXvAsRQzsaR7JnPvd6C\",\n        \"is_playable\": true,\n        \"name\": \"Milk Teeth\",\n        \"preview_url\": null,\n        \"track_number\": 8,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:0NBcXvAsRQzsaR7JnPvd6C\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 232800,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/3xTViHPDBkz2QO3GSHaIjv\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/3xTViHPDBkz2QO3GSHaIjv\",\n        \"id\": \"3xTViHPDBkz2QO3GSHaIjv\",\n        \"is_playable\": true,\n        \"name\": \"Autumn\",\n        \"preview_url\": null,\n        \"track_number\": 9,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:3xTViHPDBkz2QO3GSHaIjv\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 336000,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/4hlLlZMGyNAarQYZSRTjHA\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/4hlLlZMGyNAarQYZSRTjHA\",\n        \"id\": \"4hlLlZMGyNAarQYZSRTjHA\",\n        \"is_playable\": true,\n        \"name\": \"Oceans & Engines\",\n        \"preview_url\": null,\n        \"track_number\": 10,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:4hlLlZMGyNAarQYZSRTjHA\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 256346,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/073EciiFnlbOepR77hUQfV\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/073EciiFnlbOepR77hUQfV\",\n        \"id\": \"073EciiFnlbOepR77hUQfV\",\n        \"is_playable\": true,\n        \"name\": \"On The Drive Home\",\n        \"preview_url\": null,\n        \"track_number\": 11,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:073EciiFnlbOepR77hUQfV\",\n        \"is_local\": false\n      },\n      {\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2kxP07DLgs4xlWz8YHlvfh\",\n            \"id\": \"2kxP07DLgs4xlWz8YHlvfh\",\n            \"name\": \"NIKI\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2kxP07DLgs4xlWz8YHlvfh\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 303933,\n        \"explicit\": false,\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/4s5B70nF4StXSaCwP6C0AU\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/4s5B70nF4StXSaCwP6C0AU\",\n        \"id\": \"4s5B70nF4StXSaCwP6C0AU\",\n        \"is_playable\": true,\n        \"name\": \"Take A Chance With Me\",\n        \"preview_url\": null,\n        \"track_number\": 12,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:4s5B70nF4StXSaCwP6C0AU\",\n        \"is_local\": false\n      }\n    ]\n  },\n  \"copyrights\": [\n    {\n      \"text\": \"(C) 2022 88rising Records LLC\",\n      \"type\": \"C\"\n    },\n    {\n      \"text\": \"(P) 2022 88rising Records LLC\",\n      \"type\": \"P\"\n    }\n  ],\n  \"external_ids\": {\n    \"upc\": \"190296084300\"\n  },\n  \"genres\": [],\n  \"label\": \"88rising Music\",\n  \"popularity\": 77\n}"
+        }
+      ]
     },
     {
       "name": "ARA-API-04 Get album invalid ID",
@@ -188,7 +506,90 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "400 - Invalid ID",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/albums/invalidAlbumId123?market={{market}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "albums",
+                "invalidAlbumId123"
+              ],
+              "query": [
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                }
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "private, max-age=0"
+            },
+            {
+              "key": "vary",
+              "value": "origin, Accept-Encoding"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=5"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "date",
+              "value": "Thu, 17 Dec 2026 09:10:15 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"error\": {\n    \"status\": 400,\n    \"message\": \"Invalid base62 id\"\n  }\n}"
+        }
+      ]
     },
     {
       "name": "ARA-API-05 Get album without token",
@@ -233,7 +634,106 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "401 - No Auth",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/albums/{{albumId}}?market={{market}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "albums",
+                "{{albumId}}"
+              ],
+              "query": [
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                }
+              ]
+            }
+          },
+          "status": "Unauthorized",
+          "code": 401,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "server-timing",
+              "value": "edge;dur="
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "www-authenticate",
+              "value": "Bearer realm=\"spotify\", error=\"missing_token\", error_description=\"No token provided\""
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "access-control-allow-methods",
+              "value": "GET, POST, OPTIONS, PUT, DELETE, PATCH"
+            },
+            {
+              "key": "access-control-allow-headers",
+              "value": "Accept, App-Platform, Authorization, Content-Type, Origin, Retry-After, Spotify-App-Version, X-Cloud-Trace-Context, client-token, content-access-token"
+            },
+            {
+              "key": "access-control-allow-credentials",
+              "value": "true"
+            },
+            {
+              "key": "access-control-max-age",
+              "value": "604800"
+            },
+            {
+              "key": "Content-Length",
+              "value": "94"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "date",
+              "value": "Thu, 17 Dec 2026 09:14:22 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"error\": {\n    \"status\": 401,\n    \"message\": \"Missing/invalid/expired access token\"\n  }\n}"
+        }
+      ]
     }
   ],
   "auth": {
