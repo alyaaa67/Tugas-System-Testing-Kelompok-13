@@ -27,7 +27,24 @@
 ---
 
 ## 2. Progres Alya
-*(Silakan tambahkan tabel hasil pengujian API & UI bagian Artist & Albums di sini)*
+### A. White-box API Testing (Postman) — Status: SELESAI (100%)
+* **Collection:** `TSI-K13-ALYA-API` (`2_src/Postman_API/TSI-K13-ALYA-API.postman_collection.json`)
+* **Bukti Eksekusi:** `3_docs/evidence/api/alya/`
+* **Timestamp Eksekusi (Saved Response):** 23 Desember 2026, 01:05:13 – 01:07:22 WIB (22 Dec 2026, 18:05:13 – 18:07:22 GMT)
+* **Ringkasan:** 6 Requests (termasuk pagination 04a & 04b) | Semua Assertions PASSED | 0 Failed
+
+| ID Skenario | Nama Skenario | Endpoint & Method | Expected Output | Actual Output | Timestamp | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **ALY-API-01** | Search artist | `GET {{baseUrl}}/search?q={{artistQuery}}&type=artist&market={{market}}&limit=5` | Status `200 OK`; `artists.items` array maksimal 5 item; tiap item punya `id`, `name`, `uri`, `type='artist'`; artist Radiohead ditemukan | Status `200 OK`; `items` = 5 item (total 123); Radiohead ditemukan dengan ID `4Z8W4fKeB5YxbusRsdQVPb` | 23 Des 2026, 01:05:13 WIB | **PASS** |
+| **ALY-API-02** | Get artist dari ID hasil search | `GET {{baseUrl}}/artists/{{artistId}}` | Status `200 OK`; `id` & `name` sesuai hasil search; `type='artist'`; `uri` sesuai format | Status `200 OK`; `name` = `Radiohead`, `id` = `4Z8W4fKeB5YxbusRsdQVPb`, `uri` = `spotify:artist:4Z8W4fKeB5YxbusRsdQVPb` | 23 Des 2026, 01:05:29 WIB | **PASS** |
+| **ALY-API-03** | Artist's albums dengan filter | `GET {{baseUrl}}/artists/{{artistId}}/albums?include_groups=album&market={{market}}&limit=5` | Status `200 OK`; `limit=5`, `offset=0`, maksimal 5 item dengan `album_type='album'` | Status `200 OK`; `total` = 15, `returned` = 5 album (semua `album_type='album'`), album pertama *Hail to the Thief (Live Recordings 2003-2009)* | 23 Des 2026, 01:06:43 WIB | **PASS** |
+| **ALY-API-04a** | Artist's albums paginasi (Page 1 - offset 0) | `GET {{baseUrl}}/artists/{{artistId}}/albums?include_groups=album&market={{market}}&limit=3&offset=0` | Status `200 OK`; `offset=0`, `limit=3`, maksimal 3 item | Status `200 OK`; `offset=0`, `limit=3`, `total=15`, `next` tidak null; IDs: `5BLr...`, `6ofE...`, `0tzf...` | 23 Des 2026, 01:06:56 WIB | **PASS** |
+| **ALY-API-04b** | Artist's albums paginasi (Page 2 - offset 3) | `GET {{baseUrl}}/artists/{{artistId}}/albums?include_groups=album&market={{market}}&limit=3&offset=3` | Status `200 OK`; `offset=3`, `previous` tidak null, tidak ada ID duplikat dengan Page 1 | Status `200 OK`; `offset=3`, `previous` tidak null, 0 duplikat; IDs: `2ix8...`, `566o...`, `3P17...` | 23 Des 2026, 01:07:09 WIB | **PASS** |
+| **ALY-API-05** | Search tanpa parameter wajib `q` | `GET {{baseUrl}}/search?type=artist&market={{market}}` | Ditolak status `4xx` (`400 Bad Request`); body berisi objek `error` (`status`, `message`) tanpa daftar artist | Status `400 Bad Request`; `error.status` = 400, `error.message` = `"No search query"` | 23 Des 2026, 01:07:22 WIB | **PASS** |
+
+### B. Black-box UI Automation Testing (Katalon Studio) — Status: BERIKUTNYA
+* **Target:** Pengujian antarmuka fitur Playlist pada Spotify Web Player (`ALY-UI-01` s.d. `ALY-UI-05`).
+* **Rencana Langkah:** Penyelesaian script dan eksekusi Test Suite di `2_src/Katalon_Project/TSI-K13-ALYA-UI/`.
 
 ---
 
