@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ALY-UI-05_Remove_And_Delete</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Ratu Alya Premaswara</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Ratu Alya Premaswara</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>92ba38e7-8811-4c87-8e3c-87cf29812ef6</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>92ba38e7-8811-4c87-8e3c-87cf29812ef6</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1ca0335d-e245-403b-9e2e-112f9e1633b2</testCaseGuid>
+</TestCaseEntity>

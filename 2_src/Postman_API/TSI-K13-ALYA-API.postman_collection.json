@@ -81,7 +81,121 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "ALY-API-01 Search artist",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/search?q={{artistQuery}}&type=artist&market={{market}}&limit=5",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "{{artistQuery}}"
+                },
+                {
+                  "key": "type",
+                  "value": "artist"
+                },
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                },
+                {
+                  "key": "limit",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-Ijg0OTc4ODUyZWMwNjI0NDdkMmQyYzZkZmRjZTE5ZTBkIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"84978852ec062447d2d2c6dfdce19e0d\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=300"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 18:05:13 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"artists\": {\n        \"href\": \"https://api.spotify.com/v1/search?offset=0&limit=5&query=Radiohead&type=artist&market=ID\",\n        \"limit\": 5,\n        \"next\": \"https://api.spotify.com/v1/search?offset=5&limit=5&query=Radiohead&type=artist&market=ID\",\n        \"offset\": 0,\n        \"previous\": null,\n        \"total\": 123,\n        \"items\": [\n            {\n                \"external_urls\": {\n                    \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n                },\n                \"followers\": {\n                    \"href\": null,\n                    \"total\": 17901891\n                },\n                \"genres\": [\n                    \"art rock\",\n                    \"alternative rock\"\n                ],\n                \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n                \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n                \"images\": [\n                    {\n                        \"url\": \"https://i.scdn.co/image/ab6761610000e5eb959527d2fabc9c64287e57b9\",\n                        \"height\": 640,\n                        \"width\": 640\n                    },\n                    {\n                        \"url\": \"https://i.scdn.co/image/ab67616100005174959527d2fabc9c64287e57b9\",\n                        \"height\": 320,\n                        \"width\": 320\n                    },\n                    {\n                        \"url\": \"https://i.scdn.co/image/ab6761610000f178959527d2fabc9c64287e57b9\",\n                        \"height\": 160,\n                        \"width\": 160\n                    }\n                ],\n                \"name\": \"Radiohead\",\n                \"popularity\": 87,\n                \"type\": \"artist\",\n                \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n            },\n            {\n                \"external_urls\": {\n                    \"spotify\": \"https://open.spotify.com/artist/4sEWznAKWWNcicTuLxzb6d\"\n                },\n                \"followers\": {\n                    \"href\": null,\n                    \"total\": 3655597\n                },\n                \"genres\": [\n                    \"indonesian pop\",\n                    \"malay\",\n                    \"indonesian rock\",\n                    \"indorock\"\n                ],\n                \"href\": \"https://api.spotify.com/v1/artists/4sEWznAKWWNcicTuLxzb6d\",\n                \"id\": \"4sEWznAKWWNcicTuLxzb6d\",\n                \"images\": [\n                    {\n                        \"url\": \"https://i.scdn.co/image/ab6761610000e5ebd63cba90d27bdf26effba4c7\",\n                        \"height\": 640,\n                        \"width\": 640\n                    },\n                    {\n                        \"url\": \"https://i.scdn.co/image/ab67616100005174d63cba90d27bdf26effba4c7\",\n                        \"height\": 320,\n                        \"width\": 320\n                    },\n                    {\n                        \"url\": \"https://i.scdn.co/image/ab6761610000f178d63cba90d27bdf26effba4c7\",\n                        \"height\": 160,\n                        \"width\": 160\n                    }\n                ],\n                \"name\": \"Nidji\",\n                \"popularity\": 69,\n                \"type\": \"artist\",\n                \"uri\": \"spotify:artist:4sEWznAKWWNcicTuLxzb6d\"\n            },\n            {\n                \"external_urls\": {\n                    \"spotify\": \"https://open.spotify.com/artist/7ooxTehMqHjPmA4cxdGUqg\"\n                },\n                \"followers\": {\n                    \"href\": null,\n                    \"total\": 345\n                },\n                \"genres\": [],\n                \"href\": \"https://api.spotify.com/v1/artists/7ooxTehMqHjPmA4cxdGUqg\",\n                \"id\": \"7ooxTehMqHjPmA4cxdGUqg\",\n                \"images\": [],\n                \"name\": \"Radiohead\",\n                \"popularity\": 7,\n                \"type\": \"artist\",\n                \"uri\": \"spotify:artist:7ooxTehMqHjPmA4cxdGUqg\"\n            },\n            {\n                \"external_urls\": {\n                    \"spotify\": \"https://open.spotify.com/artist/1DjZI46mVZZZYmmmygRnTw\"\n                },\n                \"followers\": {\n                    \"href\": null,\n                    \"total\": 875918\n                },\n                \"genres\": [\n                    \"indonesian indie\"\n                ],\n                \"href\": \"https://api.spotify.com/v1/artists/1DjZI46mVZZZYmmmygRnTw\",\n                \"id\": \"1DjZI46mVZZZYmmmygRnTw\",\n                \"images\": [\n                    {\n                        \"url\": \"https://i.scdn.co/image/ab6761610000e5ebd9a9a4eb30f0a26c250e47e1\",\n                        \"height\": 640,\n                        \"width\": 640\n                    },\n                    {\n                        \"url\": \"https://i.scdn.co/image/ab67616100005174d9a9a4eb30f0a26c250e47e1\",\n                        \"height\": 320,\n                        \"width\": 320\n                    },\n                    {\n                        \"url\": \"https://i.scdn.co/image/ab6761610000f178d9a9a4eb30f0a26c250e47e1\",\n                        \"height\": 160,\n                        \"width\": 160\n                    }\n                ],\n                \"name\": \"Reality Club\",\n                \"popularity\": 68,\n                \"type\": \"artist\",\n                \"uri\": \"spotify:artist:1DjZI46mVZZZYmmmygRnTw\"\n            },\n            {\n                \"external_urls\": {\n                    \"spotify\": \"https://open.spotify.com/artist/2DaxqgrOhkeH0fpeiQq2f4\"\n                },\n                \"followers\": {\n                    \"href\": null,\n                    \"total\": 15050705\n                },\n                \"genres\": [\n                    \"britpop\"\n                ],\n                \"href\": \"https://api.spotify.com/v1/artists/2DaxqgrOhkeH0fpeiQq2f4\",\n                \"id\": \"2DaxqgrOhkeH0fpeiQq2f4\",\n                \"images\": [\n                    {\n                        \"url\": \"https://i.scdn.co/image/ab6761610000e5eb23a08396d484aa0e81d73527\",\n                        \"height\": 640,\n                        \"width\": 640\n                    },\n                    {\n                        \"url\": \"https://i.scdn.co/image/ab6761610000517423a08396d484aa0e81d73527\",\n                        \"height\": 320,\n                        \"width\": 320\n                    },\n                    {\n                        \"url\": \"https://i.scdn.co/image/ab6761610000f17823a08396d484aa0e81d73527\",\n                        \"height\": 160,\n                        \"width\": 160\n                    }\n                ],\n                \"name\": \"Oasis\",\n                \"popularity\": 83,\n                \"type\": \"artist\",\n                \"uri\": \"spotify:artist:2DaxqgrOhkeH0fpeiQq2f4\"\n            }\n        ]\n    }\n}"
+        }
+      ]
     },
     {
       "name": "ALY-API-02 Get artist dari ID hasil search",
@@ -132,7 +246,104 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "ALY-API-02 Get artist dari ID hasil search",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/artists/{{artistId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "artists",
+                "{{artistId}}"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-IjY4ZGIwN2I3NGIyMzcxYWJiYjNmZGE5YmUxYWUzODdhIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"68db07b74b2371abbb3fda9be1ae387a\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=26"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 18:05:29 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"external_urls\": {\n        \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n    },\n    \"followers\": {\n        \"href\": null,\n        \"total\": 17901891\n    },\n    \"genres\": [\n        \"art rock\",\n        \"alternative rock\"\n    ],\n    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n    \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n    \"images\": [\n        {\n            \"url\": \"https://i.scdn.co/image/ab6761610000e5eb959527d2fabc9c64287e57b9\",\n            \"height\": 640,\n            \"width\": 640\n        },\n        {\n            \"url\": \"https://i.scdn.co/image/ab67616100005174959527d2fabc9c64287e57b9\",\n            \"height\": 320,\n            \"width\": 320\n        },\n        {\n            \"url\": \"https://i.scdn.co/image/ab6761610000f178959527d2fabc9c64287e57b9\",\n            \"height\": 160,\n            \"width\": 160\n        }\n    ],\n    \"name\": \"Radiohead\",\n    \"popularity\": 87,\n    \"type\": \"artist\",\n    \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n}"
+        }
+      ]
     },
     {
       "name": "ALY-API-03 Artist's albums dengan filter",
@@ -199,7 +410,119 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "ALY-API-03 Artist's albums dengan filter",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/artists/{{artistId}}/albums?include_groups=album&market={{market}}&limit=5",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "artists",
+                "{{artistId}}",
+                "albums"
+              ],
+              "query": [
+                {
+                  "key": "include_groups",
+                  "value": "album"
+                },
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                },
+                {
+                  "key": "limit",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-IjY1NWZlM2FhNWM4MTUyODI5M2Y4M2EwYzg0NzdmNmFlIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"655fe3aa5c81528293f83a0c8477f6ae\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=251"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 18:06:43 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb/albums?offset=0&limit=5&market=ID&include_groups=album\",\n    \"limit\": 5,\n    \"next\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb/albums?offset=5&limit=5&market=ID&include_groups=album\",\n    \"offset\": 0,\n    \"previous\": null,\n    \"total\": 15,\n    \"items\": [\n        {\n            \"album_type\": \"album\",\n            \"total_tracks\": 12,\n            \"is_playable\": true,\n            \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/album/5BLrEOEDKoDDg5T8PzdIHN\"\n            },\n            \"href\": \"https://api.spotify.com/v1/albums/5BLrEOEDKoDDg5T8PzdIHN\",\n            \"id\": \"5BLrEOEDKoDDg5T8PzdIHN\",\n            \"images\": [\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000b2732c700c64cffdee30cdd40031\",\n                    \"height\": 640,\n                    \"width\": 640\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00001e022c700c64cffdee30cdd40031\",\n                    \"height\": 300,\n                    \"width\": 300\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d000048512c700c64cffdee30cdd40031\",\n                    \"height\": 64,\n                    \"width\": 64\n                }\n            ],\n            \"name\": \"Hail to the Thief (Live Recordings 2003-2009)\",\n            \"release_date\": \"2025-08-13\",\n            \"release_date_precision\": \"day\",\n            \"type\": \"album\",\n            \"uri\": \"spotify:album:5BLrEOEDKoDDg5T8PzdIHN\",\n            \"artists\": [\n                {\n                    \"external_urls\": {\n                        \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n                    },\n                    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"name\": \"Radiohead\",\n                    \"type\": \"artist\",\n                    \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n                }\n            ],\n            \"album_group\": \"album\"\n        },\n        {\n            \"album_type\": \"album\",\n            \"total_tracks\": 34,\n            \"is_playable\": true,\n            \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/album/6ofEQubaL265rIW6WnCU8y\"\n            },\n            \"href\": \"https://api.spotify.com/v1/albums/6ofEQubaL265rIW6WnCU8y\",\n            \"id\": \"6ofEQubaL265rIW6WnCU8y\",\n            \"images\": [\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000b273bbaaa8bf9aedb07135d2c6d3\",\n                    \"height\": 640,\n                    \"width\": 640\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00001e02bbaaa8bf9aedb07135d2c6d3\",\n                    \"height\": 300,\n                    \"width\": 300\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00004851bbaaa8bf9aedb07135d2c6d3\",\n                    \"height\": 64,\n                    \"width\": 64\n                }\n            ],\n            \"name\": \"KID A MNESIA\",\n            \"release_date\": \"2021-11-05\",\n            \"release_date_precision\": \"day\",\n            \"type\": \"album\",\n            \"uri\": \"spotify:album:6ofEQubaL265rIW6WnCU8y\",\n            \"artists\": [\n                {\n                    \"external_urls\": {\n                        \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n                    },\n                    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"name\": \"Radiohead\",\n                    \"type\": \"artist\",\n                    \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n                }\n            ],\n            \"album_group\": \"album\"\n        },\n        {\n            \"album_type\": \"album\",\n            \"total_tracks\": 23,\n            \"is_playable\": true,\n            \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/album/0tzfI6NFJqcJkWb23R3lRZ\"\n            },\n            \"href\": \"https://api.spotify.com/v1/albums/0tzfI6NFJqcJkWb23R3lRZ\",\n            \"id\": \"0tzfI6NFJqcJkWb23R3lRZ\",\n            \"images\": [\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000b273ee58b8ce747da91d69a862cc\",\n                    \"height\": 640,\n                    \"width\": 640\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00001e02ee58b8ce747da91d69a862cc\",\n                    \"height\": 300,\n                    \"width\": 300\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00004851ee58b8ce747da91d69a862cc\",\n                    \"height\": 64,\n                    \"width\": 64\n                }\n            ],\n            \"name\": \"OK Computer OKNOTOK 1997 2017\",\n            \"release_date\": \"2017-06-23\",\n            \"release_date_precision\": \"day\",\n            \"type\": \"album\",\n            \"uri\": \"spotify:album:0tzfI6NFJqcJkWb23R3lRZ\",\n            \"artists\": [\n                {\n                    \"external_urls\": {\n                        \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n                    },\n                    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"name\": \"Radiohead\",\n                    \"type\": \"artist\",\n                    \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n                }\n            ],\n            \"album_group\": \"album\"\n        },\n        {\n            \"album_type\": \"album\",\n            \"total_tracks\": 11,\n            \"is_playable\": true,\n            \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/album/2ix8vWvvSp2Yo7rKMiWpkg\"\n            },\n            \"href\": \"https://api.spotify.com/v1/albums/2ix8vWvvSp2Yo7rKMiWpkg\",\n            \"id\": \"2ix8vWvvSp2Yo7rKMiWpkg\",\n            \"images\": [\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000b27345643f5cf119cbc9d2811c22\",\n                    \"height\": 640,\n                    \"width\": 640\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00001e0245643f5cf119cbc9d2811c22\",\n                    \"height\": 300,\n                    \"width\": 300\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000485145643f5cf119cbc9d2811c22\",\n                    \"height\": 64,\n                    \"width\": 64\n                }\n            ],\n            \"name\": \"A Moon Shaped Pool\",\n            \"release_date\": \"2016-05-08\",\n            \"release_date_precision\": \"day\",\n            \"type\": \"album\",\n            \"uri\": \"spotify:album:2ix8vWvvSp2Yo7rKMiWpkg\",\n            \"artists\": [\n                {\n                    \"external_urls\": {\n                        \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n                    },\n                    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"name\": \"Radiohead\",\n                    \"type\": \"artist\",\n                    \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n                }\n            ],\n            \"album_group\": \"album\"\n        },\n        {\n            \"album_type\": \"album\",\n            \"total_tracks\": 19,\n            \"is_playable\": true,\n            \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/album/566osTxDsfrtdBxPDMGufx\"\n            },\n            \"href\": \"https://api.spotify.com/v1/albums/566osTxDsfrtdBxPDMGufx\",\n            \"id\": \"566osTxDsfrtdBxPDMGufx\",\n            \"images\": [\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000b273e68afbb10983a0e1ac92b51e\",\n                    \"height\": 640,\n                    \"width\": 640\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00001e02e68afbb10983a0e1ac92b51e\",\n                    \"height\": 300,\n                    \"width\": 300\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00004851e68afbb10983a0e1ac92b51e\",\n                    \"height\": 64,\n                    \"width\": 64\n                }\n            ],\n            \"name\": \"TKOL RMX 1234567\",\n            \"release_date\": \"2011-10-10\",\n            \"release_date_precision\": \"day\",\n            \"type\": \"album\",\n            \"uri\": \"spotify:album:566osTxDsfrtdBxPDMGufx\",\n            \"artists\": [\n                {\n                    \"external_urls\": {\n                        \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n                    },\n                    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"name\": \"Radiohead\",\n                    \"type\": \"artist\",\n                    \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n                }\n            ],\n            \"album_group\": \"album\"\n        }\n    ]\n}"
+        }
+      ]
     },
     {
       "name": "ALY-API-04a Artist's albums paginasi (Page 1 - offset 0)",
@@ -263,7 +586,123 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "ALY-API-04a Artist's albums paginasi (Page 1 - offset 0)",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/artists/{{artistId}}/albums?include_groups=album&market={{market}}&limit=3&offset=0",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "artists",
+                "{{artistId}}",
+                "albums"
+              ],
+              "query": [
+                {
+                  "key": "include_groups",
+                  "value": "album"
+                },
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                },
+                {
+                  "key": "limit",
+                  "value": "3"
+                },
+                {
+                  "key": "offset",
+                  "value": "0"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-ImMxYjBiODBkNzU3OTk1Y2QyMjg4ZWVlMDllYWVlNjM1Ig==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"c1b0b80d757995cd2288eee09eaee635\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=132"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 18:06:56 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb/albums?offset=0&limit=3&market=ID&include_groups=album\",\n    \"limit\": 3,\n    \"next\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb/albums?offset=3&limit=3&market=ID&include_groups=album\",\n    \"offset\": 0,\n    \"previous\": null,\n    \"total\": 15,\n    \"items\": [\n        {\n            \"album_type\": \"album\",\n            \"total_tracks\": 12,\n            \"is_playable\": true,\n            \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/album/5BLrEOEDKoDDg5T8PzdIHN\"\n            },\n            \"href\": \"https://api.spotify.com/v1/albums/5BLrEOEDKoDDg5T8PzdIHN\",\n            \"id\": \"5BLrEOEDKoDDg5T8PzdIHN\",\n            \"images\": [\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000b2732c700c64cffdee30cdd40031\",\n                    \"height\": 640,\n                    \"width\": 640\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00001e022c700c64cffdee30cdd40031\",\n                    \"height\": 300,\n                    \"width\": 300\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d000048512c700c64cffdee30cdd40031\",\n                    \"height\": 64,\n                    \"width\": 64\n                }\n            ],\n            \"name\": \"Hail to the Thief (Live Recordings 2003-2009)\",\n            \"release_date\": \"2025-08-13\",\n            \"release_date_precision\": \"day\",\n            \"type\": \"album\",\n            \"uri\": \"spotify:album:5BLrEOEDKoDDg5T8PzdIHN\",\n            \"artists\": [\n                {\n                    \"external_urls\": {\n                        \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n                    },\n                    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"name\": \"Radiohead\",\n                    \"type\": \"artist\",\n                    \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n                }\n            ],\n            \"album_group\": \"album\"\n        },\n        {\n            \"album_type\": \"album\",\n            \"total_tracks\": 34,\n            \"is_playable\": true,\n            \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/album/6ofEQubaL265rIW6WnCU8y\"\n            },\n            \"href\": \"https://api.spotify.com/v1/albums/6ofEQubaL265rIW6WnCU8y\",\n            \"id\": \"6ofEQubaL265rIW6WnCU8y\",\n            \"images\": [\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000b273bbaaa8bf9aedb07135d2c6d3\",\n                    \"height\": 640,\n                    \"width\": 640\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00001e02bbaaa8bf9aedb07135d2c6d3\",\n                    \"height\": 300,\n                    \"width\": 300\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00004851bbaaa8bf9aedb07135d2c6d3\",\n                    \"height\": 64,\n                    \"width\": 64\n                }\n            ],\n            \"name\": \"KID A MNESIA\",\n            \"release_date\": \"2021-11-05\",\n            \"release_date_precision\": \"day\",\n            \"type\": \"album\",\n            \"uri\": \"spotify:album:6ofEQubaL265rIW6WnCU8y\",\n            \"artists\": [\n                {\n                    \"external_urls\": {\n                        \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n                    },\n                    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"name\": \"Radiohead\",\n                    \"type\": \"artist\",\n                    \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n                }\n            ],\n            \"album_group\": \"album\"\n        },\n        {\n            \"album_type\": \"album\",\n            \"total_tracks\": 23,\n            \"is_playable\": true,\n            \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/album/0tzfI6NFJqcJkWb23R3lRZ\"\n            },\n            \"href\": \"https://api.spotify.com/v1/albums/0tzfI6NFJqcJkWb23R3lRZ\",\n            \"id\": \"0tzfI6NFJqcJkWb23R3lRZ\",\n            \"images\": [\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000b273ee58b8ce747da91d69a862cc\",\n                    \"height\": 640,\n                    \"width\": 640\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00001e02ee58b8ce747da91d69a862cc\",\n                    \"height\": 300,\n                    \"width\": 300\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00004851ee58b8ce747da91d69a862cc\",\n                    \"height\": 64,\n                    \"width\": 64\n                }\n            ],\n            \"name\": \"OK Computer OKNOTOK 1997 2017\",\n            \"release_date\": \"2017-06-23\",\n            \"release_date_precision\": \"day\",\n            \"type\": \"album\",\n            \"uri\": \"spotify:album:0tzfI6NFJqcJkWb23R3lRZ\",\n            \"artists\": [\n                {\n                    \"external_urls\": {\n                        \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n                    },\n                    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"name\": \"Radiohead\",\n                    \"type\": \"artist\",\n                    \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n                }\n            ],\n            \"album_group\": \"album\"\n        }\n    ]\n}"
+        }
+      ]
     },
     {
       "name": "ALY-API-04b Artist's albums paginasi (Page 2 - offset 3)",
@@ -330,7 +769,123 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "ALY-API-04b Artist's albums paginasi (Page 2 - offset 3)",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/artists/{{artistId}}/albums?include_groups=album&market={{market}}&limit=3&offset=3",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "artists",
+                "{{artistId}}",
+                "albums"
+              ],
+              "query": [
+                {
+                  "key": "include_groups",
+                  "value": "album"
+                },
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                },
+                {
+                  "key": "limit",
+                  "value": "3"
+                },
+                {
+                  "key": "offset",
+                  "value": "3"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-IjBhYTE5YzcxYjBiY2I3YmJhNjVjNTE3OTg1OTdhNTlkIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"0aa19c71b0bcb7bba65c51798597a59d\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=29"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 18:07:09 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb/albums?offset=3&limit=3&market=ID&include_groups=album\",\n    \"limit\": 3,\n    \"next\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb/albums?offset=6&limit=3&market=ID&include_groups=album\",\n    \"offset\": 3,\n    \"previous\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb/albums?offset=0&limit=3&market=ID&include_groups=album\",\n    \"total\": 15,\n    \"items\": [\n        {\n            \"album_type\": \"album\",\n            \"total_tracks\": 11,\n            \"is_playable\": true,\n            \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/album/2ix8vWvvSp2Yo7rKMiWpkg\"\n            },\n            \"href\": \"https://api.spotify.com/v1/albums/2ix8vWvvSp2Yo7rKMiWpkg\",\n            \"id\": \"2ix8vWvvSp2Yo7rKMiWpkg\",\n            \"images\": [\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000b27345643f5cf119cbc9d2811c22\",\n                    \"height\": 640,\n                    \"width\": 640\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00001e0245643f5cf119cbc9d2811c22\",\n                    \"height\": 300,\n                    \"width\": 300\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000485145643f5cf119cbc9d2811c22\",\n                    \"height\": 64,\n                    \"width\": 64\n                }\n            ],\n            \"name\": \"A Moon Shaped Pool\",\n            \"release_date\": \"2016-05-08\",\n            \"release_date_precision\": \"day\",\n            \"type\": \"album\",\n            \"uri\": \"spotify:album:2ix8vWvvSp2Yo7rKMiWpkg\",\n            \"artists\": [\n                {\n                    \"external_urls\": {\n                        \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n                    },\n                    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"name\": \"Radiohead\",\n                    \"type\": \"artist\",\n                    \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n                }\n            ],\n            \"album_group\": \"album\"\n        },\n        {\n            \"album_type\": \"album\",\n            \"total_tracks\": 19,\n            \"is_playable\": true,\n            \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/album/566osTxDsfrtdBxPDMGufx\"\n            },\n            \"href\": \"https://api.spotify.com/v1/albums/566osTxDsfrtdBxPDMGufx\",\n            \"id\": \"566osTxDsfrtdBxPDMGufx\",\n            \"images\": [\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000b273e68afbb10983a0e1ac92b51e\",\n                    \"height\": 640,\n                    \"width\": 640\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00001e02e68afbb10983a0e1ac92b51e\",\n                    \"height\": 300,\n                    \"width\": 300\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00004851e68afbb10983a0e1ac92b51e\",\n                    \"height\": 64,\n                    \"width\": 64\n                }\n            ],\n            \"name\": \"TKOL RMX 1234567\",\n            \"release_date\": \"2011-10-10\",\n            \"release_date_precision\": \"day\",\n            \"type\": \"album\",\n            \"uri\": \"spotify:album:566osTxDsfrtdBxPDMGufx\",\n            \"artists\": [\n                {\n                    \"external_urls\": {\n                        \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n                    },\n                    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"name\": \"Radiohead\",\n                    \"type\": \"artist\",\n                    \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n                }\n            ],\n            \"album_group\": \"album\"\n        },\n        {\n            \"album_type\": \"album\",\n            \"total_tracks\": 8,\n            \"is_playable\": true,\n            \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/album/3P17levwUPzmFfLYdAK3A7\"\n            },\n            \"href\": \"https://api.spotify.com/v1/albums/3P17levwUPzmFfLYdAK3A7\",\n            \"id\": \"3P17levwUPzmFfLYdAK3A7\",\n            \"images\": [\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d0000b273a9be6a9b8b5831a4c431ab9f\",\n                    \"height\": 640,\n                    \"width\": 640\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00001e02a9be6a9b8b5831a4c431ab9f\",\n                    \"height\": 300,\n                    \"width\": 300\n                },\n                {\n                    \"url\": \"https://i.scdn.co/image/ab67616d00004851a9be6a9b8b5831a4c431ab9f\",\n                    \"height\": 64,\n                    \"width\": 64\n                }\n            ],\n            \"name\": \"The King Of Limbs\",\n            \"release_date\": \"2011-02-18\",\n            \"release_date_precision\": \"day\",\n            \"type\": \"album\",\n            \"uri\": \"spotify:album:3P17levwUPzmFfLYdAK3A7\",\n            \"artists\": [\n                {\n                    \"external_urls\": {\n                        \"spotify\": \"https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb\"\n                    },\n                    \"href\": \"https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"id\": \"4Z8W4fKeB5YxbusRsdQVPb\",\n                    \"name\": \"Radiohead\",\n                    \"type\": \"artist\",\n                    \"uri\": \"spotify:artist:4Z8W4fKeB5YxbusRsdQVPb\"\n                }\n            ],\n            \"album_group\": \"album\"\n        }\n    ]\n}"
+        }
+      ]
     },
     {
       "name": "ALY-API-05 Search tanpa parameter wajib q",
@@ -382,7 +937,93 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "ALY-API-05 Search tanpa parameter wajib q",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/search?type=artist&market={{market}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "type",
+                  "value": "artist"
+                },
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                }
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "private, max-age=0"
+            },
+            {
+              "key": "vary",
+              "value": "origin, Accept-Encoding"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=28"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 18:07:22 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"error\": {\n        \"status\": 400,\n        \"message\": \"No search query\"\n    }\n}"
+        }
+      ]
     }
   ],
   "auth": {
@@ -395,6 +1036,30 @@
       }
     ]
   },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
   "variable": [
     {
       "key": "baseUrl",

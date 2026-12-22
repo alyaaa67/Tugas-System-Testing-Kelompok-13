@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ALY-UI-03_Add_Track_2</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Ratu Alya Premaswara</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Ratu Alya Premaswara</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>92ba38e7-8811-4c87-8e3c-87cf29812ef6</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>92ba38e7-8811-4c87-8e3c-87cf29812ef6</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>463c544c-9909-4f10-bb77-8146226ee342</testCaseGuid>
+</TestCaseEntity>
