@@ -98,7 +98,121 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "RIZ-API-01 Search track valid",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/search?q={{queryTrack}}&type=track&market={{market}}&limit=5",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "{{queryTrack}}"
+                },
+                {
+                  "key": "type",
+                  "value": "track"
+                },
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                },
+                {
+                  "key": "limit",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-IjhlNjRkNzRhMzA5NGQ5OTNiZTY1YzA5MWYxNWI1NzVkIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"8e64d74a3094d993be65c091f15b575d\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=444"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 17:40:34 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"tracks\": {\n    \"href\": \"https://api.spotify.com/v1/search?offset=0&limit=5&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"limit\": 5,\n    \"next\": \"https://api.spotify.com/v1/search?offset=5&limit=5&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"offset\": 0,\n    \"previous\": null,\n    \"total\": 14,\n    \"items\": [\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n              \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n              \"name\": \"Juice WRLD\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/6tkjU4Umpo79wwkgPMV3nZ\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/6tkjU4Umpo79wwkgPMV3nZ\",\n          \"id\": \"6tkjU4Umpo79wwkgPMV3nZ\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851f7db43292a6a99b21b51d5b4\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Goodbye & Good Riddance\",\n          \"release_date\": \"2018-12-10\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 17,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:6tkjU4Umpo79wwkgPMV3nZ\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 239835,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG11800685\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/285pBltuF7vW8TeWk8hdRR\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/285pBltuF7vW8TeWk8hdRR\",\n        \"id\": \"285pBltuF7vW8TeWk8hdRR\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 84,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:285pBltuF7vW8TeWk8hdRR\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n              \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n              \"name\": \"Juice WRLD\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/5v9IfhMyxAkE9CbLjfNChR\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/5v9IfhMyxAkE9CbLjfNChR\",\n          \"id\": \"5v9IfhMyxAkE9CbLjfNChR\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273a782c3b830a9b62630e296f7\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02a782c3b830a9b62630e296f7\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851a782c3b830a9b62630e296f7\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Goodbye & Good Riddance (5 Year Anniversary Edition)\",\n          \"release_date\": \"2023-05-18\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 20,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:5v9IfhMyxAkE9CbLjfNChR\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 239835,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG11800685\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/79CzbTOcQbkkkjLCPyn19y\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/79CzbTOcQbkkkjLCPyn19y\",\n        \"id\": \"79CzbTOcQbkkkjLCPyn19y\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 44,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:79CzbTOcQbkkkjLCPyn19y\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/2vxh38hZKAV0DlSpnv7cqT\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/2vxh38hZKAV0DlSpnv7cqT\",\n              \"id\": \"2vxh38hZKAV0DlSpnv7cqT\",\n              \"name\": \"Lxst\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:2vxh38hZKAV0DlSpnv7cqT\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/15fC901Tdfm6erudfJmdpm\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/15fC901Tdfm6erudfJmdpm\",\n          \"id\": \"15fC901Tdfm6erudfJmdpm\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273655901ccdc445beb00248160\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02655901ccdc445beb00248160\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851655901ccdc445beb00248160\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Lost\",\n          \"release_date\": \"2020-01-24\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 10,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:15fC901Tdfm6erudfJmdpm\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2vxh38hZKAV0DlSpnv7cqT\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2vxh38hZKAV0DlSpnv7cqT\",\n            \"id\": \"2vxh38hZKAV0DlSpnv7cqT\",\n            \"name\": \"Lxst\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2vxh38hZKAV0DlSpnv7cqT\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 180757,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"QZFZ71905544\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/3uZPXiQoMknxp2Qhv04Bl6\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/3uZPXiQoMknxp2Qhv04Bl6\",\n        \"id\": \"3uZPXiQoMknxp2Qhv04Bl6\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Sun Kissed\",\n        \"popularity\": 38,\n        \"preview_url\": null,\n        \"track_number\": 9,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:3uZPXiQoMknxp2Qhv04Bl6\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/7EXEUb9E89RG5kLnnkt0MU\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/7EXEUb9E89RG5kLnnkt0MU\",\n              \"id\": \"7EXEUb9E89RG5kLnnkt0MU\",\n              \"name\": \"TishiSSJ\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:7EXEUb9E89RG5kLnnkt0MU\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/25c6GIFWjK8AYphibuTOPy\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/25c6GIFWjK8AYphibuTOPy\",\n          \"id\": \"25c6GIFWjK8AYphibuTOPy\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273403ff0264419369a3e240607\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02403ff0264419369a3e240607\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851403ff0264419369a3e240607\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Cursed\",\n          \"release_date\": \"2026-03-20\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 1,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:25c6GIFWjK8AYphibuTOPy\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/7EXEUb9E89RG5kLnnkt0MU\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/7EXEUb9E89RG5kLnnkt0MU\",\n            \"id\": \"7EXEUb9E89RG5kLnnkt0MU\",\n            \"name\": \"TishiSSJ\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:7EXEUb9E89RG5kLnnkt0MU\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 229828,\n        \"explicit\": false,\n        \"external_ids\": {\n          \"isrc\": \"DEKB72609245\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/4B1P0qIFlbVtp0Jp7rTkMp\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/4B1P0qIFlbVtp0Jp7rTkMp\",\n        \"id\": \"4B1P0qIFlbVtp0Jp7rTkMp\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Cursed\",\n        \"popularity\": 52,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:4B1P0qIFlbVtp0Jp7rTkMp\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/2EhcjdNTBCdiOlCU8Yhnvy\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/2EhcjdNTBCdiOlCU8Yhnvy\",\n              \"id\": \"2EhcjdNTBCdiOlCU8Yhnvy\",\n              \"name\": \"Yung Met\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:2EhcjdNTBCdiOlCU8Yhnvy\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/5cXrkld17lJjVYd36ywB5x\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/5cXrkld17lJjVYd36ywB5x\",\n          \"id\": \"5cXrkld17lJjVYd36ywB5x\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273833047592dcba6bcf5f3662d\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02833047592dcba6bcf5f3662d\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851833047592dcba6bcf5f3662d\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"King Street\",\n          \"release_date\": \"2021-03-29\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 5,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:5cXrkld17lJjVYd36ywB5x\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2EhcjdNTBCdiOlCU8Yhnvy\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2EhcjdNTBCdiOlCU8Yhnvy\",\n            \"id\": \"2EhcjdNTBCdiOlCU8Yhnvy\",\n            \"name\": \"Yung Met\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2EhcjdNTBCdiOlCU8Yhnvy\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 182124,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"QZES62135356\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/7rt6GKCkYM7fGfMIDwlZBS\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/7rt6GKCkYM7fGfMIDwlZBS\",\n        \"id\": \"7rt6GKCkYM7fGfMIDwlZBS\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Nostalgia Feed\",\n        \"popularity\": 0,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:7rt6GKCkYM7fGfMIDwlZBS\"\n      }\n    ]\n  }\n}"
+        }
+      ]
     },
     {
       "name": "RIZ-API-02d Search track valid",
@@ -195,7 +309,125 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "RIZ-API-02d Search track valid",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/search?q={{queryTrack}}&type=track&market={{market}}&limit=5&offset=5",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "{{queryTrack}}"
+                },
+                {
+                  "key": "type",
+                  "value": "track"
+                },
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                },
+                {
+                  "key": "limit",
+                  "value": "5"
+                },
+                {
+                  "key": "offset",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-ImNjZjJjMWVkOTI4YTZkOThkYjIzYjU2ZGE4NGI5YTVhIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"ccf2c1ed928a6d98db23b56da84b9a5a\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=350"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 17:41:23 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"tracks\": {\n    \"href\": \"https://api.spotify.com/v1/search?offset=5&limit=5&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"limit\": 5,\n    \"next\": \"https://api.spotify.com/v1/search?offset=10&limit=5&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"offset\": 5,\n    \"previous\": \"https://api.spotify.com/v1/search?offset=0&limit=5&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"total\": 588,\n    \"items\": [\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n              \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n              \"name\": \"Juice WRLD\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/7aObAFaIOcczMSDnfXz5z6\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/7aObAFaIOcczMSDnfXz5z6\",\n          \"id\": \"7aObAFaIOcczMSDnfXz5z6\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273bf640cd39d097f99c6f6e48f\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02bf640cd39d097f99c6f6e48f\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851bf640cd39d097f99c6f6e48f\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Goodbye & Good Riddance (Anniversary)\",\n          \"release_date\": \"2021-05-28\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 18,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:7aObAFaIOcczMSDnfXz5z6\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          },\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4O15NlyKLIASxsJ0PrXPfz\",\n            \"id\": \"4O15NlyKLIASxsJ0PrXPfz\",\n            \"name\": \"Lil Uzi Vert\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4O15NlyKLIASxsJ0PrXPfz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 240437,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG12100801\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/1jKlRcH7X78ps1yKBTWyUV\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/1jKlRcH7X78ps1yKBTWyUV\",\n        \"id\": \"1jKlRcH7X78ps1yKBTWyUV\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams (feat. Lil Uzi Vert) - Remix\",\n        \"popularity\": 63,\n        \"preview_url\": null,\n        \"track_number\": 18,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:1jKlRcH7X78ps1yKBTWyUV\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"compilation\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of\",\n              \"id\": \"0LyfQWJT6nXafLPZqxe9Of\",\n              \"name\": \"Various Artists\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:0LyfQWJT6nXafLPZqxe9Of\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/1ailUbKGUaBxpkSd0Mgota\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/1ailUbKGUaBxpkSd0Mgota\",\n          \"id\": \"1ailUbKGUaBxpkSd0Mgota\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b2739b80ac0a1e7feef7d778ede8\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e029b80ac0a1e7feef7d778ede8\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d000048519b80ac0a1e7feef7d778ede8\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Hip Hop 2022\",\n          \"release_date\": \"2022-06-10\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 36,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:1ailUbKGUaBxpkSd0Mgota\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 239835,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG11800685\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/0D38vMoJkeN98vTgnuU6e3\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/0D38vMoJkeN98vTgnuU6e3\",\n        \"id\": \"0D38vMoJkeN98vTgnuU6e3\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 42,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:0D38vMoJkeN98vTgnuU6e3\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/5dLfdoRqimRnbTC19bdbRD\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/5dLfdoRqimRnbTC19bdbRD\",\n              \"id\": \"5dLfdoRqimRnbTC19bdbRD\",\n              \"name\": \"Gustixa\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:5dLfdoRqimRnbTC19bdbRD\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/15UbVxs9tYky0zjW6muD5J\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/15UbVxs9tYky0zjW6muD5J\",\n          \"id\": \"15UbVxs9tYky0zjW6muD5J\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b2730e18bf7a26c04c5ea4dd958a\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e020e18bf7a26c04c5ea4dd958a\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d000048510e18bf7a26c04c5ea4dd958a\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Lucid Dreams\",\n          \"release_date\": \"2021-12-06\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 1,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:15UbVxs9tYky0zjW6muD5J\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/5dLfdoRqimRnbTC19bdbRD\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/5dLfdoRqimRnbTC19bdbRD\",\n            \"id\": \"5dLfdoRqimRnbTC19bdbRD\",\n            \"name\": \"Gustixa\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:5dLfdoRqimRnbTC19bdbRD\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 206844,\n        \"explicit\": false,\n        \"external_ids\": {\n          \"isrc\": \"QZRP42168969\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/6dFFB9Wn8vZrMLmIFL4YrT\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/6dFFB9Wn8vZrMLmIFL4YrT\",\n        \"id\": \"6dFFB9Wn8vZrMLmIFL4YrT\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 45,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:6dFFB9Wn8vZrMLmIFL4YrT\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/7EXEUb9E89RG5kLnnkt0MU\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/7EXEUb9E89RG5kLnnkt0MU\",\n              \"id\": \"7EXEUb9E89RG5kLnnkt0MU\",\n              \"name\": \"TishiSSJ\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:7EXEUb9E89RG5kLnnkt0MU\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/25c6GIFWjK8AYphibuTOPy\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/25c6GIFWjK8AYphibuTOPy\",\n          \"id\": \"25c6GIFWjK8AYphibuTOPy\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273403ff0264419369a3e240607\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02403ff0264419369a3e240607\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851403ff0264419369a3e240607\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Cursed\",\n          \"release_date\": \"2026-03-20\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 1,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:25c6GIFWjK8AYphibuTOPy\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/7EXEUb9E89RG5kLnnkt0MU\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/7EXEUb9E89RG5kLnnkt0MU\",\n            \"id\": \"7EXEUb9E89RG5kLnnkt0MU\",\n            \"name\": \"TishiSSJ\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:7EXEUb9E89RG5kLnnkt0MU\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 229828,\n        \"explicit\": false,\n        \"external_ids\": {\n          \"isrc\": \"DEKB72609245\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/4B1P0qIFlbVtp0Jp7rTkMp\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/4B1P0qIFlbVtp0Jp7rTkMp\",\n        \"id\": \"4B1P0qIFlbVtp0Jp7rTkMp\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Cursed\",\n        \"popularity\": 52,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:4B1P0qIFlbVtp0Jp7rTkMp\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/0sKsReKseslDlhxmbN6wLk\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/0sKsReKseslDlhxmbN6wLk\",\n              \"id\": \"0sKsReKseslDlhxmbN6wLk\",\n              \"name\": \"BabyTron\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:0sKsReKseslDlhxmbN6wLk\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/0DzHH2jGTa8lbOEs4yLFck\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/0DzHH2jGTa8lbOEs4yLFck\",\n          \"id\": \"0DzHH2jGTa8lbOEs4yLFck\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273fe29936cddb90c826330533c\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02fe29936cddb90c826330533c\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851fe29936cddb90c826330533c\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"New Year, Same You\",\n          \"release_date\": \"2020-01-01\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 1,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:0DzHH2jGTa8lbOEs4yLFck\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/0sKsReKseslDlhxmbN6wLk\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/0sKsReKseslDlhxmbN6wLk\",\n            \"id\": \"0sKsReKseslDlhxmbN6wLk\",\n            \"name\": \"BabyTron\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:0sKsReKseslDlhxmbN6wLk\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 180271,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"QZFYW2012645\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/2i4LwgOzCTJYbmZrISi1Ff\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/2i4LwgOzCTJYbmZrISi1Ff\",\n        \"id\": \"2i4LwgOzCTJYbmZrISi1Ff\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"New Year, Same You\",\n        \"popularity\": 34,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:2i4LwgOzCTJYbmZrISi1Ff\"\n      }\n    ]\n  }\n}"
+        }
+      ]
     },
     {
       "name": "RIZ-API-02c Search track valid",
@@ -285,7 +517,125 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "RIZ-API-02c Search track valid",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/search?q={{queryTrack}}&type=track&market={{market}}&limit=5&offset=0",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "{{queryTrack}}"
+                },
+                {
+                  "key": "type",
+                  "value": "track"
+                },
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                },
+                {
+                  "key": "limit",
+                  "value": "5"
+                },
+                {
+                  "key": "offset",
+                  "value": "0"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-IjhlNjRkNzRhMzA5NGQ5OTNiZTY1YzA5MWYxNWI1NzVkIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"8e64d74a3094d993be65c091f15b575d\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=330"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 17:41:42 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"tracks\": {\n    \"href\": \"https://api.spotify.com/v1/search?offset=0&limit=5&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"limit\": 5,\n    \"next\": \"https://api.spotify.com/v1/search?offset=5&limit=5&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"offset\": 0,\n    \"previous\": null,\n    \"total\": 14,\n    \"items\": [\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n              \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n              \"name\": \"Juice WRLD\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/6tkjU4Umpo79wwkgPMV3nZ\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/6tkjU4Umpo79wwkgPMV3nZ\",\n          \"id\": \"6tkjU4Umpo79wwkgPMV3nZ\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851f7db43292a6a99b21b51d5b4\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Goodbye & Good Riddance\",\n          \"release_date\": \"2018-12-10\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 17,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:6tkjU4Umpo79wwkgPMV3nZ\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 239835,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG11800685\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/285pBltuF7vW8TeWk8hdRR\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/285pBltuF7vW8TeWk8hdRR\",\n        \"id\": \"285pBltuF7vW8TeWk8hdRR\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 84,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:285pBltuF7vW8TeWk8hdRR\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n              \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n              \"name\": \"Juice WRLD\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/5v9IfhMyxAkE9CbLjfNChR\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/5v9IfhMyxAkE9CbLjfNChR\",\n          \"id\": \"5v9IfhMyxAkE9CbLjfNChR\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273a782c3b830a9b62630e296f7\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02a782c3b830a9b62630e296f7\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851a782c3b830a9b62630e296f7\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Goodbye & Good Riddance (5 Year Anniversary Edition)\",\n          \"release_date\": \"2023-05-18\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 20,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:5v9IfhMyxAkE9CbLjfNChR\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 239835,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG11800685\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/79CzbTOcQbkkkjLCPyn19y\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/79CzbTOcQbkkkjLCPyn19y\",\n        \"id\": \"79CzbTOcQbkkkjLCPyn19y\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 44,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:79CzbTOcQbkkkjLCPyn19y\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/2vxh38hZKAV0DlSpnv7cqT\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/2vxh38hZKAV0DlSpnv7cqT\",\n              \"id\": \"2vxh38hZKAV0DlSpnv7cqT\",\n              \"name\": \"Lxst\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:2vxh38hZKAV0DlSpnv7cqT\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/15fC901Tdfm6erudfJmdpm\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/15fC901Tdfm6erudfJmdpm\",\n          \"id\": \"15fC901Tdfm6erudfJmdpm\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273655901ccdc445beb00248160\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02655901ccdc445beb00248160\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851655901ccdc445beb00248160\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Lost\",\n          \"release_date\": \"2020-01-24\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 10,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:15fC901Tdfm6erudfJmdpm\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2vxh38hZKAV0DlSpnv7cqT\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2vxh38hZKAV0DlSpnv7cqT\",\n            \"id\": \"2vxh38hZKAV0DlSpnv7cqT\",\n            \"name\": \"Lxst\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2vxh38hZKAV0DlSpnv7cqT\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 180757,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"QZFZ71905544\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/3uZPXiQoMknxp2Qhv04Bl6\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/3uZPXiQoMknxp2Qhv04Bl6\",\n        \"id\": \"3uZPXiQoMknxp2Qhv04Bl6\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Sun Kissed\",\n        \"popularity\": 38,\n        \"preview_url\": null,\n        \"track_number\": 9,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:3uZPXiQoMknxp2Qhv04Bl6\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/7EXEUb9E89RG5kLnnkt0MU\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/7EXEUb9E89RG5kLnnkt0MU\",\n              \"id\": \"7EXEUb9E89RG5kLnnkt0MU\",\n              \"name\": \"TishiSSJ\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:7EXEUb9E89RG5kLnnkt0MU\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/25c6GIFWjK8AYphibuTOPy\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/25c6GIFWjK8AYphibuTOPy\",\n          \"id\": \"25c6GIFWjK8AYphibuTOPy\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273403ff0264419369a3e240607\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02403ff0264419369a3e240607\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851403ff0264419369a3e240607\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Cursed\",\n          \"release_date\": \"2026-03-20\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 1,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:25c6GIFWjK8AYphibuTOPy\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/7EXEUb9E89RG5kLnnkt0MU\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/7EXEUb9E89RG5kLnnkt0MU\",\n            \"id\": \"7EXEUb9E89RG5kLnnkt0MU\",\n            \"name\": \"TishiSSJ\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:7EXEUb9E89RG5kLnnkt0MU\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 229828,\n        \"explicit\": false,\n        \"external_ids\": {\n          \"isrc\": \"DEKB72609245\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/4B1P0qIFlbVtp0Jp7rTkMp\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/4B1P0qIFlbVtp0Jp7rTkMp\",\n        \"id\": \"4B1P0qIFlbVtp0Jp7rTkMp\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Cursed\",\n        \"popularity\": 52,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:4B1P0qIFlbVtp0Jp7rTkMp\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/2EhcjdNTBCdiOlCU8Yhnvy\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/2EhcjdNTBCdiOlCU8Yhnvy\",\n              \"id\": \"2EhcjdNTBCdiOlCU8Yhnvy\",\n              \"name\": \"Yung Met\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:2EhcjdNTBCdiOlCU8Yhnvy\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/5cXrkld17lJjVYd36ywB5x\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/5cXrkld17lJjVYd36ywB5x\",\n          \"id\": \"5cXrkld17lJjVYd36ywB5x\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273833047592dcba6bcf5f3662d\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02833047592dcba6bcf5f3662d\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851833047592dcba6bcf5f3662d\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"King Street\",\n          \"release_date\": \"2021-03-29\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 5,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:5cXrkld17lJjVYd36ywB5x\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2EhcjdNTBCdiOlCU8Yhnvy\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2EhcjdNTBCdiOlCU8Yhnvy\",\n            \"id\": \"2EhcjdNTBCdiOlCU8Yhnvy\",\n            \"name\": \"Yung Met\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2EhcjdNTBCdiOlCU8Yhnvy\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 182124,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"QZES62135356\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/7rt6GKCkYM7fGfMIDwlZBS\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/7rt6GKCkYM7fGfMIDwlZBS\",\n        \"id\": \"7rt6GKCkYM7fGfMIDwlZBS\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Nostalgia Feed\",\n        \"popularity\": 0,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:7rt6GKCkYM7fGfMIDwlZBS\"\n      }\n    ]\n  }\n}"
+        }
+      ]
     },
     {
       "name": "RIZ-API-02b Search track valid",
@@ -378,7 +728,121 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "RIZ-API-02b Search track valid",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/search?q={{queryTrack}}&type=track&market={{market}}&limit=5",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "{{queryTrack}}"
+                },
+                {
+                  "key": "type",
+                  "value": "track"
+                },
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                },
+                {
+                  "key": "limit",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-IjhlNjRkNzRhMzA5NGQ5OTNiZTY1YzA5MWYxNWI1NzVkIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"8e64d74a3094d993be65c091f15b575d\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=204"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 17:47:28 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"tracks\": {\n    \"href\": \"https://api.spotify.com/v1/search?offset=0&limit=5&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"limit\": 5,\n    \"next\": \"https://api.spotify.com/v1/search?offset=5&limit=5&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"offset\": 0,\n    \"previous\": null,\n    \"total\": 14,\n    \"items\": [\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n              \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n              \"name\": \"Juice WRLD\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/6tkjU4Umpo79wwkgPMV3nZ\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/6tkjU4Umpo79wwkgPMV3nZ\",\n          \"id\": \"6tkjU4Umpo79wwkgPMV3nZ\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851f7db43292a6a99b21b51d5b4\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Goodbye & Good Riddance\",\n          \"release_date\": \"2018-12-10\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 17,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:6tkjU4Umpo79wwkgPMV3nZ\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 239835,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG11800685\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/285pBltuF7vW8TeWk8hdRR\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/285pBltuF7vW8TeWk8hdRR\",\n        \"id\": \"285pBltuF7vW8TeWk8hdRR\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 84,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:285pBltuF7vW8TeWk8hdRR\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n              \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n              \"name\": \"Juice WRLD\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/5v9IfhMyxAkE9CbLjfNChR\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/5v9IfhMyxAkE9CbLjfNChR\",\n          \"id\": \"5v9IfhMyxAkE9CbLjfNChR\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273a782c3b830a9b62630e296f7\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02a782c3b830a9b62630e296f7\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851a782c3b830a9b62630e296f7\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Goodbye & Good Riddance (5 Year Anniversary Edition)\",\n          \"release_date\": \"2023-05-18\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 20,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:5v9IfhMyxAkE9CbLjfNChR\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 239835,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG11800685\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/79CzbTOcQbkkkjLCPyn19y\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/79CzbTOcQbkkkjLCPyn19y\",\n        \"id\": \"79CzbTOcQbkkkjLCPyn19y\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 44,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:79CzbTOcQbkkkjLCPyn19y\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/2vxh38hZKAV0DlSpnv7cqT\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/2vxh38hZKAV0DlSpnv7cqT\",\n              \"id\": \"2vxh38hZKAV0DlSpnv7cqT\",\n              \"name\": \"Lxst\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:2vxh38hZKAV0DlSpnv7cqT\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/15fC901Tdfm6erudfJmdpm\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/15fC901Tdfm6erudfJmdpm\",\n          \"id\": \"15fC901Tdfm6erudfJmdpm\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273655901ccdc445beb00248160\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02655901ccdc445beb00248160\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851655901ccdc445beb00248160\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Lost\",\n          \"release_date\": \"2020-01-24\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 10,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:15fC901Tdfm6erudfJmdpm\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2vxh38hZKAV0DlSpnv7cqT\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2vxh38hZKAV0DlSpnv7cqT\",\n            \"id\": \"2vxh38hZKAV0DlSpnv7cqT\",\n            \"name\": \"Lxst\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2vxh38hZKAV0DlSpnv7cqT\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 180757,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"QZFZ71905544\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/3uZPXiQoMknxp2Qhv04Bl6\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/3uZPXiQoMknxp2Qhv04Bl6\",\n        \"id\": \"3uZPXiQoMknxp2Qhv04Bl6\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Sun Kissed\",\n        \"popularity\": 38,\n        \"preview_url\": null,\n        \"track_number\": 9,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:3uZPXiQoMknxp2Qhv04Bl6\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/7EXEUb9E89RG5kLnnkt0MU\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/7EXEUb9E89RG5kLnnkt0MU\",\n              \"id\": \"7EXEUb9E89RG5kLnnkt0MU\",\n              \"name\": \"TishiSSJ\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:7EXEUb9E89RG5kLnnkt0MU\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/25c6GIFWjK8AYphibuTOPy\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/25c6GIFWjK8AYphibuTOPy\",\n          \"id\": \"25c6GIFWjK8AYphibuTOPy\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273403ff0264419369a3e240607\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02403ff0264419369a3e240607\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851403ff0264419369a3e240607\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Cursed\",\n          \"release_date\": \"2026-03-20\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 1,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:25c6GIFWjK8AYphibuTOPy\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/7EXEUb9E89RG5kLnnkt0MU\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/7EXEUb9E89RG5kLnnkt0MU\",\n            \"id\": \"7EXEUb9E89RG5kLnnkt0MU\",\n            \"name\": \"TishiSSJ\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:7EXEUb9E89RG5kLnnkt0MU\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 229828,\n        \"explicit\": false,\n        \"external_ids\": {\n          \"isrc\": \"DEKB72609245\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/4B1P0qIFlbVtp0Jp7rTkMp\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/4B1P0qIFlbVtp0Jp7rTkMp\",\n        \"id\": \"4B1P0qIFlbVtp0Jp7rTkMp\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Cursed\",\n        \"popularity\": 52,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:4B1P0qIFlbVtp0Jp7rTkMp\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/2EhcjdNTBCdiOlCU8Yhnvy\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/2EhcjdNTBCdiOlCU8Yhnvy\",\n              \"id\": \"2EhcjdNTBCdiOlCU8Yhnvy\",\n              \"name\": \"Yung Met\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:2EhcjdNTBCdiOlCU8Yhnvy\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/5cXrkld17lJjVYd36ywB5x\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/5cXrkld17lJjVYd36ywB5x\",\n          \"id\": \"5cXrkld17lJjVYd36ywB5x\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273833047592dcba6bcf5f3662d\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02833047592dcba6bcf5f3662d\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851833047592dcba6bcf5f3662d\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"King Street\",\n          \"release_date\": \"2021-03-29\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 5,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:5cXrkld17lJjVYd36ywB5x\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2EhcjdNTBCdiOlCU8Yhnvy\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2EhcjdNTBCdiOlCU8Yhnvy\",\n            \"id\": \"2EhcjdNTBCdiOlCU8Yhnvy\",\n            \"name\": \"Yung Met\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2EhcjdNTBCdiOlCU8Yhnvy\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 182124,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"QZES62135356\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/7rt6GKCkYM7fGfMIDwlZBS\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/7rt6GKCkYM7fGfMIDwlZBS\",\n        \"id\": \"7rt6GKCkYM7fGfMIDwlZBS\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Nostalgia Feed\",\n        \"popularity\": 0,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:7rt6GKCkYM7fGfMIDwlZBS\"\n      }\n    ]\n  }\n}"
+        }
+      ]
     },
     {
       "name": "RIZ-API-02a Search track valid",
@@ -471,7 +935,125 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "RIZ-API-02a Search track valid",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/search?q={{queryTrack}}&type=track&market={{market}}&limit=1&offset=0",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "{{queryTrack}}"
+                },
+                {
+                  "key": "type",
+                  "value": "track"
+                },
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                },
+                {
+                  "key": "limit",
+                  "value": "1"
+                },
+                {
+                  "key": "offset",
+                  "value": "0"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-IjE2YjAxNzMwMjBiYzYwNDEzMjc0ZTYyN2YwMDhmZmZkIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"16b0173020bc60413274e627f008fffd\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=312"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 17:48:40 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"tracks\": {\n    \"href\": \"https://api.spotify.com/v1/search?offset=0&limit=1&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"limit\": 1,\n    \"next\": \"https://api.spotify.com/v1/search?offset=1&limit=1&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"offset\": 0,\n    \"previous\": null,\n    \"total\": 592,\n    \"items\": [\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n              \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n              \"name\": \"Juice WRLD\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/5v9IfhMyxAkE9CbLjfNChR\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/5v9IfhMyxAkE9CbLjfNChR\",\n          \"id\": \"5v9IfhMyxAkE9CbLjfNChR\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273a782c3b830a9b62630e296f7\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02a782c3b830a9b62630e296f7\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851a782c3b830a9b62630e296f7\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Goodbye & Good Riddance (5 Year Anniversary Edition)\",\n          \"release_date\": \"2023-05-18\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 20,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:5v9IfhMyxAkE9CbLjfNChR\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 239835,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG11800685\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/79CzbTOcQbkkkjLCPyn19y\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/79CzbTOcQbkkkjLCPyn19y\",\n        \"id\": \"79CzbTOcQbkkkjLCPyn19y\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 44,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:79CzbTOcQbkkkjLCPyn19y\"\n      }\n    ]\n  }\n}"
+        }
+      ]
     },
     {
       "name": "RIZ-API-03 Search track valid",
@@ -544,7 +1126,110 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "RIZ-API-03 Search track valid",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tracks/{{trackId}}?market={{market}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tracks",
+                "{{trackId}}"
+              ],
+              "query": [
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-IjY4ODVlYTFjY2YxOWQ3NTY5OGJlOWVjZGI4ZTkyYmVjIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"6885ea1ccf19d75698be9ecdb8e92bec\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=165"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 17:49:01 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"album\": {\n    \"album_type\": \"album\",\n    \"artists\": [\n      {\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n        },\n        \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n        \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n        \"name\": \"Juice WRLD\",\n        \"type\": \"artist\",\n        \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n      }\n    ],\n    \"external_urls\": {\n      \"spotify\": \"https://open.spotify.com/album/6tkjU4Umpo79wwkgPMV3nZ\"\n    },\n    \"href\": \"https://api.spotify.com/v1/albums/6tkjU4Umpo79wwkgPMV3nZ\",\n    \"id\": \"6tkjU4Umpo79wwkgPMV3nZ\",\n    \"images\": [\n      {\n        \"url\": \"https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4\",\n        \"width\": 640,\n        \"height\": 640\n      },\n      {\n        \"url\": \"https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4\",\n        \"width\": 300,\n        \"height\": 300\n      },\n      {\n        \"url\": \"https://i.scdn.co/image/ab67616d00004851f7db43292a6a99b21b51d5b4\",\n        \"width\": 64,\n        \"height\": 64\n      }\n    ],\n    \"is_playable\": true,\n    \"name\": \"Goodbye & Good Riddance\",\n    \"release_date\": \"2018-12-10\",\n    \"release_date_precision\": \"day\",\n    \"total_tracks\": 17,\n    \"type\": \"album\",\n    \"uri\": \"spotify:album:6tkjU4Umpo79wwkgPMV3nZ\"\n  },\n  \"artists\": [\n    {\n      \"external_urls\": {\n        \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n      },\n      \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n      \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n      \"name\": \"Juice WRLD\",\n      \"type\": \"artist\",\n      \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n    }\n  ],\n  \"disc_number\": 1,\n  \"duration_ms\": 239835,\n  \"explicit\": true,\n  \"external_ids\": {\n    \"isrc\": \"USUG11800685\"\n  },\n  \"external_urls\": {\n    \"spotify\": \"https://open.spotify.com/track/285pBltuF7vW8TeWk8hdRR\"\n  },\n  \"href\": \"https://api.spotify.com/v1/tracks/285pBltuF7vW8TeWk8hdRR\",\n  \"id\": \"285pBltuF7vW8TeWk8hdRR\",\n  \"is_local\": false,\n  \"is_playable\": true,\n  \"name\": \"Lucid Dreams\",\n  \"popularity\": 84,\n  \"preview_url\": null,\n  \"track_number\": 3,\n  \"type\": \"track\",\n  \"uri\": \"spotify:track:285pBltuF7vW8TeWk8hdRR\"\n}"
+        }
+      ]
     },
     {
       "name": "RIZ-API-04 Search track valid",
@@ -623,7 +1308,121 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "RIZ-API-04 Search track valid",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/search?q={{queryTrack}}&type=track&market={{market}}&limit=11",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "{{queryTrack}}"
+                },
+                {
+                  "key": "type",
+                  "value": "track"
+                },
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                },
+                {
+                  "key": "limit",
+                  "value": "11"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0"
+            },
+            {
+              "key": "etag",
+              "value": "\"MC-IjVmNjUyZGNhODMyOTI5NjRjN2ZkY2JkZWU4YTk3MTYwIg==\""
+            },
+            {
+              "key": "mc-cache-ttl",
+              "value": "7200"
+            },
+            {
+              "key": "mc-cache-policy",
+              "value": "public"
+            },
+            {
+              "key": "x-robots-tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "mc-etag",
+              "value": "\"5f652dca83292964c7fdcbdee8a97160\""
+            },
+            {
+              "key": "vary",
+              "value": "origin"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=231"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 17:49:50 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"tracks\": {\n    \"href\": \"https://api.spotify.com/v1/search?offset=0&limit=11&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"limit\": 11,\n    \"next\": \"https://api.spotify.com/v1/search?offset=11&limit=11&query=Lucid%20Dream%20Juice%20WRLD&type=track&market=ID\",\n    \"offset\": 0,\n    \"previous\": null,\n    \"total\": 29,\n    \"items\": [\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n              \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n              \"name\": \"Juice WRLD\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/6tkjU4Umpo79wwkgPMV3nZ\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/6tkjU4Umpo79wwkgPMV3nZ\",\n          \"id\": \"6tkjU4Umpo79wwkgPMV3nZ\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851f7db43292a6a99b21b51d5b4\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Goodbye & Good Riddance\",\n          \"release_date\": \"2018-12-10\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 17,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:6tkjU4Umpo79wwkgPMV3nZ\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 239835,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG11800685\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/285pBltuF7vW8TeWk8hdRR\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/285pBltuF7vW8TeWk8hdRR\",\n        \"id\": \"285pBltuF7vW8TeWk8hdRR\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 84,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:285pBltuF7vW8TeWk8hdRR\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n              \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n              \"name\": \"Juice WRLD\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/7aObAFaIOcczMSDnfXz5z6\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/7aObAFaIOcczMSDnfXz5z6\",\n          \"id\": \"7aObAFaIOcczMSDnfXz5z6\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273bf640cd39d097f99c6f6e48f\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02bf640cd39d097f99c6f6e48f\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851bf640cd39d097f99c6f6e48f\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Goodbye & Good Riddance (Anniversary)\",\n          \"release_date\": \"2021-05-28\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 18,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:7aObAFaIOcczMSDnfXz5z6\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          },\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4O15NlyKLIASxsJ0PrXPfz\",\n            \"id\": \"4O15NlyKLIASxsJ0PrXPfz\",\n            \"name\": \"Lil Uzi Vert\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4O15NlyKLIASxsJ0PrXPfz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 240437,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG12100801\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/1jKlRcH7X78ps1yKBTWyUV\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/1jKlRcH7X78ps1yKBTWyUV\",\n        \"id\": \"1jKlRcH7X78ps1yKBTWyUV\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams (feat. Lil Uzi Vert) - Remix\",\n        \"popularity\": 63,\n        \"preview_url\": null,\n        \"track_number\": 18,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:1jKlRcH7X78ps1yKBTWyUV\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n              \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n              \"name\": \"Juice WRLD\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/5v9IfhMyxAkE9CbLjfNChR\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/5v9IfhMyxAkE9CbLjfNChR\",\n          \"id\": \"5v9IfhMyxAkE9CbLjfNChR\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273a782c3b830a9b62630e296f7\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02a782c3b830a9b62630e296f7\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851a782c3b830a9b62630e296f7\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Goodbye & Good Riddance (5 Year Anniversary Edition)\",\n          \"release_date\": \"2023-05-18\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 20,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:5v9IfhMyxAkE9CbLjfNChR\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 239835,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG11800685\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/79CzbTOcQbkkkjLCPyn19y\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/79CzbTOcQbkkkjLCPyn19y\",\n        \"id\": \"79CzbTOcQbkkkjLCPyn19y\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 44,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:79CzbTOcQbkkkjLCPyn19y\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"compilation\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of\",\n              \"id\": \"0LyfQWJT6nXafLPZqxe9Of\",\n              \"name\": \"Various Artists\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:0LyfQWJT6nXafLPZqxe9Of\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/1ailUbKGUaBxpkSd0Mgota\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/1ailUbKGUaBxpkSd0Mgota\",\n          \"id\": \"1ailUbKGUaBxpkSd0Mgota\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b2739b80ac0a1e7feef7d778ede8\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e029b80ac0a1e7feef7d778ede8\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d000048519b80ac0a1e7feef7d778ede8\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Hip Hop 2022\",\n          \"release_date\": \"2022-06-10\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 36,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:1ailUbKGUaBxpkSd0Mgota\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4MCBfE4596Uoi2O4DtmEMz\",\n            \"id\": \"4MCBfE4596Uoi2O4DtmEMz\",\n            \"name\": \"Juice WRLD\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4MCBfE4596Uoi2O4DtmEMz\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 239835,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"USUG11800685\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/0D38vMoJkeN98vTgnuU6e3\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/0D38vMoJkeN98vTgnuU6e3\",\n        \"id\": \"0D38vMoJkeN98vTgnuU6e3\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 42,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:0D38vMoJkeN98vTgnuU6e3\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/2clO3eRl2LQtliB6Cv508X\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/2clO3eRl2LQtliB6Cv508X\",\n              \"id\": \"2clO3eRl2LQtliB6Cv508X\",\n              \"name\": \"Rich\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:2clO3eRl2LQtliB6Cv508X\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/2xnkyWgdklpXAkCKaeX8Iq\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/2xnkyWgdklpXAkCKaeX8Iq\",\n          \"id\": \"2xnkyWgdklpXAkCKaeX8Iq\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273dc6b8f176e9758c3ac062f8e\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02dc6b8f176e9758c3ac062f8e\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851dc6b8f176e9758c3ac062f8e\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Lucid\",\n          \"release_date\": \"2020-07-30\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 1,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:2xnkyWgdklpXAkCKaeX8Iq\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2clO3eRl2LQtliB6Cv508X\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2clO3eRl2LQtliB6Cv508X\",\n            \"id\": \"2clO3eRl2LQtliB6Cv508X\",\n            \"name\": \"Rich\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2clO3eRl2LQtliB6Cv508X\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 147213,\n        \"explicit\": false,\n        \"external_ids\": {\n          \"isrc\": \"GBMJG2018812\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/4NG1gDc8ZjRBZq2oEdDHyo\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/4NG1gDc8ZjRBZq2oEdDHyo\",\n        \"id\": \"4NG1gDc8ZjRBZq2oEdDHyo\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid\",\n        \"popularity\": 41,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:4NG1gDc8ZjRBZq2oEdDHyo\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"album\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/2vxh38hZKAV0DlSpnv7cqT\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/2vxh38hZKAV0DlSpnv7cqT\",\n              \"id\": \"2vxh38hZKAV0DlSpnv7cqT\",\n              \"name\": \"Lxst\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:2vxh38hZKAV0DlSpnv7cqT\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/15fC901Tdfm6erudfJmdpm\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/15fC901Tdfm6erudfJmdpm\",\n          \"id\": \"15fC901Tdfm6erudfJmdpm\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273655901ccdc445beb00248160\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02655901ccdc445beb00248160\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851655901ccdc445beb00248160\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Lost\",\n          \"release_date\": \"2020-01-24\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 10,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:15fC901Tdfm6erudfJmdpm\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2vxh38hZKAV0DlSpnv7cqT\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2vxh38hZKAV0DlSpnv7cqT\",\n            \"id\": \"2vxh38hZKAV0DlSpnv7cqT\",\n            \"name\": \"Lxst\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2vxh38hZKAV0DlSpnv7cqT\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 180757,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"QZFZ71905544\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/3uZPXiQoMknxp2Qhv04Bl6\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/3uZPXiQoMknxp2Qhv04Bl6\",\n        \"id\": \"3uZPXiQoMknxp2Qhv04Bl6\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Sun Kissed\",\n        \"popularity\": 38,\n        \"preview_url\": null,\n        \"track_number\": 9,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:3uZPXiQoMknxp2Qhv04Bl6\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/5dLfdoRqimRnbTC19bdbRD\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/5dLfdoRqimRnbTC19bdbRD\",\n              \"id\": \"5dLfdoRqimRnbTC19bdbRD\",\n              \"name\": \"Gustixa\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:5dLfdoRqimRnbTC19bdbRD\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/15UbVxs9tYky0zjW6muD5J\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/15UbVxs9tYky0zjW6muD5J\",\n          \"id\": \"15UbVxs9tYky0zjW6muD5J\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b2730e18bf7a26c04c5ea4dd958a\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e020e18bf7a26c04c5ea4dd958a\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d000048510e18bf7a26c04c5ea4dd958a\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Lucid Dreams\",\n          \"release_date\": \"2021-12-06\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 1,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:15UbVxs9tYky0zjW6muD5J\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/5dLfdoRqimRnbTC19bdbRD\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/5dLfdoRqimRnbTC19bdbRD\",\n            \"id\": \"5dLfdoRqimRnbTC19bdbRD\",\n            \"name\": \"Gustixa\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:5dLfdoRqimRnbTC19bdbRD\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 206844,\n        \"explicit\": false,\n        \"external_ids\": {\n          \"isrc\": \"QZRP42168969\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/6dFFB9Wn8vZrMLmIFL4YrT\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/6dFFB9Wn8vZrMLmIFL4YrT\",\n        \"id\": \"6dFFB9Wn8vZrMLmIFL4YrT\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Lucid Dreams\",\n        \"popularity\": 45,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:6dFFB9Wn8vZrMLmIFL4YrT\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/7EXEUb9E89RG5kLnnkt0MU\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/7EXEUb9E89RG5kLnnkt0MU\",\n              \"id\": \"7EXEUb9E89RG5kLnnkt0MU\",\n              \"name\": \"TishiSSJ\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:7EXEUb9E89RG5kLnnkt0MU\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/25c6GIFWjK8AYphibuTOPy\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/25c6GIFWjK8AYphibuTOPy\",\n          \"id\": \"25c6GIFWjK8AYphibuTOPy\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273403ff0264419369a3e240607\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02403ff0264419369a3e240607\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851403ff0264419369a3e240607\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Cursed\",\n          \"release_date\": \"2026-03-20\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 1,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:25c6GIFWjK8AYphibuTOPy\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/7EXEUb9E89RG5kLnnkt0MU\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/7EXEUb9E89RG5kLnnkt0MU\",\n            \"id\": \"7EXEUb9E89RG5kLnnkt0MU\",\n            \"name\": \"TishiSSJ\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:7EXEUb9E89RG5kLnnkt0MU\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 229828,\n        \"explicit\": false,\n        \"external_ids\": {\n          \"isrc\": \"DEKB72609245\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/4B1P0qIFlbVtp0Jp7rTkMp\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/4B1P0qIFlbVtp0Jp7rTkMp\",\n        \"id\": \"4B1P0qIFlbVtp0Jp7rTkMp\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Cursed\",\n        \"popularity\": 52,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:4B1P0qIFlbVtp0Jp7rTkMp\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/0sKsReKseslDlhxmbN6wLk\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/0sKsReKseslDlhxmbN6wLk\",\n              \"id\": \"0sKsReKseslDlhxmbN6wLk\",\n              \"name\": \"BabyTron\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:0sKsReKseslDlhxmbN6wLk\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/0DzHH2jGTa8lbOEs4yLFck\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/0DzHH2jGTa8lbOEs4yLFck\",\n          \"id\": \"0DzHH2jGTa8lbOEs4yLFck\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273fe29936cddb90c826330533c\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02fe29936cddb90c826330533c\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851fe29936cddb90c826330533c\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"New Year, Same You\",\n          \"release_date\": \"2020-01-01\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 1,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:0DzHH2jGTa8lbOEs4yLFck\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/0sKsReKseslDlhxmbN6wLk\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/0sKsReKseslDlhxmbN6wLk\",\n            \"id\": \"0sKsReKseslDlhxmbN6wLk\",\n            \"name\": \"BabyTron\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:0sKsReKseslDlhxmbN6wLk\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 180271,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"QZFYW2012645\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/2i4LwgOzCTJYbmZrISi1Ff\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/2i4LwgOzCTJYbmZrISi1Ff\",\n        \"id\": \"2i4LwgOzCTJYbmZrISi1Ff\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"New Year, Same You\",\n        \"popularity\": 34,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:2i4LwgOzCTJYbmZrISi1Ff\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/728AYNCheRpxS0XQffstRz\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/728AYNCheRpxS0XQffstRz\",\n              \"id\": \"728AYNCheRpxS0XQffstRz\",\n              \"name\": \"Problematic\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:728AYNCheRpxS0XQffstRz\"\n            },\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/4zA6WWblDDef2tQ3N7QkSv\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/4zA6WWblDDef2tQ3N7QkSv\",\n              \"id\": \"4zA6WWblDDef2tQ3N7QkSv\",\n              \"name\": \"Nevv\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:4zA6WWblDDef2tQ3N7QkSv\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/4AvjMDW6ZWWr5O4R0p6flO\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/4AvjMDW6ZWWr5O4R0p6flO\",\n          \"id\": \"4AvjMDW6ZWWr5O4R0p6flO\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b27348a2838fc383ec03defd30f9\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e0248a2838fc383ec03defd30f9\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000485148a2838fc383ec03defd30f9\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"Losing Sleep\",\n          \"release_date\": \"2026-10-20\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 1,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:4AvjMDW6ZWWr5O4R0p6flO\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/728AYNCheRpxS0XQffstRz\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/728AYNCheRpxS0XQffstRz\",\n            \"id\": \"728AYNCheRpxS0XQffstRz\",\n            \"name\": \"Problematic\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:728AYNCheRpxS0XQffstRz\"\n          },\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/4zA6WWblDDef2tQ3N7QkSv\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/4zA6WWblDDef2tQ3N7QkSv\",\n            \"id\": \"4zA6WWblDDef2tQ3N7QkSv\",\n            \"name\": \"Nevv\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:4zA6WWblDDef2tQ3N7QkSv\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 185159,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"QTA2W2601742\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/30rVO5Qx3tyeMVoMVTvY7n\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/30rVO5Qx3tyeMVoMVTvY7n\",\n        \"id\": \"30rVO5Qx3tyeMVoMVTvY7n\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Losing Sleep\",\n        \"popularity\": 42,\n        \"preview_url\": null,\n        \"track_number\": 1,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:30rVO5Qx3tyeMVoMVTvY7n\"\n      },\n      {\n        \"album\": {\n          \"album_type\": \"single\",\n          \"artists\": [\n            {\n              \"external_urls\": {\n                \"spotify\": \"https://open.spotify.com/artist/2EhcjdNTBCdiOlCU8Yhnvy\"\n              },\n              \"href\": \"https://api.spotify.com/v1/artists/2EhcjdNTBCdiOlCU8Yhnvy\",\n              \"id\": \"2EhcjdNTBCdiOlCU8Yhnvy\",\n              \"name\": \"Yung Met\",\n              \"type\": \"artist\",\n              \"uri\": \"spotify:artist:2EhcjdNTBCdiOlCU8Yhnvy\"\n            }\n          ],\n          \"external_urls\": {\n            \"spotify\": \"https://open.spotify.com/album/5cXrkld17lJjVYd36ywB5x\"\n          },\n          \"href\": \"https://api.spotify.com/v1/albums/5cXrkld17lJjVYd36ywB5x\",\n          \"id\": \"5cXrkld17lJjVYd36ywB5x\",\n          \"images\": [\n            {\n              \"height\": 640,\n              \"width\": 640,\n              \"url\": \"https://i.scdn.co/image/ab67616d0000b273833047592dcba6bcf5f3662d\"\n            },\n            {\n              \"height\": 300,\n              \"width\": 300,\n              \"url\": \"https://i.scdn.co/image/ab67616d00001e02833047592dcba6bcf5f3662d\"\n            },\n            {\n              \"height\": 64,\n              \"width\": 64,\n              \"url\": \"https://i.scdn.co/image/ab67616d00004851833047592dcba6bcf5f3662d\"\n            }\n          ],\n          \"is_playable\": true,\n          \"name\": \"King Street\",\n          \"release_date\": \"2021-03-29\",\n          \"release_date_precision\": \"day\",\n          \"total_tracks\": 5,\n          \"type\": \"album\",\n          \"uri\": \"spotify:album:5cXrkld17lJjVYd36ywB5x\"\n        },\n        \"artists\": [\n          {\n            \"external_urls\": {\n              \"spotify\": \"https://open.spotify.com/artist/2EhcjdNTBCdiOlCU8Yhnvy\"\n            },\n            \"href\": \"https://api.spotify.com/v1/artists/2EhcjdNTBCdiOlCU8Yhnvy\",\n            \"id\": \"2EhcjdNTBCdiOlCU8Yhnvy\",\n            \"name\": \"Yung Met\",\n            \"type\": \"artist\",\n            \"uri\": \"spotify:artist:2EhcjdNTBCdiOlCU8Yhnvy\"\n          }\n        ],\n        \"disc_number\": 1,\n        \"duration_ms\": 182124,\n        \"explicit\": true,\n        \"external_ids\": {\n          \"isrc\": \"QZES62135356\"\n        },\n        \"external_urls\": {\n          \"spotify\": \"https://open.spotify.com/track/7rt6GKCkYM7fGfMIDwlZBS\"\n        },\n        \"href\": \"https://api.spotify.com/v1/tracks/7rt6GKCkYM7fGfMIDwlZBS\",\n        \"id\": \"7rt6GKCkYM7fGfMIDwlZBS\",\n        \"is_local\": false,\n        \"is_playable\": true,\n        \"name\": \"Nostalgia Feed\",\n        \"popularity\": 0,\n        \"preview_url\": null,\n        \"track_number\": 3,\n        \"type\": \"track\",\n        \"uri\": \"spotify:track:7rt6GKCkYM7fGfMIDwlZBS\"\n      }\n    ]\n  }\n}"
+        }
+      ]
     },
     {
       "name": "RIZ-API-05 Search track valid",
@@ -687,7 +1486,90 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "RIZ-API-05 Search track valid",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tracks/invalidTrackId123?market={{market}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tracks",
+                "invalidTrackId123"
+              ],
+              "query": [
+                {
+                  "key": "market",
+                  "value": "{{market}}"
+                }
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "cache-control",
+              "value": "private, max-age=0"
+            },
+            {
+              "key": "vary",
+              "value": "origin, Accept-Encoding"
+            },
+            {
+              "key": "server-timing",
+              "value": "edge;dur=30"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "date",
+              "value": "Tue, 22 Dec 2026 18:09:21 GMT"
+            },
+            {
+              "key": "server",
+              "value": "envoy"
+            },
+            {
+              "key": "via",
+              "value": "HTTP/2 edgeproxy, 1.1 google"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"error\": {\n    \"status\": 400,\n    \"message\": \"Invalid base62 id\"\n  }\n}"
+        }
+      ]
     }
   ],
   "auth": {
