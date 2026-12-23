@@ -1,0 +1,141 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_Riztu_UI_All,Chrome 159.0.8154.108,,,23-12-2026 15:45:07,23-12-2026 15:53:39,"8m - 31,572s",PASSED
+,,,,,,,
+Test Cases/RIZ-UI-01_Search_Lagu,Chrome 159.0.8154.108,,,23-12-2026 15:45:08,23-12-2026 15:46:42,"1m - 33,782s",PASSED
+"evidenceDir = ""C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu""",Chrome 159.0.8154.108,,,23-12-2026 15:45:10,23-12-2026 15:45:10,"0,011s",PASSED
+screenshotPath = $evidenceDir\RIZ_UI_01_Lucid_Dreams_Juice_WRLD.png,Chrome 159.0.8154.108,,,23-12-2026 15:45:10,23-12-2026 15:45:11,"0,115s",PASSED
+"openBrowser(""https://accounts.spotify.com/en/login"")",Chrome 159.0.8154.108,,,23-12-2026 15:45:11,23-12-2026 15:45:26,"15,282s",PASSED
+maximizeWindow(),Chrome 159.0.8154.108,,,23-12-2026 15:45:26,23-12-2026 15:45:29,"2,934s",PASSED
+maxWaitSeconds = 120,Chrome 159.0.8154.108,,,23-12-2026 15:45:29,23-12-2026 15:45:29,"0,011s",PASSED
+waited = 0,Chrome 159.0.8154.108,,,23-12-2026 15:45:29,23-12-2026 15:45:29,"0,011s",PASSED
+while (waited < maxWaitSeconds),Chrome 159.0.8154.108,,,23-12-2026 15:45:29,23-12-2026 15:46:19,"49,887s",PASSED
+"navigateToUrl(""https://open.spotify.com/search/Lucid%20Dreams%20Juice%20WRLD"")",Chrome 159.0.8154.108,,,23-12-2026 15:46:19,23-12-2026 15:46:21,"2,122s",PASSED
+delay(7),Chrome 159.0.8154.108,,,23-12-2026 15:46:21,23-12-2026 15:46:28,"7,080s",PASSED
+driver = getWebDriver(),Chrome 159.0.8154.108,,,23-12-2026 15:46:28,23-12-2026 15:46:28,"0,108s",PASSED
+js = driver,Chrome 159.0.8154.108,,,23-12-2026 15:46:28,23-12-2026 15:46:28,"0,010s",PASSED
+played = false,Chrome 159.0.8154.108,,,23-12-2026 15:46:28,23-12-2026 15:46:28,"0,027s",PASSED
+"targetBtn = js.executeScript(""\n  const headings = Array.from(document.querySelectorAll('a, p, span, div'));\n  const lucid = headings.find(el => (el.textContent || '').trim() === 'Lucid Dreams' && el.getBoundingClientRect().width > 0);\n  const buttons = Array.from(document.querySelectorAll('button')).filter(b => {\n    const r = b.getBoundingClientRect();\n    return r.width >= 40 && r.height >= 40 && r.top > 150 && r.top < 550 && r.left > 300 && r.left < 950;\n  });\n  if (lucid) {\n    const lr = lucid.getBoundingClientRect();\n    buttons.sort((a, b) => {\n      const ar = a.getBoundingClientRect(), br = b.getBoundingClientRect();\n      const da = Math.hypot(ar.left - lr.right, ar.top - lr.top);\n      const db = Math.hypot(br.left - lr.right, br.top - lr.top);\n      return da - db;\n    });\n  }\n  return buttons[0] || null;\n"")",Chrome 159.0.8154.108,,,23-12-2026 15:46:28,23-12-2026 15:46:29,"1,350s",PASSED
+if (targetBtn != null),Chrome 159.0.8154.108,,,23-12-2026 15:46:29,23-12-2026 15:46:32,"2,155s",PASSED
+"comment(""Status Play RIZ-UI-01: "" + played)",Chrome 159.0.8154.108,,,23-12-2026 15:46:32,23-12-2026 15:46:32,"0,026s",PASSED
+delay(5),Chrome 159.0.8154.108,,,23-12-2026 15:46:32,23-12-2026 15:46:37,"5,186s",PASSED
+takeScreenshot(screenshotPath),Chrome 159.0.8154.108,,,23-12-2026 15:46:37,23-12-2026 15:46:42,"5,006s",PASSED
+comment(Screenshot tersimpan di: $screenshotPath),Chrome 159.0.8154.108,,,23-12-2026 15:46:42,23-12-2026 15:46:42,"0,026s",PASSED
+,,,,,,,
+Test Cases/RIZ-UI-02_Play_Artist_Populer,Chrome 159.0.8154.108,,,23-12-2026 15:46:42,23-12-2026 15:48:11,"1m - 28,561s",PASSED
+"evidenceDir = ""C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu""",Chrome 159.0.8154.108,,,23-12-2026 15:46:51,23-12-2026 15:46:51,"0,004s",PASSED
+screenshotPath = $evidenceDir\RIZ_UI_02_Bon_Jovi_Popular.png,Chrome 159.0.8154.108,,,23-12-2026 15:46:51,23-12-2026 15:46:51,"0,010s",PASSED
+"openBrowser(""https://accounts.spotify.com/en/login"")",Chrome 159.0.8154.108,,,23-12-2026 15:46:51,23-12-2026 15:47:06,"14,892s",PASSED
+maximizeWindow(),Chrome 159.0.8154.108,,,23-12-2026 15:47:06,23-12-2026 15:47:07,"0,821s",PASSED
+"comment(""RIZ-UI-02: Silakan login Spotify jika belum masuk."")",Chrome 159.0.8154.108,,,23-12-2026 15:47:07,23-12-2026 15:47:07,"0,029s",PASSED
+maxWaitSeconds = 120,Chrome 159.0.8154.108,,,23-12-2026 15:47:07,23-12-2026 15:47:07,"0,006s",PASSED
+waited = 0,Chrome 159.0.8154.108,,,23-12-2026 15:47:07,23-12-2026 15:47:07,"0,003s",PASSED
+while (waited < maxWaitSeconds),Chrome 159.0.8154.108,,,23-12-2026 15:47:07,23-12-2026 15:47:40,"32,993s",PASSED
+"navigateToUrl(""https://open.spotify.com/search/Bon%20Jovi/artists"")",Chrome 159.0.8154.108,,,23-12-2026 15:47:40,23-12-2026 15:47:42,"1,528s",PASSED
+delay(7),Chrome 159.0.8154.108,,,23-12-2026 15:47:42,23-12-2026 15:47:49,"7,042s",PASSED
+driver = getWebDriver(),Chrome 159.0.8154.108,,,23-12-2026 15:47:49,23-12-2026 15:47:49,"0,081s",PASSED
+js = driver,Chrome 159.0.8154.108,,,23-12-2026 15:47:49,23-12-2026 15:47:49,"0,022s",PASSED
+openedArtist = false,Chrome 159.0.8154.108,,,23-12-2026 15:47:49,23-12-2026 15:47:49,"0,025s",PASSED
+"artistClicked = js.executeScript(""\n  const links = Array.from(document.querySelectorAll('a[href*=\""/artist/\""]'));\n  const target = links.find(a => (a.textContent || '').toLowerCase().includes('bon jovi')) || links[0];\n  if (target) {\n    target.scrollIntoView({block: 'center'});\n    target.click();\n    return target.href || true;\n  }\n  return false;\n"")",Chrome 159.0.8154.108,,,23-12-2026 15:47:49,23-12-2026 15:47:50,"1,085s",PASSED
+if (artistClicked),Chrome 159.0.8154.108,,,23-12-2026 15:47:50,23-12-2026 15:47:50,"0,299s",PASSED
+delay(7),Chrome 159.0.8154.108,,,23-12-2026 15:47:50,23-12-2026 15:47:57,"7,232s",PASSED
+playedPopular = false,Chrome 159.0.8154.108,,,23-12-2026 15:47:57,23-12-2026 15:47:57,"0,019s",PASSED
+"playBtn = js.executeScript(""\n  const main = document.querySelector('[data-testid=\""artist-page\""]') || document.querySelector('main') || document.body;\n  const candidates = Array.from(main.querySelectorAll('button')).filter(b => {\n    const r = b.getBoundingClientRect();\n    const label = (b.getAttribute('aria-label') || '').toLowerCase();\n    const testId = (b.getAttribute('data-testid') || '').toLowerCase();\n    const visible = r.width >= 36 && r.height >= 36 && r.top > 120 && r.top < 750;\n    return visible && (testId === 'play-button' || label.includes('play') || label.includes('putar'));\n  });\n  return candidates[0] || null;\n"")",Chrome 159.0.8154.108,,,23-12-2026 15:47:57,23-12-2026 15:47:58,"1,030s",PASSED
+if (playBtn != null),Chrome 159.0.8154.108,,,23-12-2026 15:47:58,23-12-2026 15:48:01,"2,381s",PASSED
+"comment(Ringkasan RIZ-UI-02 -> openedArtist=$openedArtist, playedPopular=$playedPopular)",Chrome 159.0.8154.108,,,23-12-2026 15:48:01,23-12-2026 15:48:01,"0,033s",PASSED
+delay(6),Chrome 159.0.8154.108,,,23-12-2026 15:48:01,23-12-2026 15:48:07,"6,057s",PASSED
+takeScreenshot(screenshotPath),Chrome 159.0.8154.108,,,23-12-2026 15:48:07,23-12-2026 15:48:11,"3,791s",PASSED
+comment(Screenshot tersimpan di: $screenshotPath),Chrome 159.0.8154.108,,,23-12-2026 15:48:11,23-12-2026 15:48:11,"0,014s",PASSED
+,,,,,,,
+Test Cases/RIZ-UI-03_Play_Album_Track_Pertama,Chrome 159.0.8154.108,,,23-12-2026 15:48:11,23-12-2026 15:49:58,"1m - 46,875s",PASSED
+"evidenceDir = ""C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu""",Chrome 159.0.8154.108,,,23-12-2026 15:48:16,23-12-2026 15:48:16,"0,006s",PASSED
+screenshotPath = $evidenceDir\RIZ_UI_03_LANY_SOFT_Track_1.png,Chrome 159.0.8154.108,,,23-12-2026 15:48:16,23-12-2026 15:48:16,"0,008s",PASSED
+"openBrowser(""https://accounts.spotify.com/en/login"")",Chrome 159.0.8154.108,,,23-12-2026 15:48:16,23-12-2026 15:48:31,"14,914s",PASSED
+maximizeWindow(),Chrome 159.0.8154.108,,,23-12-2026 15:48:31,23-12-2026 15:48:32,"0,982s",PASSED
+"comment(""RIZ-UI-03: Silakan login Spotify jika belum masuk."")",Chrome 159.0.8154.108,,,23-12-2026 15:48:32,23-12-2026 15:48:32,"0,034s",PASSED
+maxWaitSeconds = 120,Chrome 159.0.8154.108,,,23-12-2026 15:48:32,23-12-2026 15:48:32,"0,014s",PASSED
+waited = 0,Chrome 159.0.8154.108,,,23-12-2026 15:48:32,23-12-2026 15:48:32,"0,008s",PASSED
+while (waited < maxWaitSeconds),Chrome 159.0.8154.108,,,23-12-2026 15:48:32,23-12-2026 15:49:03,"30,593s",PASSED
+"navigateToUrl(""https://open.spotify.com/search/LANY/artists"")",Chrome 159.0.8154.108,,,23-12-2026 15:49:03,23-12-2026 15:49:19,"16,323s",PASSED
+delay(7),Chrome 159.0.8154.108,,,23-12-2026 15:49:19,23-12-2026 15:49:26,"7,099s",PASSED
+driver = getWebDriver(),Chrome 159.0.8154.108,,,23-12-2026 15:49:26,23-12-2026 15:49:26,"0,029s",PASSED
+js = driver,Chrome 159.0.8154.108,,,23-12-2026 15:49:26,23-12-2026 15:49:26,"0,011s",PASSED
+"artistHref = js.executeScript(""\n  const links = Array.from(document.querySelectorAll('a[href*=\""/artist/\""]'));\n  const target = links.find(a => (a.textContent || '').trim().toLowerCase() === 'lany')\n    || links.find(a => (a.textContent || '').toLowerCase().includes('lany'))\n    || links[0];\n  if (target) {\n    target.scrollIntoView({block: 'center'});\n    target.click();\n    return target.href || true;\n  }\n  return false;\n"")",Chrome 159.0.8154.108,,,23-12-2026 15:49:27,23-12-2026 15:49:31,"4,392s",PASSED
+openedArtist = artistHref != null && artistHref != false,Chrome 159.0.8154.108,,,23-12-2026 15:49:31,23-12-2026 15:49:32,"0,847s",PASSED
+"comment(RIZ-UI-03 openedArtist=$openedArtist, target=$artistHref)",Chrome 159.0.8154.108,,,23-12-2026 15:49:32,23-12-2026 15:49:32,"0,101s",PASSED
+delay(7),Chrome 159.0.8154.108,,,23-12-2026 15:49:32,23-12-2026 15:49:39,"7,034s",PASSED
+"albumHref = js.executeScript(""\n  const links = Array.from(document.querySelectorAll('a[href*=\""/album/\""]'));\n  const exact = links.find(a => (a.textContent || '').trim().toLowerCase() === 'soft');\n  const partial = links.find(a => (a.textContent || '').toLowerCase().includes('soft'));\n  const target = exact || partial;\n  if (target) {\n    target.scrollIntoView({block: 'center'});\n    target.click();\n    return target.href || true;\n  }\n  return false;\n"")",Chrome 159.0.8154.108,,,23-12-2026 15:49:39,23-12-2026 15:49:39,"0,522s",PASSED
+if (albumHref == null || albumHref == false),Chrome 159.0.8154.108,,,23-12-2026 15:49:39,23-12-2026 15:49:40,"0,012s",PASSED
+openedAlbum = albumHref != null && albumHref != false,Chrome 159.0.8154.108,,,23-12-2026 15:49:40,23-12-2026 15:49:40,"0,027s",PASSED
+"comment(RIZ-UI-03 openedAlbum=$openedAlbum, target=$albumHref)",Chrome 159.0.8154.108,,,23-12-2026 15:49:40,23-12-2026 15:49:40,"0,081s",PASSED
+if (!(openedAlbum)),Chrome 159.0.8154.108,,,23-12-2026 15:49:40,23-12-2026 15:49:40,"0,028s",PASSED
+delay(7),Chrome 159.0.8154.108,,,23-12-2026 15:49:40,23-12-2026 15:49:47,"7,018s",PASSED
+playedFirstTrack = false,Chrome 159.0.8154.108,,,23-12-2026 15:49:47,23-12-2026 15:49:47,"0,014s",PASSED
+"firstTrackPlay = js.executeScript(""\n  const row = document.querySelector('[data-testid=\""tracklist-row\""]');\n  if (row) {\n    row.scrollIntoView({block: 'center'});\n    row.dispatchEvent(new MouseEvent('mouseover', {bubbles: true}));\n    const btn = row.querySelector('button[data-testid=\""play-button\""], button[aria-label*=\""Play\""], button[aria-label*=\""Putar\""]');\n    if (btn) return btn;\n  }\n  const main = document.querySelector('main') || document.body;\n  const playBtns = Array.from(main.querySelectorAll('button')).filter(b => {\n    const r = b.getBoundingClientRect();\n    const label = (b.getAttribute('aria-label') || '').toLowerCase();\n    const testId = (b.getAttribute('data-testid') || '').toLowerCase();\n    return r.width >= 32 && r.height >= 32 && r.top > 180 && r.top < 750 && (testId === 'play-button' || label.includes('play') || label.includes('putar'));\n  });\n  return playBtns[0] || null;\n"")",Chrome 159.0.8154.108,,,23-12-2026 15:49:47,23-12-2026 15:49:47,"0,263s",PASSED
+if (firstTrackPlay != null),Chrome 159.0.8154.108,,,23-12-2026 15:49:47,23-12-2026 15:49:49,"1,757s",PASSED
+"comment(Ringkasan RIZ-UI-03 -> openedArtist=$openedArtist, openedAlbum=$openedAlbum, playedFirstTrack=$playedFirstTrack)",Chrome 159.0.8154.108,,,23-12-2026 15:49:49,23-12-2026 15:49:49,"0,013s",PASSED
+delay(6),Chrome 159.0.8154.108,,,23-12-2026 15:49:49,23-12-2026 15:49:55,"6,041s",PASSED
+takeScreenshot(screenshotPath),Chrome 159.0.8154.108,,,23-12-2026 15:49:55,23-12-2026 15:49:58,"2,984s",PASSED
+comment(Screenshot tersimpan di: $screenshotPath),Chrome 159.0.8154.108,,,23-12-2026 15:49:58,23-12-2026 15:49:58,"0,055s",PASSED
+,,,,,,,
+Test Cases/RIZ-UI-04_Playback_Control,Chrome 159.0.8154.108,,,23-12-2026 15:49:58,23-12-2026 15:52:26,"2m - 27,467s",PASSED
+"evidenceDir = ""C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu""",Chrome 159.0.8154.108,,,23-12-2026 15:50:04,23-12-2026 15:50:04,"0,008s",PASSED
+"screenshotPath = evidenceDir + ""\RIZ_UI_04_LANY_Playback_Control.png""",Chrome 159.0.8154.108,,,23-12-2026 15:50:04,23-12-2026 15:50:04,"0,023s",PASSED
+"openBrowser(""https://accounts.spotify.com/en/login"")",Chrome 159.0.8154.108,,,23-12-2026 15:50:04,23-12-2026 15:50:23,"18,756s",PASSED
+maximizeWindow(),Chrome 159.0.8154.108,,,23-12-2026 15:50:23,23-12-2026 15:50:23,"0,653s",PASSED
+"comment(""RIZ-UI-04: Silakan login Spotify jika belum masuk."")",Chrome 159.0.8154.108,,,23-12-2026 15:50:23,23-12-2026 15:50:23,"0,142s",PASSED
+maxWaitSeconds = 120,Chrome 159.0.8154.108,,,23-12-2026 15:50:23,23-12-2026 15:50:23,"0,014s",PASSED
+waited = 0,Chrome 159.0.8154.108,,,23-12-2026 15:50:23,23-12-2026 15:50:23,"0,020s",PASSED
+while (waited < maxWaitSeconds),Chrome 159.0.8154.108,,,23-12-2026 15:50:23,23-12-2026 15:51:22,"58,738s",PASSED
+"navigateToUrl(""https://open.spotify.com/search/LANY/artists"")",Chrome 159.0.8154.108,,,23-12-2026 15:51:22,23-12-2026 15:51:24,"1,639s",PASSED
+delay(7),Chrome 159.0.8154.108,,,23-12-2026 15:51:24,23-12-2026 15:51:31,"7,117s",PASSED
+driver = getWebDriver(),Chrome 159.0.8154.108,,,23-12-2026 15:51:31,23-12-2026 15:51:31,"0,042s",PASSED
+js = driver,Chrome 159.0.8154.108,,,23-12-2026 15:51:31,23-12-2026 15:51:31,"0,032s",PASSED
+actions = new org.openqa.selenium.interactions.Actions(driver),Chrome 159.0.8154.108,,,23-12-2026 15:51:31,23-12-2026 15:51:31,"0,201s",PASSED
+"jsOpenArtist = href || 'clicked';""].join(""\n"")",Chrome 159.0.8154.108,,,23-12-2026 15:51:31,23-12-2026 15:51:32,"0,768s",PASSED
+artistHref = js.executeScript(jsOpenArtist),Chrome 159.0.8154.108,,,23-12-2026 15:51:32,23-12-2026 15:51:34,"1,703s",PASSED
+"comment(""RIZ-UI-04 artist="" + artistHref)",Chrome 159.0.8154.108,,,23-12-2026 15:51:34,23-12-2026 15:51:34,"0,137s",PASSED
+delay(7),Chrome 159.0.8154.108,,,23-12-2026 15:51:34,23-12-2026 15:51:41,"7,112s",PASSED
+"clickElementSafe = { org.openqa.selenium.WebElement el, java.lang.String desc -> ... }",Chrome 159.0.8154.108,,,23-12-2026 15:51:41,23-12-2026 15:51:42,"0,859s",PASSED
+"jsRandomTrackBtn = includes('putar'));"", ""});"", ""return btns[0] || null;""].join(""\n"")",Chrome 159.0.8154.108,,,23-12-2026 15:51:42,23-12-2026 15:51:42,"0,051s",PASSED
+"jsPlayerToggleBtn = includes('putar');"", ""     });"", ""return btn || null;""].join(""\n"")",Chrome 159.0.8154.108,,,23-12-2026 15:51:42,23-12-2026 15:51:42,"0,257s",PASSED
+"jsPlayerNextBtn = includes('berikutnya');"", ""     });"", ""return btn || null;""].join(""\n"")",Chrome 159.0.8154.108,,,23-12-2026 15:51:42,23-12-2026 15:51:42,"0,064s",PASSED
+randomTarget = js.executeScript(jsRandomTrackBtn),Chrome 159.0.8154.108,,,23-12-2026 15:51:42,23-12-2026 15:51:44,"2,055s",PASSED
+"clickElementSafe.call(randomTarget, ""Play lagu LANY random"")",Chrome 159.0.8154.108,,,23-12-2026 15:51:44,23-12-2026 15:51:51,"6,577s",PASSED
+delay(4),Chrome 159.0.8154.108,,,23-12-2026 15:51:51,23-12-2026 15:51:55,"4,042s",PASSED
+pauseBtn = js.executeScript(jsPlayerToggleBtn),Chrome 159.0.8154.108,,,23-12-2026 15:51:55,23-12-2026 15:51:55,"0,069s",PASSED
+"clickElementSafe.call(pauseBtn, ""Pause"")",Chrome 159.0.8154.108,,,23-12-2026 15:51:55,23-12-2026 15:51:57,"2,224s",PASSED
+delay(2),Chrome 159.0.8154.108,,,23-12-2026 15:51:57,23-12-2026 15:51:59,"2,042s",PASSED
+playAgainBtn = js.executeScript(jsPlayerToggleBtn),Chrome 159.0.8154.108,,,23-12-2026 15:51:59,23-12-2026 15:51:59,"0,064s",PASSED
+"clickElementSafe.call(playAgainBtn, ""Play lagi"")",Chrome 159.0.8154.108,,,23-12-2026 15:51:59,23-12-2026 15:52:02,"2,268s",PASSED
+delay(3),Chrome 159.0.8154.108,,,23-12-2026 15:52:02,23-12-2026 15:52:05,"3,230s",PASSED
+nextBtn = js.executeScript(jsPlayerNextBtn),Chrome 159.0.8154.108,,,23-12-2026 15:52:05,23-12-2026 15:52:05,"0,058s",PASSED
+"clickElementSafe.call(nextBtn, ""Next"")",Chrome 159.0.8154.108,,,23-12-2026 15:52:05,23-12-2026 15:52:07,"1,789s",PASSED
+delay(4),Chrome 159.0.8154.108,,,23-12-2026 15:52:07,23-12-2026 15:52:11,"4,018s",PASSED
+takeScreenshot(screenshotPath),Chrome 159.0.8154.108,,,23-12-2026 15:52:11,23-12-2026 15:52:12,"1,304s",PASSED
+"comment(""Screenshot tersimpan di: "" + screenshotPath)",Chrome 159.0.8154.108,,,23-12-2026 15:52:12,23-12-2026 15:52:12,"0,021s",PASSED
+closeBrowser(),Chrome 159.0.8154.108,,,23-12-2026 15:52:12,23-12-2026 15:52:26,"13,897s",PASSED
+,,,,,,,
+Test Cases/RIZ-UI-05_Search_Tanpa_Hasil,Chrome 159.0.8154.108,,,23-12-2026 15:52:26,23-12-2026 15:53:38,"1m - 12,271s",PASSED
+"evidenceDir = ""C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu""",Chrome 159.0.8154.108,,,23-12-2026 15:52:28,23-12-2026 15:52:28,"0,006s",PASSED
+"screenshotPath = evidenceDir + ""\RIZ_UI_05_Search_Tanpa_Hasil.png""",Chrome 159.0.8154.108,,,23-12-2026 15:52:28,23-12-2026 15:52:28,"0,005s",PASSED
+"randomQuery = ""xk9zqp_notfound_"" + toString().substring(7)",Chrome 159.0.8154.108,,,23-12-2026 15:52:28,23-12-2026 15:52:28,"0,203s",PASSED
+"openBrowser(""https://accounts.spotify.com/en/login"")",Chrome 159.0.8154.108,,,23-12-2026 15:52:28,23-12-2026 15:52:34,"6,277s",PASSED
+maximizeWindow(),Chrome 159.0.8154.108,,,23-12-2026 15:52:34,23-12-2026 15:52:35,"1,088s",PASSED
+"comment(""RIZ-UI-05: Silakan login Spotify jika belum masuk."")",Chrome 159.0.8154.108,,,23-12-2026 15:52:35,23-12-2026 15:52:35,"0,027s",PASSED
+maxWaitSeconds = 120,Chrome 159.0.8154.108,,,23-12-2026 15:52:35,23-12-2026 15:52:35,"0,003s",PASSED
+waited = 0,Chrome 159.0.8154.108,,,23-12-2026 15:52:35,23-12-2026 15:52:35,"0,005s",PASSED
+while (waited < maxWaitSeconds),Chrome 159.0.8154.108,,,23-12-2026 15:52:35,23-12-2026 15:53:11,"35,993s",PASSED
+"navigateToUrl(""https://open.spotify.com/search"")",Chrome 159.0.8154.108,,,23-12-2026 15:53:11,23-12-2026 15:53:14,"2,369s",PASSED
+delay(6),Chrome 159.0.8154.108,,,23-12-2026 15:53:14,23-12-2026 15:53:20,"6,042s",PASSED
+driver = getWebDriver(),Chrome 159.0.8154.108,,,23-12-2026 15:53:20,23-12-2026 15:53:20,"0,034s",PASSED
+js = driver,Chrome 159.0.8154.108,,,23-12-2026 15:53:20,23-12-2026 15:53:20,"0,016s",PASSED
+actions = new org.openqa.selenium.interactions.Actions(driver),Chrome 159.0.8154.108,,,23-12-2026 15:53:20,23-12-2026 15:53:20,"0,038s",PASSED
+"jsFindSearchInput = includes('search'));"", ""}) || null;""].join(""\n"")",Chrome 159.0.8154.108,,,23-12-2026 15:53:20,23-12-2026 15:53:20,"0,025s",PASSED
+searchInput = js.executeScript(jsFindSearchInput),Chrome 159.0.8154.108,,,23-12-2026 15:53:20,23-12-2026 15:53:20,"0,542s",PASSED
+typed = false,Chrome 159.0.8154.108,,,23-12-2026 15:53:20,23-12-2026 15:53:20,"0,005s",PASSED
+if (searchInput != null),Chrome 159.0.8154.108,,,23-12-2026 15:53:20,23-12-2026 15:53:27,"7,043s",PASSED
+if (!(typed)),Chrome 159.0.8154.108,,,23-12-2026 15:53:27,23-12-2026 15:53:27,"0,048s",PASSED
+delay(6),Chrome 159.0.8154.108,,,23-12-2026 15:53:27,23-12-2026 15:53:34,"6,058s",PASSED
+takeScreenshot(screenshotPath),Chrome 159.0.8154.108,,,23-12-2026 15:53:34,23-12-2026 15:53:34,"0,770s",PASSED
+"comment(""Screenshot tersimpan di: "" + screenshotPath)",Chrome 159.0.8154.108,,,23-12-2026 15:53:34,23-12-2026 15:53:34,"0,012s",PASSED
+closeBrowser(),Chrome 159.0.8154.108,,,23-12-2026 15:53:34,23-12-2026 15:53:38,"3,971s",PASSED
