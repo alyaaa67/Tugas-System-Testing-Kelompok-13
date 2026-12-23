@@ -64,7 +64,7 @@
 | `RIZTU-API-04` | Search / limit check | `GET {{baseUrl}}/search?...` | Status `200` atau `400`; struktur sesuai | `200 OK` (729 ms) | 23 Des 2026, 01:14 WIB | PASS |
 | `RIZTU-API-05` | Get track invalid ID | `GET {{baseUrl}}/tracks/invalidTrackId123?market=ID` | Status `400` atau `404`; objek error | `400 Bad Request` (389 ms) | 23 Des 2026, 01:14 WIB | PASS |
 
-B. Black-box UI Testing (Katalon Studio)
+### B. Black-box UI Testing (Katalon Studio)
 
 - **Target:** Menyelesaikan dan memverifikasi 5 skenario UI testing Spotify (`RIZ-UI-01` s.d. `RIZ-UI-05`) pada proyek `TSI-K13-RIZTU-UI` (`2_src/Katalon_Project/TSI-K13-RIZTU-UI`, sumber lokal `C:\katalonn neww\TSI-K13-RIZTU-UI`) beserta bukti *screenshot* di `3_docs/evidence/interface/Riztu/`.
 - **Rencana Langkah:**
