@@ -1,0 +1,617 @@
+[0.057s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-23 15:45:03.864 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\riztu\.katalon\packages\KS-11.8.0\configuration\org.eclipse.osgi\174\0\.cp\resources\logback\logback-execution.xml
+2026-12-23 15:45:03.876 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\katalonn neww\TSI-K13-RIZTU-UI\Include\config\log.properties
+2026-12-23 15:45:07.313 WARN  c.k.execution.application.ExecutionMain  - No AI service configuration provided, skipping AI service initialization
+2026-12-23 15:45:07.445 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TS_Riztu_UI_All
+2026-12-23 15:45:07.809 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Riztu Fadil R
+2026-12-23 15:45:07.812 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TSI-K13-RIZTU-UI
+2026-12-23 15:45:07.813 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = riztu - Riztu
+2026-12-23 15:45:07.821 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-23 15:45:07.824 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.6
+2026-12-23 15:45:07.826 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.8.0
+2026-12-23 15:45:08.608 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-23 15:45:08.608 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/RIZ-UI-01_Search_Lagu
+2026-12-23 15:45:10.959 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: evidenceDir = "C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu"
+2026-12-23 15:45:10.970 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: screenshotPath = $evidenceDir\RIZ_UI_01_Lucid_Dreams_Juice_WRLD.png
+2026-12-23 15:45:11.086 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: openBrowser("https://accounts.spotify.com/en/login")
+2026-12-23 15:45:12.524 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-23 15:45:12.880 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-23 15:45:24.511 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 271620c5e182b9276c55cfe4475ce435
+2026-12-23 15:45:24.521 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.108
+2026-12-23 15:45:24.523 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-23 15:45:24.526 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-23 15:45:24.557 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-23 15:45:26.370 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: maximizeWindow()
+2026-12-23 15:45:29.306 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 5: maxWaitSeconds = 120
+2026-12-23 15:45:29.321 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 6: waited = 0
+2026-12-23 15:45:29.334 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 7: while (waited < maxWaitSeconds)
+2026-12-23 15:45:29.346 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:29.864 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:29.898 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:32.360 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:32.390 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:32.443 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:32.453 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:34.481 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:34.485 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:34.514 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:34.520 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:36.535 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:36.542 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:36.600 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:36.609 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:38.640 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:38.645 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:38.702 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:38.715 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:40.757 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:40.769 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:40.802 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:40.807 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:42.830 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:42.836 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:42.886 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:42.895 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:44.940 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:44.954 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:44.993 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:44.999 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:47.022 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:47.052 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:47.119 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:47.130 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:49.149 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:49.153 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:49.172 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:49.176 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:51.201 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:51.210 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:51.252 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:51.261 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:53.276 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:53.278 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:53.299 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:53.302 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:55.326 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:55.331 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:55.390 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:55.392 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:57.442 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:57.452 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:57.658 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:57.662 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:45:59.686 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:45:59.690 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:45:59.728 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:45:59.734 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:46:01.771 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:46:01.785 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:46:01.832 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:46:01.836 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:46:03.855 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:46:03.864 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:46:03.897 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:46:03.901 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:46:05.918 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:46:05.920 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:46:05.945 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:46:05.970 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:46:07.993 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:46:07.998 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:46:08.041 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:46:08.050 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:46:10.073 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:46:10.077 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:46:10.108 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:46:10.110 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:46:12.128 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:46:12.133 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:46:12.173 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:46:12.176 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:46:14.189 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:46:14.193 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:46:14.214 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:46:14.221 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: delay(2)
+2026-12-23 15:46:16.240 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: waited += 2
+2026-12-23 15:46:16.246 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: currentUrl = getUrl()
+2026-12-23 15:46:19.132 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:46:19.198 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: break
+2026-12-23 15:46:19.220 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 8: navigateToUrl("https://open.spotify.com/search/Lucid%20Dreams%20Juice%20WRLD")
+2026-12-23 15:46:21.340 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 9: delay(7)
+2026-12-23 15:46:28.426 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 10: driver = getWebDriver()
+2026-12-23 15:46:28.538 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 11: js = driver
+2026-12-23 15:46:28.549 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 12: played = false
+2026-12-23 15:46:28.575 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 13: targetBtn = js.executeScript("\n  const headings = Array.from(document.querySelectorAll('a, p, span, div'));\n  const lucid = headings.find(el => (el.textContent || '').trim() === 'Lucid Dreams' && el.getBoundingClientRect().width > 0);\n  const buttons = Array.from(document.querySelectorAll('button')).filter(b => {\n    const r = b.getBoundingClientRect();\n    return r.width >= 40 && r.height >= 40 && r.top > 150 && r.top < 550 && r.left > 300 && r.left < 950;\n  });\n  if (lucid) {\n    const lr = lucid.getBoundingClientRect();\n    buttons.sort((a, b) => {\n      const ar = a.getBoundingClientRect(), br = b.getBoundingClientRect();\n      const da = Math.hypot(ar.left - lr.right, ar.top - lr.top);\n      const db = Math.hypot(br.left - lr.right, br.top - lr.top);\n      return da - db;\n    });\n  }\n  return buttons[0] || null;\n")
+2026-12-23 15:46:29.928 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 14: if (targetBtn != null)
+2026-12-23 15:46:29.942 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: try
+2026-12-23 15:46:29.963 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 1: js.executeScript("arguments[0].scrollIntoView({block: 'center'});", targetBtn)
+2026-12-23 15:46:30.090 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 2: delay(1)
+2026-12-23 15:46:31.128 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 3: click().perform()
+2026-12-23 15:46:31.993 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 4: played = true
+2026-12-23 15:46:32.012 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 5: comment("Klik Play via Selenium Actions berhasil.")
+2026-12-23 15:46:32.079 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Klik Play via Selenium Actions berhasil.
+2026-12-23 15:46:32.084 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 15: comment("Status Play RIZ-UI-01: " + played)
+2026-12-23 15:46:32.108 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Status Play RIZ-UI-01: true
+2026-12-23 15:46:32.112 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 16: delay(5)
+2026-12-23 15:46:37.299 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 17: takeScreenshot(screenshotPath)
+2026-12-23 15:46:42.327 DEBUG testcase.RIZ-UI-01_Search_Lagu           - 18: comment(Screenshot tersimpan di: $screenshotPath)
+2026-12-23 15:46:42.361 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Screenshot tersimpan di: C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu\RIZ_UI_01_Lucid_Dreams_Juice_WRLD.png
+2026-12-23 15:46:42.390 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/RIZ-UI-01_Search_Lagu
+2026-12-23 15:46:42.651 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-23 15:46:42.651 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/RIZ-UI-02_Play_Artist_Populer
+2026-12-23 15:46:51.718 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: evidenceDir = "C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu"
+2026-12-23 15:46:51.722 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: screenshotPath = $evidenceDir\RIZ_UI_02_Bon_Jovi_Popular.png
+2026-12-23 15:46:51.735 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: openBrowser("https://accounts.spotify.com/en/login")
+2026-12-23 15:46:51.856 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-23 15:47:00.300 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-23 15:47:00.337 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-23 15:47:04.515 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0966abee50d6f839b402fc891b8183a2
+2026-12-23 15:47:04.520 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.108
+2026-12-23 15:47:04.521 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-23 15:47:04.523 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-23 15:47:04.525 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-23 15:47:06.627 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: maximizeWindow()
+2026-12-23 15:47:07.448 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 5: comment("RIZ-UI-02: Silakan login Spotify jika belum masuk.")
+2026-12-23 15:47:07.471 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - RIZ-UI-02: Silakan login Spotify jika belum masuk.
+2026-12-23 15:47:07.478 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 6: maxWaitSeconds = 120
+2026-12-23 15:47:07.486 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 7: waited = 0
+2026-12-23 15:47:07.490 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 8: while (waited < maxWaitSeconds)
+2026-12-23 15:47:07.498 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:07.778 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:07.794 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:09.850 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:09.857 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:10.367 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:10.372 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:12.395 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:12.402 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:12.444 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:12.448 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:14.476 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:14.483 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:14.529 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:14.532 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:16.555 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:16.558 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:16.580 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:16.583 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:18.615 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:18.626 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:18.766 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:18.774 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:20.799 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:20.808 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:20.852 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:20.859 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:22.877 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:22.879 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:22.905 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:22.909 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:24.919 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:24.923 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:24.953 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:24.956 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:26.975 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:26.980 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:27.021 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:27.030 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:29.058 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:29.067 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:29.126 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:29.136 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:31.167 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:31.176 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:31.210 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:31.213 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:33.240 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:33.245 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:33.335 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:33.341 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:35.361 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:35.370 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:35.395 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:35.396 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: delay(2)
+2026-12-23 15:47:37.408 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: waited += 2
+2026-12-23 15:47:37.412 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: currentUrl = getUrl()
+2026-12-23 15:47:40.456 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:47:40.472 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: break
+2026-12-23 15:47:40.477 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 9: navigateToUrl("https://open.spotify.com/search/Bon%20Jovi/artists")
+2026-12-23 15:47:42.016 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 10: delay(7)
+2026-12-23 15:47:49.059 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 11: driver = getWebDriver()
+2026-12-23 15:47:49.142 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 12: js = driver
+2026-12-23 15:47:49.167 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 13: openedArtist = false
+2026-12-23 15:47:49.192 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 14: artistClicked = js.executeScript("\n  const links = Array.from(document.querySelectorAll('a[href*=\"/artist/\"]'));\n  const target = links.find(a => (a.textContent || '').toLowerCase().includes('bon jovi')) || links[0];\n  if (target) {\n    target.scrollIntoView({block: 'center'});\n    target.click();\n    return target.href || true;\n  }\n  return false;\n")
+2026-12-23 15:47:50.276 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 15: if (artistClicked)
+2026-12-23 15:47:50.315 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: openedArtist = true
+2026-12-23 15:47:50.362 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: comment(Masuk ke profil artis Bon Jovi: $artistClicked)
+2026-12-23 15:47:50.502 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Masuk ke profil artis Bon Jovi: https://open.spotify.com/intl-id/artist/58lV9VcRSjABbAbfWS6skp
+2026-12-23 15:47:50.548 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 17: delay(7)
+2026-12-23 15:47:57.811 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 18: playedPopular = false
+2026-12-23 15:47:57.833 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 19: playBtn = js.executeScript("\n  const main = document.querySelector('[data-testid=\"artist-page\"]') || document.querySelector('main') || document.body;\n  const candidates = Array.from(main.querySelectorAll('button')).filter(b => {\n    const r = b.getBoundingClientRect();\n    const label = (b.getAttribute('aria-label') || '').toLowerCase();\n    const testId = (b.getAttribute('data-testid') || '').toLowerCase();\n    const visible = r.width >= 36 && r.height >= 36 && r.top > 120 && r.top < 750;\n    return visible && (testId === 'play-button' || label.includes('play') || label.includes('putar'));\n  });\n  return candidates[0] || null;\n")
+2026-12-23 15:47:58.871 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 20: if (playBtn != null)
+2026-12-23 15:47:58.901 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: try
+2026-12-23 15:47:58.940 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 1: js.executeScript("arguments[0].scrollIntoView({block: 'center'});", playBtn)
+2026-12-23 15:47:59.289 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 2: delay(1)
+2026-12-23 15:48:00.321 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 3: click().perform()
+2026-12-23 15:48:01.191 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 4: playedPopular = true
+2026-12-23 15:48:01.208 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 5: comment("Klik Play lagu populer Bon Jovi via Selenium Actions berhasil.")
+2026-12-23 15:48:01.237 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Klik Play lagu populer Bon Jovi via Selenium Actions berhasil.
+2026-12-23 15:48:01.242 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 22: comment(Ringkasan RIZ-UI-02 -> openedArtist=$openedArtist, playedPopular=$playedPopular)
+2026-12-23 15:48:01.267 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Ringkasan RIZ-UI-02 -> openedArtist=true, playedPopular=true
+2026-12-23 15:48:01.284 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 23: delay(6)
+2026-12-23 15:48:07.347 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 24: takeScreenshot(screenshotPath)
+2026-12-23 15:48:11.178 DEBUG testcase.RIZ-UI-02_Play_Artist_Populer   - 25: comment(Screenshot tersimpan di: $screenshotPath)
+2026-12-23 15:48:11.198 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Screenshot tersimpan di: C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu\RIZ_UI_02_Bon_Jovi_Popular.png
+2026-12-23 15:48:11.211 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/RIZ-UI-02_Play_Artist_Populer
+2026-12-23 15:48:11.530 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-23 15:48:11.530 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/RIZ-UI-03_Play_Album_Track_Pertama
+2026-12-23 15:48:16.770 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: evidenceDir = "C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu"
+2026-12-23 15:48:16.776 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: screenshotPath = $evidenceDir\RIZ_UI_03_LANY_SOFT_Track_1.png
+2026-12-23 15:48:16.791 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: openBrowser("https://accounts.spotify.com/en/login")
+2026-12-23 15:48:16.819 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-23 15:48:23.064 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-23 15:48:23.088 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-23 15:48:26.694 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c71a1a63ab318f7466833d20465ba65a
+2026-12-23 15:48:26.696 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.108
+2026-12-23 15:48:26.697 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-23 15:48:26.699 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-23 15:48:26.701 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-23 15:48:31.706 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: maximizeWindow()
+2026-12-23 15:48:32.690 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 5: comment("RIZ-UI-03: Silakan login Spotify jika belum masuk.")
+2026-12-23 15:48:32.708 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - RIZ-UI-03: Silakan login Spotify jika belum masuk.
+2026-12-23 15:48:32.722 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 6: maxWaitSeconds = 120
+2026-12-23 15:48:32.741 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 7: waited = 0
+2026-12-23 15:48:32.750 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 8: while (waited < maxWaitSeconds)
+2026-12-23 15:48:32.757 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:32.801 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:32.810 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:48:34.840 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:48:34.850 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:34.890 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:34.896 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:48:36.916 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:48:36.923 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:36.952 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:36.955 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:48:38.980 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:48:38.986 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:39.019 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:39.028 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:48:41.051 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:48:41.057 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:41.085 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:41.087 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:48:43.110 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:48:43.113 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:43.157 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:43.162 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:48:45.181 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:48:45.185 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:45.210 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:45.213 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:48:47.237 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:48:47.241 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:47.266 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:47.271 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:48:49.289 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:48:49.293 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:49.325 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:49.327 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:48:51.347 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:48:51.350 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:51.418 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:51.425 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:48:53.450 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:48:53.452 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:53.486 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:53.489 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:48:55.517 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:48:55.521 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:55.559 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:55.560 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:48:57.585 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:48:57.589 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:48:58.587 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:48:58.591 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: delay(2)
+2026-12-23 15:49:00.617 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: waited += 2
+2026-12-23 15:49:00.622 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: currentUrl = getUrl()
+2026-12-23 15:49:03.324 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:49:03.340 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: break
+2026-12-23 15:49:03.344 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 9: navigateToUrl("https://open.spotify.com/search/LANY/artists")
+2026-12-23 15:49:19.662 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 10: delay(7)
+2026-12-23 15:49:26.770 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 11: driver = getWebDriver()
+2026-12-23 15:49:26.809 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 12: js = driver
+2026-12-23 15:49:26.821 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 13: artistHref = js.executeScript("\n  const links = Array.from(document.querySelectorAll('a[href*=\"/artist/\"]'));\n  const target = links.find(a => (a.textContent || '').trim().toLowerCase() === 'lany')\n    || links.find(a => (a.textContent || '').toLowerCase().includes('lany'))\n    || links[0];\n  if (target) {\n    target.scrollIntoView({block: 'center'});\n    target.click();\n    return target.href || true;\n  }\n  return false;\n")
+2026-12-23 15:49:31.462 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 14: openedArtist = artistHref != null && artistHref != false
+2026-12-23 15:49:32.311 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 15: comment(RIZ-UI-03 openedArtist=$openedArtist, target=$artistHref)
+2026-12-23 15:49:32.416 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - RIZ-UI-03 openedArtist=true, target=https://open.spotify.com/intl-id/artist/49tQo2QULno7gxHutgccqF
+2026-12-23 15:49:32.431 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 16: delay(7)
+2026-12-23 15:49:39.466 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 17: albumHref = js.executeScript("\n  const links = Array.from(document.querySelectorAll('a[href*=\"/album/\"]'));\n  const exact = links.find(a => (a.textContent || '').trim().toLowerCase() === 'soft');\n  const partial = links.find(a => (a.textContent || '').toLowerCase().includes('soft'));\n  const target = exact || partial;\n  if (target) {\n    target.scrollIntoView({block: 'center'});\n    target.click();\n    return target.href || true;\n  }\n  return false;\n")
+2026-12-23 15:49:39.990 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 18: if (albumHref == null || albumHref == false)
+2026-12-23 15:49:40.007 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 19: openedAlbum = albumHref != null && albumHref != false
+2026-12-23 15:49:40.037 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 20: comment(RIZ-UI-03 openedAlbum=$openedAlbum, target=$albumHref)
+2026-12-23 15:49:40.059 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - RIZ-UI-03 openedAlbum=true, target=https://open.spotify.com/intl-id/album/2gfh9js0PqxJnWctC4au5k
+2026-12-23 15:49:40.105 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 21: if (!(openedAlbum))
+2026-12-23 15:49:40.149 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 22: delay(7)
+2026-12-23 15:49:47.168 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 23: playedFirstTrack = false
+2026-12-23 15:49:47.182 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 24: firstTrackPlay = js.executeScript("\n  const row = document.querySelector('[data-testid=\"tracklist-row\"]');\n  if (row) {\n    row.scrollIntoView({block: 'center'});\n    row.dispatchEvent(new MouseEvent('mouseover', {bubbles: true}));\n    const btn = row.querySelector('button[data-testid=\"play-button\"], button[aria-label*=\"Play\"], button[aria-label*=\"Putar\"]');\n    if (btn) return btn;\n  }\n  const main = document.querySelector('main') || document.body;\n  const playBtns = Array.from(main.querySelectorAll('button')).filter(b => {\n    const r = b.getBoundingClientRect();\n    const label = (b.getAttribute('aria-label') || '').toLowerCase();\n    const testId = (b.getAttribute('data-testid') || '').toLowerCase();\n    return r.width >= 32 && r.height >= 32 && r.top > 180 && r.top < 750 && (testId === 'play-button' || label.includes('play') || label.includes('putar'));\n  });\n  return playBtns[0] || null;\n")
+2026-12-23 15:49:47.450 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 25: if (firstTrackPlay != null)
+2026-12-23 15:49:47.457 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: try
+2026-12-23 15:49:47.461 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 1: js.executeScript("arguments[0].scrollIntoView({block: 'center'});", firstTrackPlay)
+2026-12-23 15:49:47.501 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 2: delay(1)
+2026-12-23 15:49:48.525 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 3: click().perform()
+2026-12-23 15:49:49.179 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 4: playedFirstTrack = true
+2026-12-23 15:49:49.190 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 5: comment("Klik Play lagu pertama album SOFT via Selenium Actions berhasil.")
+2026-12-23 15:49:49.198 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Klik Play lagu pertama album SOFT via Selenium Actions berhasil.
+2026-12-23 15:49:49.202 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 27: comment(Ringkasan RIZ-UI-03 -> openedArtist=$openedArtist, openedAlbum=$openedAlbum, playedFirstTrack=$playedFirstTrack)
+2026-12-23 15:49:49.217 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Ringkasan RIZ-UI-03 -> openedArtist=true, openedAlbum=true, playedFirstTrack=true
+2026-12-23 15:49:49.224 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 28: delay(6)
+2026-12-23 15:49:55.266 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 29: takeScreenshot(screenshotPath)
+2026-12-23 15:49:58.272 DEBUG t.RIZ-UI-03_Play_Album_Track_Pertama     - 30: comment(Screenshot tersimpan di: $screenshotPath)
+2026-12-23 15:49:58.311 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Screenshot tersimpan di: C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu\RIZ_UI_03_LANY_SOFT_Track_1.png
+2026-12-23 15:49:58.405 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/RIZ-UI-03_Play_Album_Track_Pertama
+2026-12-23 15:49:58.971 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-23 15:49:58.971 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/RIZ-UI-04_Playback_Control
+2026-12-23 15:50:04.338 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: evidenceDir = "C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu"
+2026-12-23 15:50:04.352 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: screenshotPath = evidenceDir + "\RIZ_UI_04_LANY_Playback_Control.png"
+2026-12-23 15:50:04.377 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: openBrowser("https://accounts.spotify.com/en/login")
+2026-12-23 15:50:04.396 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-23 15:50:13.821 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-23 15:50:13.857 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-23 15:50:19.485 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 316f68ec979c9939b914b903b7d16be1
+2026-12-23 15:50:19.509 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.108
+2026-12-23 15:50:19.510 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-23 15:50:19.511 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-23 15:50:19.519 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-23 15:50:23.134 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: maximizeWindow()
+2026-12-23 15:50:23.786 DEBUG testcase.RIZ-UI-04_Playback_Control      - 5: comment("RIZ-UI-04: Silakan login Spotify jika belum masuk.")
+2026-12-23 15:50:23.889 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - RIZ-UI-04: Silakan login Spotify jika belum masuk.
+2026-12-23 15:50:23.931 DEBUG testcase.RIZ-UI-04_Playback_Control      - 6: maxWaitSeconds = 120
+2026-12-23 15:50:23.950 DEBUG testcase.RIZ-UI-04_Playback_Control      - 7: waited = 0
+2026-12-23 15:50:23.981 DEBUG testcase.RIZ-UI-04_Playback_Control      - 8: while (waited < maxWaitSeconds)
+2026-12-23 15:50:23.992 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:24.563 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:24.575 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:26.678 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:26.716 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:29.125 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:29.137 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:31.188 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:31.231 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:31.500 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:31.550 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:33.599 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:33.618 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:33.719 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:33.736 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:35.797 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:35.801 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:36.018 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:36.039 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:38.082 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:38.087 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:38.150 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:38.154 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:40.350 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:40.487 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:40.795 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:40.798 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:42.830 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:42.837 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:42.877 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:42.881 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:44.925 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:44.938 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:45.141 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:45.197 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:47.323 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:47.332 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:47.622 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:47.625 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:49.644 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:49.648 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:49.939 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:49.941 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:51.952 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:51.954 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:52.004 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:52.008 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:54.026 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:54.029 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:54.055 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:54.058 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:56.079 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:56.085 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:56.139 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:56.142 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:50:58.159 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:50:58.161 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:50:58.185 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:50:58.189 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:51:00.207 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:51:00.212 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:51:00.264 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:51:00.270 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:51:02.288 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:51:02.293 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:51:02.394 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:51:02.397 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:51:04.438 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:51:04.443 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:51:04.519 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:51:04.522 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:51:06.534 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:51:06.536 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:51:06.564 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:51:06.565 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:51:08.588 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:51:08.592 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:51:08.626 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:51:08.630 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:51:10.652 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:51:10.660 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:51:10.703 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:51:10.707 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:51:12.730 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:51:12.732 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:51:12.752 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:51:12.755 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:51:14.784 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:51:14.796 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:51:15.810 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:51:15.812 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:51:17.822 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:51:17.824 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:51:17.847 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:51:17.849 DEBUG testcase.RIZ-UI-04_Playback_Control      - 3: delay(2)
+2026-12-23 15:51:19.881 DEBUG testcase.RIZ-UI-04_Playback_Control      - 4: waited += 2
+2026-12-23 15:51:19.887 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: currentUrl = getUrl()
+2026-12-23 15:51:22.660 DEBUG testcase.RIZ-UI-04_Playback_Control      - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:51:22.711 DEBUG testcase.RIZ-UI-04_Playback_Control      - 1: break
+2026-12-23 15:51:22.719 DEBUG testcase.RIZ-UI-04_Playback_Control      - 9: navigateToUrl("https://open.spotify.com/search/LANY/artists")
+2026-12-23 15:51:24.360 DEBUG testcase.RIZ-UI-04_Playback_Control      - 10: delay(7)
+2026-12-23 15:51:31.477 DEBUG testcase.RIZ-UI-04_Playback_Control      - 11: driver = getWebDriver()
+2026-12-23 15:51:31.521 DEBUG testcase.RIZ-UI-04_Playback_Control      - 12: js = driver
+2026-12-23 15:51:31.557 DEBUG testcase.RIZ-UI-04_Playback_Control      - 13: actions = new org.openqa.selenium.interactions.Actions(driver)
+2026-12-23 15:51:31.759 DEBUG testcase.RIZ-UI-04_Playback_Control      - 14: jsOpenArtist = href || 'clicked';"].join("\n")
+2026-12-23 15:51:32.527 DEBUG testcase.RIZ-UI-04_Playback_Control      - 15: artistHref = js.executeScript(jsOpenArtist)
+2026-12-23 15:51:34.230 DEBUG testcase.RIZ-UI-04_Playback_Control      - 16: comment("RIZ-UI-04 artist=" + artistHref)
+2026-12-23 15:51:34.287 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - RIZ-UI-04 artist=https://open.spotify.com/intl-id/artist/49tQo2QULno7gxHutgccqF
+2026-12-23 15:51:34.374 DEBUG testcase.RIZ-UI-04_Playback_Control      - 17: delay(7)
+2026-12-23 15:51:41.485 DEBUG testcase.RIZ-UI-04_Playback_Control      - 18: clickElementSafe = { org.openqa.selenium.WebElement el, java.lang.String desc -> ... }
+2026-12-23 15:51:42.348 DEBUG testcase.RIZ-UI-04_Playback_Control      - 19: jsRandomTrackBtn = includes('putar'));", "});", "return btns[0] || null;"].join("\n")
+2026-12-23 15:51:42.401 DEBUG testcase.RIZ-UI-04_Playback_Control      - 20: jsPlayerToggleBtn = includes('putar');", "     });", "return btn || null;"].join("\n")
+2026-12-23 15:51:42.662 DEBUG testcase.RIZ-UI-04_Playback_Control      - 21: jsPlayerNextBtn = includes('berikutnya');", "     });", "return btn || null;"].join("\n")
+2026-12-23 15:51:42.733 DEBUG testcase.RIZ-UI-04_Playback_Control      - 22: randomTarget = js.executeScript(jsRandomTrackBtn)
+2026-12-23 15:51:44.789 DEBUG testcase.RIZ-UI-04_Playback_Control      - 23: clickElementSafe.call(randomTarget, "Play lagu LANY random")
+2026-12-23 15:51:51.311 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Berhasil klik (Play lagu LANY random) via Actions.
+2026-12-23 15:51:51.334 DEBUG testcase.RIZ-UI-04_Playback_Control      - 24: delay(4)
+2026-12-23 15:51:55.414 DEBUG testcase.RIZ-UI-04_Playback_Control      - 25: pauseBtn = js.executeScript(jsPlayerToggleBtn)
+2026-12-23 15:51:55.486 DEBUG testcase.RIZ-UI-04_Playback_Control      - 26: clickElementSafe.call(pauseBtn, "Pause")
+2026-12-23 15:51:57.691 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Berhasil klik (Pause) via Actions.
+2026-12-23 15:51:57.708 DEBUG testcase.RIZ-UI-04_Playback_Control      - 27: delay(2)
+2026-12-23 15:51:59.754 DEBUG testcase.RIZ-UI-04_Playback_Control      - 28: playAgainBtn = js.executeScript(jsPlayerToggleBtn)
+2026-12-23 15:51:59.818 DEBUG testcase.RIZ-UI-04_Playback_Control      - 29: clickElementSafe.call(playAgainBtn, "Play lagi")
+2026-12-23 15:52:02.039 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Berhasil klik (Play lagi) via Actions.
+2026-12-23 15:52:02.071 DEBUG testcase.RIZ-UI-04_Playback_Control      - 30: delay(3)
+2026-12-23 15:52:05.318 DEBUG testcase.RIZ-UI-04_Playback_Control      - 31: nextBtn = js.executeScript(jsPlayerNextBtn)
+2026-12-23 15:52:05.384 DEBUG testcase.RIZ-UI-04_Playback_Control      - 32: clickElementSafe.call(nextBtn, "Next")
+2026-12-23 15:52:07.109 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Berhasil klik (Next) via Actions.
+2026-12-23 15:52:07.142 DEBUG testcase.RIZ-UI-04_Playback_Control      - 33: delay(4)
+2026-12-23 15:52:11.196 DEBUG testcase.RIZ-UI-04_Playback_Control      - 34: takeScreenshot(screenshotPath)
+2026-12-23 15:52:12.504 DEBUG testcase.RIZ-UI-04_Playback_Control      - 35: comment("Screenshot tersimpan di: " + screenshotPath)
+2026-12-23 15:52:12.515 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Screenshot tersimpan di: C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu\RIZ_UI_04_LANY_Playback_Control.png
+2026-12-23 15:52:12.526 DEBUG testcase.RIZ-UI-04_Playback_Control      - 36: closeBrowser()
+2026-12-23 15:52:26.436 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/RIZ-UI-04_Playback_Control
+2026-12-23 15:52:26.513 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-23 15:52:26.513 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/RIZ-UI-05_Search_Tanpa_Hasil
+2026-12-23 15:52:28.127 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: evidenceDir = "C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu"
+2026-12-23 15:52:28.134 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: screenshotPath = evidenceDir + "\RIZ_UI_05_Search_Tanpa_Hasil.png"
+2026-12-23 15:52:28.140 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: randomQuery = "xk9zqp_notfound_" + toString().substring(7)
+2026-12-23 15:52:28.344 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: openBrowser("https://accounts.spotify.com/en/login")
+2026-12-23 15:52:28.360 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-23 15:52:28.405 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-23 15:52:32.839 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 99581c616b3f51ecc82d228c1401a6e1
+2026-12-23 15:52:32.847 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.108
+2026-12-23 15:52:32.849 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-23 15:52:32.850 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-23 15:52:32.870 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-23 15:52:34.623 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 5: maximizeWindow()
+2026-12-23 15:52:35.715 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 6: comment("RIZ-UI-05: Silakan login Spotify jika belum masuk.")
+2026-12-23 15:52:35.738 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - RIZ-UI-05: Silakan login Spotify jika belum masuk.
+2026-12-23 15:52:35.745 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 7: maxWaitSeconds = 120
+2026-12-23 15:52:35.751 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 8: waited = 0
+2026-12-23 15:52:35.758 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 9: while (waited < maxWaitSeconds)
+2026-12-23 15:52:35.767 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:52:38.235 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:52:38.249 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:52:40.274 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:52:40.281 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:52:40.300 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:52:40.303 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:52:42.320 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:52:42.322 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:52:42.359 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:52:42.360 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:52:44.377 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:52:44.379 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:52:44.401 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:52:44.403 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:52:46.422 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:52:46.425 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:52:46.454 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:52:46.456 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:52:48.470 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:52:48.475 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:52:48.499 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:52:48.501 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:52:50.523 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:52:50.533 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:52:50.569 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:52:50.571 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:52:52.582 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:52:52.585 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:52:52.613 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:52:52.617 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:52:54.632 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:52:54.635 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:52:54.663 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:52:54.667 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:52:56.692 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:52:56.698 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:52:56.775 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:52:56.780 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:52:58.838 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:52:58.840 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:52:58.873 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:52:58.877 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:53:00.902 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:53:00.907 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:53:00.931 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:53:00.936 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:53:02.942 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:53:02.950 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:53:02.971 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:53:02.976 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:53:05.001 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:53:05.005 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:53:05.084 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:53:05.087 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:53:07.100 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:53:07.102 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:53:07.137 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:53:07.142 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: delay(2)
+2026-12-23 15:53:09.171 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: waited += 2
+2026-12-23 15:53:09.188 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: currentUrl = getUrl()
+2026-12-23 15:53:11.731 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: if (currentUrl != null && currentUrl.contains("open.spotify.com") && !(currentUrl.contains("accounts.spotify.com")))
+2026-12-23 15:53:11.745 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: break
+2026-12-23 15:53:11.750 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 10: navigateToUrl("https://open.spotify.com/search")
+2026-12-23 15:53:14.121 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 11: delay(6)
+2026-12-23 15:53:20.162 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 12: driver = getWebDriver()
+2026-12-23 15:53:20.210 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 13: js = driver
+2026-12-23 15:53:20.237 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 14: actions = new org.openqa.selenium.interactions.Actions(driver)
+2026-12-23 15:53:20.277 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 15: jsFindSearchInput = includes('search'));", "}) || null;"].join("\n")
+2026-12-23 15:53:20.302 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 16: searchInput = js.executeScript(jsFindSearchInput)
+2026-12-23 15:53:20.845 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 17: typed = false
+2026-12-23 15:53:20.854 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 18: if (searchInput != null)
+2026-12-23 15:53:20.859 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: try
+2026-12-23 15:53:20.861 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 1: js.executeScript("arguments[0].scrollIntoView({block: 'center'});", searchInput)
+2026-12-23 15:53:20.945 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 2: click().perform()
+2026-12-23 15:53:21.677 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 3: searchInput.sendKeys(Keys.chord(CONTROL, "a"))
+2026-12-23 15:53:24.109 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 4: searchInput.sendKeys(BACK_SPACE)
+2026-12-23 15:53:24.323 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 5: searchInput.sendKeys(randomQuery)
+2026-12-23 15:53:25.353 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 6: delay(1)
+2026-12-23 15:53:26.462 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 7: searchInput.sendKeys(ENTER)
+2026-12-23 15:53:27.684 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 8: typed = true
+2026-12-23 15:53:27.709 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 9: comment("Berhasil ketik string acak & tekan ENTER: " + randomQuery)
+2026-12-23 15:53:27.787 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Berhasil ketik string acak & tekan ENTER: xk9zqp_notfound_948246
+2026-12-23 15:53:27.895 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 19: if (!(typed))
+2026-12-23 15:53:27.947 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 20: delay(6)
+2026-12-23 15:53:34.008 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 21: takeScreenshot(screenshotPath)
+2026-12-23 15:53:34.779 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 22: comment("Screenshot tersimpan di: " + screenshotPath)
+2026-12-23 15:53:34.794 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Screenshot tersimpan di: C:\Gituhub Clone\Tugas-System-Testing-Kelompok-13\3_docs\evidence\interface\Riztu\RIZ_UI_05_Search_Tanpa_Hasil.png
+2026-12-23 15:53:34.797 DEBUG testcase.RIZ-UI-05_Search_Tanpa_Hasil    - 23: closeBrowser()
+2026-12-23 15:53:38.783 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/RIZ-UI-05_Search_Tanpa_Hasil
+2026-12-23 15:53:39.283 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-23 15:53:39.283 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/TS_Riztu_UI_All
+2026-12-23 15:53:39.283 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================
