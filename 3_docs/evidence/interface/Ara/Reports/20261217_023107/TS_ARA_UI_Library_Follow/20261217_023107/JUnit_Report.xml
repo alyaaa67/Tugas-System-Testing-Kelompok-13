@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_ARA_UI_Library_Follow" time="772.047" tests="5" passed="5" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="TS_ARA_UI_Library_Follow" tests="5" passed="5" failures="0" errors="0" incompleted="0" skipped="0" time="772.047" timestamp="2026-12-16T19:31:11.513Z" hostname="Fahira Nazwa Subandi - LAPTOP-ARA" id="Test Suites/TS_ARA_UI_Library_Follow" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107"/>
+         <property name="logFiles" value="C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\console0.log, C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\execution0.log"/>
+         <property name="attachments" value="C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797449623600.png, C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797449778143.png, C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797449914101.png, C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797449919571.png, C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797449937270.png, C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797450100143.png, C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797450239320.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Fahira Nazwa Subandi - LAPTOP-ARA"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.8.0"/>
+         <property name="browser" value="Chrome 158.0.8127.108"/>
+         <property name="userFullName" value="Fahira Nazwa Subandi"/>
+         <property name="hostAddress" value="192.168.1.15"/>
+         <property name="sessionId" value="492d6bca08276f43c738ec2bea7ffbc2"/>
+         <property name="projectName" value="TSI-K13-ARA-UI"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/ARA-UI-01_Save_Album_To_Your_Library" time="155.844" classname="Test Cases/ARA-UI-01_Save_Album_To_Your_Library" status="PASSED">
+         <system-out><![CDATA[17-12-2026T02:31:11 - [TEST_CASE][PASSED] - Test Cases/ARA-UI-01_Save_Album_To_Your_Library: Test Cases/ARA-UI-01_Save_Album_To_Your_Library
+
+17-12-2026T02:31:12 - [TEST_STEP][PASSED] - albumId = "5w3zZsY4gg9M0L599NNmV2": null
+
+17-12-2026T02:31:12 - [TEST_STEP][PASSED] - albumTitle = "a beautiful blur": null
+
+17-12-2026T02:31:12 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Common/Login_Manual"), [:]): Call Test Case 'Test Cases/Common/Login_Manual' successfully
+
+17-12-2026T02:31:12 - [TEST_CASE][PASSED] - Test Cases/Common/Login_Manual: Test Cases/Common/Login_Manual
+
+17-12-2026T02:31:12 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+17-12-2026T02:31:12 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+17-12-2026T02:31:12 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+17-12-2026T02:31:14 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+17-12-2026T02:31:14 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+17-12-2026T02:31:15 - [MESSAGE][PASSED] - Current window maximized
+
+17-12-2026T02:31:15 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/"): Navigate to 'https://open.spotify.com/' successfully
+
+17-12-2026T02:31:16 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/' successfully
+
+17-12-2026T02:31:16 - [TEST_STEP][PASSED] - delay(120): Delayed 120 second(s)
+
+17-12-2026T02:33:17 - [MESSAGE][PASSED] - Delayed 120 second(s)
+
+17-12-2026T02:33:17 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Common/Login_Manual' successfully
+
+17-12-2026T02:33:17 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/search"): Navigate to 'https://open.spotify.com/search' successfully
+
+17-12-2026T02:33:17 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/search' successfully
+
+17-12-2026T02:33:17 - [TEST_STEP][PASSED] - searchInput = byXpath("//input[@data-testid='search-input']"): null
+
+17-12-2026T02:33:17 - [TEST_STEP][PASSED] - to = new com.kms.katalon.core.testobject.TestObject(custom_object): null
+
+17-12-2026T02:33:17 - [TEST_STEP][PASSED] - to.addProperty("xpath", EQUALS, xpath): null
+
+17-12-2026T02:33:17 - [TEST_STEP][PASSED] - return to: null
+
+17-12-2026T02:33:17 - [TEST_STEP][PASSED] - waitForElementVisible(searchInput, 20): Object 'custom_object' is visible
+
+17-12-2026T02:33:19 - [MESSAGE][PASSED] - Object 'custom_object' is visible
+
+17-12-2026T02:33:19 - [TEST_STEP][PASSED] - setText(searchInput, albumTitle): Text 'a beautiful blur' is set on object 'custom_object'
+
+17-12-2026T02:33:21 - [MESSAGE][PASSED] - Text 'a beautiful blur' is set on object 'custom_object'
+
+17-12-2026T02:33:21 - [TEST_STEP][PASSED] - sendKeys(searchInput, Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'custom_object'
+
+17-12-2026T02:33:21 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'custom_object'
+
+17-12-2026T02:33:21 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+17-12-2026T02:33:23 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+17-12-2026T02:33:23 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/search/a%20beautiful%20blur/albums"): Navigate to 'https://open.spotify.com/search/a%20beautiful%20blur/albums' successfully
+
+17-12-2026T02:33:24 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/search/a%20beautiful%20blur/albums' successfully
+
+17-12-2026T02:33:24 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:33:27 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:33:27 - [TEST_STEP][PASSED] - albumLink = byXpath("//a[contains(@href, '/album/" + albumId + "')]"): null
+
+17-12-2026T02:33:27 - [TEST_STEP][PASSED] - to = new com.kms.katalon.core.testobject.TestObject(custom_object): null
+
+17-12-2026T02:33:27 - [TEST_STEP][PASSED] - to.addProperty("xpath", EQUALS, xpath): null
+
+17-12-2026T02:33:27 - [TEST_STEP][PASSED] - return to: null
+
+17-12-2026T02:33:27 - [TEST_STEP][PASSED] - waitForElementPresent(albumLink, 20): Object 'custom_object' is present
+
+17-12-2026T02:33:27 - [MESSAGE][PASSED] - Object 'custom_object' is present
+
+17-12-2026T02:33:27 - [TEST_STEP][PASSED] - albumEl = findWebElement(albumLink, 10): Found web element by test object custom_object
+
+17-12-2026T02:33:27 - [MESSAGE][PASSED] - Found web element by test object custom_object
+
+17-12-2026T02:33:27 - [TEST_STEP][PASSED] - executeJavaScript("arguments[0].click();", Arrays.asList(albumEl)): Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:33:27 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:33:27 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:33:30 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:33:30 - [TEST_STEP][PASSED] - saveButton = byXpath("//div[@data-testid='action-bar-row']//button[@data-testid='add-button' or contains(@aria-label, 'Save to Your Library')]"): null
+
+17-12-2026T02:33:30 - [TEST_STEP][PASSED] - to = new com.kms.katalon.core.testobject.TestObject(custom_object): null
+
+17-12-2026T02:33:30 - [TEST_STEP][PASSED] - to.addProperty("xpath", EQUALS, xpath): null
+
+17-12-2026T02:33:30 - [TEST_STEP][PASSED] - return to: null
+
+17-12-2026T02:33:30 - [TEST_STEP][PASSED] - waitForElementPresent(saveButton, 20): Object 'custom_object' is present
+
+17-12-2026T02:33:30 - [MESSAGE][PASSED] - Object 'custom_object' is present
+
+17-12-2026T02:33:30 - [TEST_STEP][PASSED] - saveEl = findWebElement(saveButton, 10): Found web element by test object custom_object
+
+17-12-2026T02:33:30 - [MESSAGE][PASSED] - Found web element by test object custom_object
+
+17-12-2026T02:33:30 - [TEST_STEP][PASSED] - executeJavaScript("arguments[0].click();", Arrays.asList(saveEl)): Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:33:30 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:33:30 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:33:33 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:33:33 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/collection/albums"): Navigate to 'https://open.spotify.com/collection/albums' successfully
+
+17-12-2026T02:33:34 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/collection/albums' successfully
+
+17-12-2026T02:33:34 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:33:37 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:33:37 - [TEST_STEP][PASSED] - refresh(): Refresh successfully
+
+17-12-2026T02:33:38 - [MESSAGE][PASSED] - Refresh successfully
+
+17-12-2026T02:33:38 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+17-12-2026T02:33:43 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+17-12-2026T02:33:43 - [TEST_STEP][PASSED] - verifyTextPresent("(?i)" + albumTitle, true): Text '(?i)a beautiful blur' is present on page  using regular expression
+
+17-12-2026T02:33:43 - [MESSAGE][PASSED] - Text '(?i)a beautiful blur' is present on page  using regular expression
+
+17-12-2026T02:33:43 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+17-12-2026T02:33:44 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797449623600.png]]
+
+17-12-2026T02:33:44 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+17-12-2026T02:33:46 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+17-12-2026T02:33:46 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+17-12-2026T02:33:47 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/ARA-UI-02_Remove_Album_From_Your_Library" time="154.653" classname="Test Cases/ARA-UI-02_Remove_Album_From_Your_Library" status="PASSED">
+         <system-out><![CDATA[17-12-2026T02:33:47 - [TEST_CASE][PASSED] - Test Cases/ARA-UI-02_Remove_Album_From_Your_Library: Test Cases/ARA-UI-02_Remove_Album_From_Your_Library
+
+17-12-2026T02:33:47 - [TEST_STEP][PASSED] - albumId = "5w3zZsY4gg9M0L599NNmV2": null
+
+17-12-2026T02:33:47 - [TEST_STEP][PASSED] - albumTitle = "a beautiful blur": null
+
+17-12-2026T02:33:47 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Common/Login_Manual"), [:]): Call Test Case 'Test Cases/Common/Login_Manual' successfully
+
+17-12-2026T02:33:47 - [TEST_CASE][PASSED] - Test Cases/Common/Login_Manual: Test Cases/Common/Login_Manual
+
+17-12-2026T02:33:47 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+17-12-2026T02:33:47 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+17-12-2026T02:33:47 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+17-12-2026T02:33:49 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+17-12-2026T02:33:49 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+17-12-2026T02:33:49 - [MESSAGE][PASSED] - Current window maximized
+
+17-12-2026T02:33:49 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/"): Navigate to 'https://open.spotify.com/' successfully
+
+17-12-2026T02:33:53 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/' successfully
+
+17-12-2026T02:33:53 - [TEST_STEP][PASSED] - delay(120): Delayed 120 second(s)
+
+17-12-2026T02:35:53 - [MESSAGE][PASSED] - Delayed 120 second(s)
+
+17-12-2026T02:35:53 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Common/Login_Manual' successfully
+
+17-12-2026T02:35:53 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/collection/albums"): Navigate to 'https://open.spotify.com/collection/albums' successfully
+
+17-12-2026T02:35:53 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/collection/albums' successfully
+
+17-12-2026T02:35:53 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:35:56 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:35:56 - [TEST_STEP][PASSED] - verifyTextPresent("(?i)" + albumTitle, true): Text '(?i)a beautiful blur' is present on page  using regular expression
+
+17-12-2026T02:35:57 - [MESSAGE][PASSED] - Text '(?i)a beautiful blur' is present on page  using regular expression
+
+17-12-2026T02:35:57 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/album/" + albumId): Navigate to 'https://open.spotify.com/album/5w3zZsY4gg9M0L599NNmV2' successfully
+
+17-12-2026T02:35:58 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/album/5w3zZsY4gg9M0L599NNmV2' successfully
+
+17-12-2026T02:35:58 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:36:01 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:36:01 - [TEST_STEP][PASSED] - removeButton = byXpath("//div[@data-testid='action-bar-row']//button[@data-testid='add-button' or contains(@aria-label, 'Remove from Your Library')]"): null
+
+17-12-2026T02:36:01 - [TEST_STEP][PASSED] - to = new com.kms.katalon.core.testobject.TestObject(custom_object): null
+
+17-12-2026T02:36:01 - [TEST_STEP][PASSED] - to.addProperty("xpath", EQUALS, xpath): null
+
+17-12-2026T02:36:01 - [TEST_STEP][PASSED] - return to: null
+
+17-12-2026T02:36:01 - [TEST_STEP][PASSED] - waitForElementPresent(removeButton, 20): Object 'custom_object' is present
+
+17-12-2026T02:36:01 - [MESSAGE][PASSED] - Object 'custom_object' is present
+
+17-12-2026T02:36:01 - [TEST_STEP][PASSED] - removeEl = findWebElement(removeButton, 10): Found web element by test object custom_object
+
+17-12-2026T02:36:01 - [MESSAGE][PASSED] - Found web element by test object custom_object
+
+17-12-2026T02:36:01 - [TEST_STEP][PASSED] - executeJavaScript("arguments[0].click();", Arrays.asList(removeEl)): Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:36:01 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:36:01 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:36:04 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:36:04 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/collection/albums"): Navigate to 'https://open.spotify.com/collection/albums' successfully
+
+17-12-2026T02:36:04 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/collection/albums' successfully
+
+17-12-2026T02:36:04 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:36:07 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:36:07 - [TEST_STEP][PASSED] - refresh(): Refresh successfully
+
+17-12-2026T02:36:08 - [MESSAGE][PASSED] - Refresh successfully
+
+17-12-2026T02:36:08 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+17-12-2026T02:36:13 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+17-12-2026T02:36:13 - [TEST_STEP][PASSED] - verifyTextNotPresent("(?i)" + albumTitle, true): Text '(?i)a beautiful blur' is not present on page using regular expression
+
+17-12-2026T02:36:13 - [MESSAGE][PASSED] - Text '(?i)a beautiful blur' is not present on page using regular expression
+
+17-12-2026T02:36:13 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/search/a%20beautiful%20blur/albums"): Navigate to 'https://open.spotify.com/search/a%20beautiful%20blur/albums' successfully
+
+17-12-2026T02:36:14 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/search/a%20beautiful%20blur/albums' successfully
+
+17-12-2026T02:36:14 - [TEST_STEP][PASSED] - delay(4): Delayed 4 second(s)
+
+17-12-2026T02:36:18 - [MESSAGE][PASSED] - Delayed 4 second(s)
+
+17-12-2026T02:36:18 - [TEST_STEP][PASSED] - searchAlbumLink = byXpath("//a[contains(@href, '/album/" + albumId + "')]"): null
+
+17-12-2026T02:36:18 - [TEST_STEP][PASSED] - to = new com.kms.katalon.core.testobject.TestObject(custom_object): null
+
+17-12-2026T02:36:18 - [TEST_STEP][PASSED] - to.addProperty("xpath", EQUALS, xpath): null
+
+17-12-2026T02:36:18 - [TEST_STEP][PASSED] - return to: null
+
+17-12-2026T02:36:18 - [TEST_STEP][PASSED] - verifyElementPresent(searchAlbumLink, 15): Object 'custom_object' is present
+
+17-12-2026T02:36:18 - [MESSAGE][PASSED] - Object 'custom_object' is present
+
+17-12-2026T02:36:18 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+17-12-2026T02:36:18 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797449778143.png]]
+
+17-12-2026T02:36:18 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+17-12-2026T02:36:20 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+17-12-2026T02:36:20 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+17-12-2026T02:36:22 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/ARA-UI-03_Follow_And_Unfollow_Artist" time="140.817" classname="Test Cases/ARA-UI-03_Follow_And_Unfollow_Artist" status="PASSED">
+         <system-out><![CDATA[17-12-2026T02:36:22 - [TEST_CASE][PASSED] - Test Cases/ARA-UI-03_Follow_And_Unfollow_Artist: Test Cases/ARA-UI-03_Follow_And_Unfollow_Artist
+
+17-12-2026T02:36:22 - [TEST_STEP][PASSED] - artistId = "49tQo2QULno7gxHutgccqF": null
+
+17-12-2026T02:36:22 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Common/Login_Manual"), [:]): Call Test Case 'Test Cases/Common/Login_Manual' successfully
+
+17-12-2026T02:36:22 - [TEST_CASE][PASSED] - Test Cases/Common/Login_Manual: Test Cases/Common/Login_Manual
+
+17-12-2026T02:36:22 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+17-12-2026T02:36:22 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+17-12-2026T02:36:22 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+17-12-2026T02:36:23 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+17-12-2026T02:36:23 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+17-12-2026T02:36:23 - [MESSAGE][PASSED] - Current window maximized
+
+17-12-2026T02:36:23 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/"): Navigate to 'https://open.spotify.com/' successfully
+
+17-12-2026T02:36:25 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/' successfully
+
+17-12-2026T02:36:25 - [TEST_STEP][PASSED] - delay(120): Delayed 120 second(s)
+
+17-12-2026T02:38:25 - [MESSAGE][PASSED] - Delayed 120 second(s)
+
+17-12-2026T02:38:25 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Common/Login_Manual' successfully
+
+17-12-2026T02:38:25 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/artist/" + artistId): Navigate to 'https://open.spotify.com/artist/49tQo2QULno7gxHutgccqF' successfully
+
+17-12-2026T02:38:26 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/artist/49tQo2QULno7gxHutgccqF' successfully
+
+17-12-2026T02:38:26 - [TEST_STEP][PASSED] - delay(4): Delayed 4 second(s)
+
+17-12-2026T02:38:30 - [MESSAGE][PASSED] - Delayed 4 second(s)
+
+17-12-2026T02:38:30 - [TEST_STEP][PASSED] - followBtn = byXpath("//div[@data-testid='action-bar-row']//button[normalize-space()='Follow']"): null
+
+17-12-2026T02:38:30 - [TEST_STEP][PASSED] - to = new com.kms.katalon.core.testobject.TestObject(custom_object): null
+
+17-12-2026T02:38:30 - [TEST_STEP][PASSED] - to.addProperty("xpath", EQUALS, xpath): null
+
+17-12-2026T02:38:30 - [TEST_STEP][PASSED] - return to: null
+
+17-12-2026T02:38:30 - [TEST_STEP][PASSED] - waitForElementPresent(followBtn, 20): Object 'custom_object' is present
+
+17-12-2026T02:38:30 - [MESSAGE][PASSED] - Object 'custom_object' is present
+
+17-12-2026T02:38:30 - [TEST_STEP][PASSED] - followEl = findWebElement(followBtn, 10): Found web element by test object custom_object
+
+17-12-2026T02:38:30 - [MESSAGE][PASSED] - Found web element by test object custom_object
+
+17-12-2026T02:38:30 - [TEST_STEP][PASSED] - executeJavaScript("arguments[0].click();", Arrays.asList(followEl)): Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:38:30 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:38:30 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:38:33 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:38:33 - [TEST_STEP][PASSED] - followingBtn = byXpath("//div[@data-testid='action-bar-row']//button[normalize-space()='Following']"): null
+
+17-12-2026T02:38:33 - [TEST_STEP][PASSED] - to = new com.kms.katalon.core.testobject.TestObject(custom_object): null
+
+17-12-2026T02:38:34 - [TEST_STEP][PASSED] - to.addProperty("xpath", EQUALS, xpath): null
+
+17-12-2026T02:38:34 - [TEST_STEP][PASSED] - return to: null
+
+17-12-2026T02:38:34 - [TEST_STEP][PASSED] - verifyElementPresent(followingBtn, 15): Object 'custom_object' is present
+
+17-12-2026T02:38:34 - [MESSAGE][PASSED] - Object 'custom_object' is present
+
+17-12-2026T02:38:34 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+17-12-2026T02:38:34 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797449914101.png]]
+
+17-12-2026T02:38:34 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+17-12-2026T02:38:36 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+17-12-2026T02:38:36 - [TEST_STEP][PASSED] - followingEl = findWebElement(followingBtn, 10): Found web element by test object custom_object
+
+17-12-2026T02:38:36 - [MESSAGE][PASSED] - Found web element by test object custom_object
+
+17-12-2026T02:38:36 - [TEST_STEP][PASSED] - executeJavaScript("arguments[0].click();", Arrays.asList(followingEl)): Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:38:36 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:38:36 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:38:39 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:38:39 - [TEST_STEP][PASSED] - verifyElementPresent(followBtn, 15): Object 'custom_object' is present
+
+17-12-2026T02:38:39 - [MESSAGE][PASSED] - Object 'custom_object' is present
+
+17-12-2026T02:38:39 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+17-12-2026T02:38:39 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797449919571.png]]
+
+17-12-2026T02:38:40 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+17-12-2026T02:38:42 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+17-12-2026T02:38:42 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+17-12-2026T02:38:43 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/ARA-UI-05_Keyboard_Search_And_Navigation" time="18.519" classname="Test Cases/ARA-UI-05_Keyboard_Search_And_Navigation" status="PASSED">
+         <system-out><![CDATA[17-12-2026T02:38:43 - [TEST_CASE][PASSED] - Test Cases/ARA-UI-05_Keyboard_Search_And_Navigation: Test Cases/ARA-UI-05_Keyboard_Search_And_Navigation
+
+17-12-2026T02:38:43 - [TEST_STEP][PASSED] - querySearch = "a beautiful blur": null
+
+17-12-2026T02:38:43 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+17-12-2026T02:38:43 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+17-12-2026T02:38:43 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+17-12-2026T02:38:44 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+17-12-2026T02:38:44 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+17-12-2026T02:38:44 - [MESSAGE][PASSED] - Current window maximized
+
+17-12-2026T02:38:44 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/search"): Navigate to 'https://open.spotify.com/search' successfully
+
+17-12-2026T02:38:46 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/search' successfully
+
+17-12-2026T02:38:46 - [TEST_STEP][PASSED] - searchInput = byXpath("//input[@data-testid='search-input']"): null
+
+17-12-2026T02:38:46 - [TEST_STEP][PASSED] - to = new com.kms.katalon.core.testobject.TestObject(custom_object): null
+
+17-12-2026T02:38:46 - [TEST_STEP][PASSED] - to.addProperty("xpath", EQUALS, xpath): null
+
+17-12-2026T02:38:46 - [TEST_STEP][PASSED] - return to: null
+
+17-12-2026T02:38:46 - [TEST_STEP][PASSED] - waitForElementVisible(searchInput, 20): Object 'custom_object' is visible
+
+17-12-2026T02:38:47 - [MESSAGE][PASSED] - Object 'custom_object' is visible
+
+17-12-2026T02:38:47 - [TEST_STEP][PASSED] - sendKeys(searchInput, Keys.chord(TAB)): Keys 'TAB + ' sent to object: 'custom_object'
+
+17-12-2026T02:38:48 - [MESSAGE][PASSED] - Keys 'TAB + ' sent to object: 'custom_object'
+
+17-12-2026T02:38:48 - [TEST_STEP][PASSED] - click(searchInput): Object: 'custom_object' is clicked on
+
+17-12-2026T02:38:48 - [MESSAGE][PASSED] - Object: 'custom_object' is clicked on
+
+17-12-2026T02:38:48 - [TEST_STEP][PASSED] - setText(searchInput, querySearch): Text 'a beautiful blur' is set on object 'custom_object'
+
+17-12-2026T02:38:49 - [MESSAGE][PASSED] - Text 'a beautiful blur' is set on object 'custom_object'
+
+17-12-2026T02:38:49 - [TEST_STEP][PASSED] - sendKeys(searchInput, Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'custom_object'
+
+17-12-2026T02:38:50 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'custom_object'
+
+17-12-2026T02:38:50 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:38:53 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:38:53 - [TEST_STEP][PASSED] - topResultLink = byXpath("(//a[contains(@href, '/album/') or contains(@href, '/track/')])[1]"): null
+
+17-12-2026T02:38:53 - [TEST_STEP][PASSED] - to = new com.kms.katalon.core.testobject.TestObject(custom_object): null
+
+17-12-2026T02:38:53 - [TEST_STEP][PASSED] - to.addProperty("xpath", EQUALS, xpath): null
+
+17-12-2026T02:38:53 - [TEST_STEP][PASSED] - return to: null
+
+17-12-2026T02:38:53 - [TEST_STEP][PASSED] - waitForElementPresent(topResultLink, 15): Object 'custom_object' is present
+
+17-12-2026T02:38:53 - [MESSAGE][PASSED] - Object 'custom_object' is present
+
+17-12-2026T02:38:53 - [TEST_STEP][PASSED] - sendKeys(topResultLink, Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'custom_object'
+
+17-12-2026T02:38:53 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'custom_object'
+
+17-12-2026T02:38:53 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:38:56 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:38:56 - [TEST_STEP][PASSED] - verifyTextPresent("(?i)" + querySearch, true): Text '(?i)a beautiful blur' is present on page  using regular expression
+
+17-12-2026T02:38:57 - [MESSAGE][PASSED] - Text '(?i)a beautiful blur' is present on page  using regular expression
+
+17-12-2026T02:38:57 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+17-12-2026T02:38:57 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797449937270.png]]
+
+17-12-2026T02:38:57 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+17-12-2026T02:38:59 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+17-12-2026T02:38:59 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+17-12-2026T02:39:01 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/ARA-UI-04_Logout_And_Access_Library" time="143.271" classname="Test Cases/ARA-UI-04_Logout_And_Access_Library" status="PASSED">
+         <system-out><![CDATA[17-12-2026T02:41:40 - [TEST_CASE][PASSED] - Test Cases/ARA-UI-04_Logout_And_Access_Library: Test Cases/ARA-UI-04_Logout_And_Access_Library
+
+17-12-2026T02:41:40 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Common/Login_Manual"), [:]): Call Test Case 'Test Cases/Common/Login_Manual' successfully
+
+17-12-2026T02:41:40 - [TEST_CASE][PASSED] - Test Cases/Common/Login_Manual: Test Cases/Common/Login_Manual
+
+17-12-2026T02:41:40 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+17-12-2026T02:41:40 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+17-12-2026T02:41:40 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+17-12-2026T02:41:40 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+17-12-2026T02:41:42 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+17-12-2026T02:41:42 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+17-12-2026T02:41:42 - [MESSAGE][PASSED] - Current window maximized
+
+17-12-2026T02:41:42 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/"): Navigate to 'https://open.spotify.com/' successfully
+
+17-12-2026T02:41:44 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/' successfully
+
+17-12-2026T02:41:44 - [TEST_STEP][PASSED] - delay(120): Delayed 120 second(s)
+
+17-12-2026T02:43:44 - [MESSAGE][PASSED] - Delayed 120 second(s)
+
+17-12-2026T02:43:44 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Common/Login_Manual' successfully
+
+17-12-2026T02:43:44 - [TEST_STEP][PASSED] - profileBtn = byXpath("//button[@data-testid='user-widget-link']"): null
+
+17-12-2026T02:43:44 - [TEST_STEP][PASSED] - to = new com.kms.katalon.core.testobject.TestObject(custom_object): null
+
+17-12-2026T02:43:44 - [TEST_STEP][PASSED] - to.addProperty("xpath", EQUALS, xpath): null
+
+17-12-2026T02:43:44 - [TEST_STEP][PASSED] - return to: null
+
+17-12-2026T02:43:44 - [TEST_STEP][PASSED] - waitForElementPresent(profileBtn, 20): Object 'custom_object' is present
+
+17-12-2026T02:43:44 - [MESSAGE][PASSED] - Object 'custom_object' is present
+
+17-12-2026T02:43:44 - [TEST_STEP][PASSED] - profileEl = findWebElement(profileBtn, 10): Found web element by test object custom_object
+
+17-12-2026T02:43:44 - [MESSAGE][PASSED] - Found web element by test object custom_object
+
+17-12-2026T02:43:44 - [TEST_STEP][PASSED] - executeJavaScript("arguments[0].click();", Arrays.asList(profileEl)): Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:43:44 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:43:44 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+17-12-2026T02:43:46 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+17-12-2026T02:43:46 - [TEST_STEP][PASSED] - logoutBtn = byXpath("//button[@data-testid='user-widget-dropdown-logout'] | //*[@role='menuitem'][contains(., 'Log out') or contains(., 'Keluar')]"): null
+
+17-12-2026T02:43:46 - [TEST_STEP][PASSED] - to = new com.kms.katalon.core.testobject.TestObject(custom_object): null
+
+17-12-2026T02:43:46 - [TEST_STEP][PASSED] - to.addProperty("xpath", EQUALS, xpath): null
+
+17-12-2026T02:43:46 - [TEST_STEP][PASSED] - return to: null
+
+17-12-2026T02:43:46 - [TEST_STEP][PASSED] - waitForElementPresent(logoutBtn, 15): Object 'custom_object' is present
+
+17-12-2026T02:43:46 - [MESSAGE][PASSED] - Object 'custom_object' is present
+
+17-12-2026T02:43:46 - [TEST_STEP][PASSED] - logoutEl = findWebElement(logoutBtn, 10): Found web element by test object custom_object
+
+17-12-2026T02:43:46 - [MESSAGE][PASSED] - Found web element by test object custom_object
+
+17-12-2026T02:43:46 - [TEST_STEP][PASSED] - executeJavaScript("arguments[0].click();", Arrays.asList(logoutEl)): Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:43:46 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].click();' successfully
+
+17-12-2026T02:43:46 - [TEST_STEP][PASSED] - delay(4): Delayed 4 second(s)
+
+17-12-2026T02:43:50 - [MESSAGE][PASSED] - Delayed 4 second(s)
+
+17-12-2026T02:43:50 - [TEST_STEP][PASSED] - navigateToUrl("https://open.spotify.com/collection/playlists"): Navigate to 'https://open.spotify.com/collection/playlists' successfully
+
+17-12-2026T02:43:51 - [MESSAGE][PASSED] - Navigate to 'https://open.spotify.com/collection/playlists' successfully
+
+17-12-2026T02:43:51 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+17-12-2026T02:43:54 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+17-12-2026T02:43:54 - [TEST_STEP][PASSED] - refresh(): Refresh successfully
+
+17-12-2026T02:43:54 - [MESSAGE][PASSED] - Refresh successfully
+
+17-12-2026T02:43:54 - [TEST_STEP][PASSED] - delay(4): Delayed 4 second(s)
+
+17-12-2026T02:43:58 - [MESSAGE][PASSED] - Delayed 4 second(s)
+
+17-12-2026T02:43:58 - [TEST_STEP][PASSED] - loginBtn = byXpath("//button[@data-testid='login-button']"): null
+
+17-12-2026T02:43:58 - [TEST_STEP][PASSED] - to = new com.kms.katalon.core.testobject.TestObject(custom_object): null
+
+17-12-2026T02:43:58 - [TEST_STEP][PASSED] - to.addProperty("xpath", EQUALS, xpath): null
+
+17-12-2026T02:43:58 - [TEST_STEP][PASSED] - return to: null
+
+17-12-2026T02:43:58 - [TEST_STEP][PASSED] - verifyElementPresent(loginBtn, 15): Object 'custom_object' is present
+
+17-12-2026T02:43:58 - [MESSAGE][PASSED] - Object 'custom_object' is present
+
+17-12-2026T02:43:58 - [TEST_STEP][PASSED] - verifyTextNotPresent("Liked Songs", false): Text 'Liked Songs' is not present on page
+
+17-12-2026T02:43:59 - [MESSAGE][PASSED] - Text 'Liked Songs' is not present on page
+
+17-12-2026T02:43:59 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+17-12-2026T02:43:59 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\Fahira Nazwa Subandi\\OneDrive\\Documents\\GitHub\\Tugas-System-Testing-Kelompok-13\\2_src\\Katalon_Project\\Ara\\TSI-K13-ARA-UI\\Reports\\20261217_023107\\TS_ARA_UI_Library_Follow\\20261217_023107\\1797450239320.png]]
+
+17-12-2026T02:43:59 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+17-12-2026T02:44:01 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+17-12-2026T02:44:01 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+17-12-2026T02:44:03 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[17-12-2026T02:31:11 - [TEST_SUITE][PASSED] - TS_ARA_UI_Library_Follow: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>
