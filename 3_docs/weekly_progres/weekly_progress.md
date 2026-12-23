@@ -63,3 +63,18 @@
 | `RIZTU-API-03` | Get track valid | `GET {{baseUrl}}/tracks/{id}?market=ID` | Status `200 OK`; detail track sesuai | `200 OK` (328 ms) | 23 Des 2026, 01:14 WIB | PASS |
 | `RIZTU-API-04` | Search / limit check | `GET {{baseUrl}}/search?...` | Status `200` atau `400`; struktur sesuai | `200 OK` (729 ms) | 23 Des 2026, 01:14 WIB | PASS |
 | `RIZTU-API-05` | Get track invalid ID | `GET {{baseUrl}}/tracks/invalidTrackId123?market=ID` | Status `400` atau `404`; objek error | `400 Bad Request` (389 ms) | 23 Des 2026, 01:14 WIB | PASS |
+
+### B. Black-box UI Testing (Katalon Studio) — Status: SELESAI (5/5 Skenario)
+
+- **Project:** `TSI-K13-RIZTU-UI` (`2_src/Katalon_Project/TSI-K13-RIZTU-UI` / sumber lokal `C:\katalonn neww\TSI-K13-RIZTU-UI`)
+- **Bukti Eksekusi:** `3_docs/evidence/interface/Riztu/` (`RIZ_UI_01_Lucid_Dreams_Juice_WRLD.png`, `RIZ_UI_02_Bon_Jovi_Popular.png`, `RIZ_UI_03_LANY_SOFT_Track_1.png`, `RIZ_UI_04_LANY_Playback_Control.png`, `RIZ_UI_05_Search_Tanpa_Hasil.png`)
+- **Tanggal Eksekusi:** 23 Desember 2026 WIB
+- **Ringkasan Eksekusi:** 5/5 Skenario dijalankan & diverifikasi via Katalon Studio (`RIZ-UI-01` s.d. `RIZ-UI-05`)
+
+| ID Skenario | Nama Skenario | Aksi / Target Uji | Expected Output | Actual Output | Timestamp | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `RIZ-UI-01` | Search lagu | Cari & buka *Lucid Dreams — Juice WRLD* di Spotify | Hasil lagu tampil & dapat diakses | Sesuai bukti `RIZ_UI_01_Lucid_Dreams_Juice_WRLD.png` | 23 Des 2026 WIB | PASS |
+| `RIZ-UI-02` | Play artist populer | Cari & buka profil/lagu populer *Bon Jovi* | Halaman artis & daftar lagu tampil | Sesuai bukti `RIZ_UI_02_Bon_Jovi_Popular.png` | 23 Des 2026 WIB | PASS |
+| `RIZ-UI-03` | Play album track pertama | Buka *LANY — SOFT* & putar track pertama | Album terbuka & track 1 mulai diputar | Sesuai bukti `RIZ_UI_03_LANY_SOFT_Track_1.png` | 23 Des 2026 WIB | PASS |
+| `RIZ-UI-04` | Playback control | *LANY*: play random → pause → play → next | Kontrol *player* merespons & pindah track | Sesuai bukti `RIZ_UI_04_LANY_Playback_Control.png` | 23 Des 2026 WIB | PASS |
+| `RIZ-UI-05` | Search tanpa hasil | Ketik string acak di kolom search + `Enter` | Tampil hasil kosong / tidak ditemukan | Sesuai bukti `RIZ_UI_05_Search_Tanpa_Hasil.png` | 23 Des 2026 WIB | PASS |
