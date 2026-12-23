@@ -49,7 +49,8 @@
 ---
 
 ## 3. Progres Riztu
-#### A. White-box API Testing (Postman) — Status: SELESAI (100%)
+
+### A. White-box API Testing (Postman) — Status: SELESAI (100%)
 
 - **Collection:** `TSI-K13-RIZTU-API` (`2_src/Postman_API/TSI-K13-RIZTU-API.postman_collection.json`)
 - **Bukti Eksekusi:** `2_src/Postman_API/RIZTU-API-RUNNER-REPORT-01.png`, `2_src/Postman_API/RIZTU-API-RUNNER-REPORT-02.png`
@@ -58,11 +59,9 @@
 
 | ID Skenario | Nama Skenario | Endpoint & Method | Expected Output | Actual Output | Timestamp | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `RIZTU-API-01` | Search track valid | `GET {{baseUrl}}/search?q={{query}}&type=track&market={{market}}` | Status `200 OK`; objek `tracks.items` tidak kosong | Sesuai hasil runner (`19/19` lulus) | 23 Des 2026, 01:14 WIB | PASS |
-| `RIZTU-API-02` | Pagination / search | `GET {{baseUrl}}/search?...` | Status `200 OK`; `limit` & `offset` sesuai | Sesuai hasil runner (`19/19` lulus) | 23 Des 2026, 01:14 WIB | PASS |
-| `RIZTU-API-03` | Get track valid | `GET {{baseUrl}}/tracks/{id}?market=ID` | Status `200 OK`; detail track sesuai | `200 OK` (328 ms) | 23 Des 2026, 01:14 WIB | PASS |
-| `RIZTU-API-04` | Search / limit check | `GET {{baseUrl}}/search?...` | Status `200` atau `400`; struktur sesuai | `200 OK` (729 ms) | 23 Des 2026, 01:14 WIB | PASS |
-| `RIZTU-API-05` | Get track invalid ID | `GET {{baseUrl}}/tracks/invalidTrackId123?market=ID` | Status `400` atau `404`; objek error | `400 Bad Request` (389 ms) | 23 Des 2026, 01:14 WIB | PASS |
+| `RIZTU-API-01` | Search track valid | `GET {{baseUrl}}/search?q={{query}}&type=track&market={{market}}` | Status `200 OK`; objek `tracks.items` tidak kosong | Sesuai hasil runner (19/19 lulus) | 23 Des 2026, 01:14 WIB | PASS |
+| `RIZTU-API-02` | Pagination / search | `GET {{baseUrl}}/search?...` | Status `200 OK`; `limit` & `offset` sesuai | Sesuai hasil runner (19/19 lulus) | 23 Des 2026, 01:14 WIB | PASS |
+| `RIZTU-API-05` | Get track invalid ID | `GET {{baseUrl}}/tracks/invalidTrackId123?market=ID` | Status `400` atau `404`; objek error | Sesuai hasil runner (389 ms) | 23 Des 2026, 01:14 WIB | PASS |
 
 ### B. Black-box UI Testing (Katalon Studio)
 
