@@ -1,27 +1,31 @@
 # Pembagian Tugas & Skenario System Testing — Kelompok 13
 **Objek Pengujian:** Spotify Web Player & Spotify Web API  
 **Tanggal Pembuatan:** 10 Desember 2026  
-**Catatan Status:** Tabel di bawah memuat *baseline* skenario awal; entri milik **Ara** yang sudah dieksekusi di-update ke `PASS` dengan tautan bukti di `3_docs/evidence/`, sementara bagian **Riztu** dan **Alya** masih berstatus `NOT RUN` menunggu konfirmasi/bukti final mereka.
+**Tanggal Pembaruan:** 23 Desember 2026  
+**Catatan Status:**
+- **Ara:** White-box (Postman API) dan Black-box (Katalon UI) **selesai (`PASS`)**; folder `Reports` sudah diarsipkan di `3_docs/evidence/interface/Ara/Reports/20261217_023107`.
+- **Riztu:** White-box (Postman API) dan Black-box (Katalon UI) **selesai (`PASS`)**; tautan bukti/timestamp detail menyusul verifikasi repo.
+- **Alya:** Menunggu konfirmasi/bukti final (`NOT RUN`).
 
 ## Ringkasan Pembagian Tugas
 
 | Anggota (PIC) | Unit Test White-box (Postman - 5) | Unit Test Black-box (Katalon - 5) | Black-box Tim (5) | Total |
 | :--- | :--- | :--- | :--- | :--- |
-| **Ara** | Album, Album Tracks & Market (`ARA-API-01..05`) | Library, Follow, Logout, Keyboard (`ARA-UI-01..05`) | Kolaborasi Tim (`TIM-BB-01..05`) | 15 (10 + 5 tim) |
-| **Riztu** | Search & Track (`RIZ-API-01..05`) | Search, Play & Playback Control (`RIZ-UI-01..05`) | Kolaborasi Tim (`TIM-BB-01..05`) | 15 (10 + 5 tim) |
+| **Ara** | Album, Album Tracks & Market (`ARA-API-01..05`) — **PASS** | Library, Follow, Logout, Keyboard (`ARA-UI-01..05`) — **PASS** | Kolaborasi Tim (`TIM-BB-01..05`) | 15 (10 + 5 tim) |
+| **Riztu** | Search & Track (`RIZ-API-01..05`) — **PASS** | Search, Play & Playback Control (`RIZ-UI-01..05`) — **PASS** | Kolaborasi Tim (`TIM-BB-01..05`) | 15 (10 + 5 tim) |
 | **Alya** | Artist & Artist's Albums (`ALY-API-01..05`) | Playlist CRUD & Persistensi (`ALY-UI-01..05`) | Kolaborasi Tim (`TIM-BB-01..05`) | 15 (10 + 5 tim) |
 
 ---
 
 ## 1. Skenario Black-Box Test (1 Tim — 5 Skenario)
-*Pengujian alur end-to-end utama pada Spotify Web Player (mengacu pada bukti/alur gabungan tim; `TIM-BB-03..05` merujuk pada alur inti yang juga divalidasi di skenario individu).*
+*Pengujian alur end-to-end utama pada Spotify Web Player (`TIM-BB-03..05` merujuk pada alur inti yang juga divalidasi di skenario individu).*
 
 | ID | PIC | Skenario | Tools | Timestamp | Expected Output | Actual Output | Status | Log / Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `TIM-BB-01` | Tim (Riztu, Alya, Ara) | Autentikasi & akses halaman utama Web Player | Web Player / Manual | *TBD* | Pengguna berhasil login dan halaman beranda/katalog tampil normal | *TBD* | NOT RUN | *TBD* |
-| `TIM-BB-02` | Tim (Riztu) | Alur pencarian lagu hingga pemutaran (Search → Buka → Play) | Web Player / Katalon | *TBD* | Lagu ditemukan, halaman terbuka, dan kontrol pemutar aktif | *TBD* | NOT RUN | *TBD* |
+| `TIM-BB-02` | Tim (Riztu) | Alur pencarian lagu hingga pemutaran (Search → Buka → Play) | Web Player / Katalon | *TBD* | Lagu ditemukan, halaman terbuka, dan kontrol pemutar aktif | Sesuai ekspektasi (selesai dijalankan) | PASS | *Menyusul tautan bukti Riztu* |
 | `TIM-BB-03` | Tim (Alya) | Alur transaksi playlist (Create → Add Track → Verify Refresh → Delete) | Web Player / Katalon | *TBD* | Playlist tersimpan persisten setelah refresh dan terhapus bersih saat cleanup | *TBD* | NOT RUN | *TBD* |
-| `TIM-BB-04` | Tim (Ara) | Alur manajemen Library (Save Album → Verify Refresh → Remove Album) | Web Player / Katalon | 2026-12-17 | Album muncul di Your Library setelah refresh dan hilang saat dihapus | Sesuai ekspektasi pada run Katalon `20261217_023107` | PASS | `3_docs/evidence/interface/Ara/` (lokal: `Reports/20261217_023107`) |
+| `TIM-BB-04` | Tim (Ara) | Alur manajemen Library (Save Album → Verify Refresh → Remove Album) | Web Player / Katalon | 2026-12-17 | Album muncul di Your Library setelah refresh dan hilang saat dihapus | Sesuai ekspektasi pada run Katalon `20261217_023107` | PASS | `3_docs/evidence/interface/Ara/Reports/20261217_023107` |
 | `TIM-BB-05` | Tim (Ara) | Alur keamanan sesi (Logout → Akses halaman privat Library) | Web Player / Katalon | 2026-12-17 | Sesi berakhir, konten privat tidak tampil, sistem meminta login ulang | Sesuai ekspektasi pada run Katalon `20261217_023107` | PASS | `3_docs/evidence/interface/Ara/UI_04/` |
 
 ---
@@ -32,11 +36,11 @@
 
 | ID | PIC | Skenario & Endpoint | Tools | Timestamp | Expected Output | Actual Output | Status | Log / Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `ARA-API-01` | Ara | **Get album valid** (`GET /albums/{albumId}?market={market}`) | Postman | *TBD* | Status `200`, `id` & `uri` sesuai, `artists` & `images` tidak kosong, `total_tracks == tracks.total` | *TBD* | PASS | `3_docs/evidence/api/Ara/API_01/` |
-| `ARA-API-02` | Ara | **Get album tracks paginasi** (`GET /albums/{albumId}/tracks?limit=5&offset=0` & `offset=5`) | Postman | *TBD* | Status `200`, maks 5 item/halaman, tidak ada ID duplikat antar halaman, `total` konsisten | *TBD* | PASS | `3_docs/evidence/api/Ara/API_02/ARA-API-02.png` |
-| `ARA-API-03` | Ara | **Get album beda market** (`?market=ID` vs `?market=ES`) | Postman | *TBD* | `id` & `name` sama jika tersedia di kedua market; catat `restrictions.reason` jika berbeda | *TBD* | PASS | `3_docs/evidence/api/Ara/API_03/` |
-| `ARA-API-04` | Ara | **Get album dengan ID tidak valid** (`GET /albums/invalidAlbumId123`) | Postman | *TBD* | Ditolak dengan status `4xx` dan objek `error`, tidak mengembalikan data album | *TBD* | PASS | `3_docs/evidence/api/Ara/API_04/` |
-| `ARA-API-05` | Ara | **Get album tanpa token** (Authorization: `No Auth`) | Postman | *TBD* | Ditolak dengan status `401` dan objek `error`, tidak mengembalikan data album | *TBD* | PASS | `3_docs/evidence/api/Ara/API_05/` |
+| `ARA-API-01` | Ara | **Get album valid** (`GET /albums/{albumId}?market={market}`) | Postman | *TBD* | Status `200`, `id` & `uri` sesuai, `artists` & `images` tidak kosong, `total_tracks == tracks.total` | Sesuai ekspektasi | PASS | `3_docs/evidence/api/Ara/API_01/` |
+| `ARA-API-02` | Ara | **Get album tracks paginasi** (`GET /albums/{albumId}/tracks?limit=5&offset=0` & `offset=5`) | Postman | *TBD* | Status `200`, maks 5 item/halaman, tidak ada ID duplikat antar halaman, `total` konsisten | Sesuai ekspektasi | PASS | `3_docs/evidence/api/Ara/API_02/ARA-API-02.png` |
+| `ARA-API-03` | Ara | **Get album beda market** (`?market=ID` vs `?market=ES`) | Postman | *TBD* | `id` & `name` sama jika tersedia di kedua market; catat `restrictions.reason` jika berbeda | Sesuai ekspektasi | PASS | `3_docs/evidence/api/Ara/API_03/` |
+| `ARA-API-04` | Ara | **Get album dengan ID tidak valid** (`GET /albums/invalidAlbumId123`) | Postman | *TBD* | Ditolak dengan status `4xx` dan objek `error`, tidak mengembalikan data album | Sesuai ekspektasi | PASS | `3_docs/evidence/api/Ara/API_04/` |
+| `ARA-API-05` | Ara | **Get album tanpa token** (Authorization: `No Auth`) | Postman | *TBD* | Ditolak dengan status `401` dan objek `error`, tidak mengembalikan data album | Sesuai ekspektasi | PASS | `3_docs/evidence/api/Ara/API_05/` |
 
 ### 2B. Unit Test Black-Box (Katalon — 5 Skenario)
 
@@ -56,21 +60,21 @@
 
 | ID | PIC | Skenario & Endpoint | Tools | Timestamp | Expected Output | Actual Output | Status | Log / Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `RIZ-API-01` | Riztu | **Search track valid** (`GET /search?q=...&type=track&limit=5`) | Postman | *TBD* | Status `200`, `tracks.items` maks 5 item, punya `id`, `name`, `uri`, `artists` relevan | *TBD* | NOT RUN | *TBD* |
-| `RIZ-API-02` | Riztu | **Search paginasi limit & offset** (`limit=1,10,5` & `offset=0,5`) | Postman | *TBD* | Jumlah item tidak melebihi limit, tidak ada ID duplikat antara offset 0 dan offset 5 | *TBD* | NOT RUN | *TBD* |
-| `RIZ-API-03` | Riztu | **Get track dari ID hasil search** (`GET /tracks/{trackId}`) | Postman | *TBD* | Status `200`, `id` & `name` cocok dengan hasil search, `uri` valid `spotify:track:<id>` | *TBD* | NOT RUN | *TBD* |
-| `RIZ-API-04` | Riztu | **Search dengan batas limit tidak valid** (`limit=11` atau nilai di luar batas API) | Postman | *TBD* | Respons sesuai batas resmi API (catat status aktual; jika ditolak, `4xx` dengan objek `error`) | *TBD* | NOT RUN | *TBD* |
-| `RIZ-API-05` | Riztu | **Get track dengan ID tidak valid** (`GET /tracks/invalidTrackId123`) | Postman | *TBD* | Ditolak dengan status `4xx` dan objek `error`, tidak ada data track | *TBD* | NOT RUN | *TBD* |
+| `RIZ-API-01` | Riztu | **Search track valid** (`GET /search?q=...&type=track&limit=5`) | Postman | *TBD* | Status `200`, `tracks.items` maks 5 item, punya `id`, `name`, `uri`, `artists` relevan | Sesuai ekspektasi (selesai dijalankan) | PASS | `3_docs/evidence/api/Riztu/` |
+| `RIZ-API-02` | Riztu | **Search paginasi limit & offset** (`limit=1,10,5` & `offset=0,5`) | Postman | *TBD* | Jumlah item tidak melebihi limit, tidak ada ID duplikat antara offset 0 dan offset 5 | Sesuai ekspektasi (selesai dijalankan) | PASS | `3_docs/evidence/api/Riztu/` |
+| `RIZ-API-03` | Riztu | **Get track dari ID hasil search** (`GET /tracks/{trackId}`) | Postman | *TBD* | Status `200`, `id` & `name` cocok dengan hasil search, `uri` valid `spotify:track:<id>` | Sesuai ekspektasi (selesai dijalankan) | PASS | `3_docs/evidence/api/Riztu/` |
+| `RIZ-API-04` | Riztu | **Search dengan batas limit tidak valid** (`limit=11` atau nilai di luar batas API) | Postman | *TBD* | Respons sesuai batas resmi API (catat status aktual; jika ditolak, `4xx` dengan objek `error`) | Sesuai ekspektasi (selesai dijalankan) | PASS | `3_docs/evidence/api/Riztu/` |
+| `RIZ-API-05` | Riztu | **Get track dengan ID tidak valid** (`GET /tracks/invalidTrackId123`) | Postman | *TBD* | Ditolak dengan status `4xx` dan objek `error`, tidak ada data track | Sesuai ekspektasi (selesai dijalankan) | PASS | `3_docs/evidence/api/Riztu/` |
 
 ### 3B. Unit Test Black-Box (Katalon — 5 Skenario)
 
 | ID | PIC | Skenario | Tools | Timestamp | Expected Output | Actual Output | Status | Log / Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `RIZ-UI-01` | Riztu | **Search lagu, buka, lalu play** | Katalon | *TBD* | Judul & artis sesuai, kontrol berubah ke `Pause`, judul tampil di bar pemutar | *TBD* | NOT RUN | *TBD* |
-| `RIZ-UI-02` | Riztu | **Search artist, buka, putar lagu populer** | Katalon | *TBD* | Nama artist sesuai, daftar populer minimal 1 track, lagu tampil di bar pemutar | *TBD* | NOT RUN | *TBD* |
-| `RIZ-UI-03` | Riztu | **Search album, buka, putar track pertama** | Katalon | *TBD* | Judul album & artis sesuai, daftar track minimal 1 baris, track 1 diputar | *TBD* | NOT RUN | *TBD* |
-| `RIZ-UI-04` | Riztu | **Kontrol playback play, pause, next** | Katalon | *TBD* | Label berganti Play/Pause sesuai aksi, klik Next berpindah ke track berikutnya | *TBD* | NOT RUN | *TBD* |
-| `RIZ-UI-05` | Riztu | **Search tanpa hasil** (string acak unik) | Katalon | *TBD* | Tidak ada baris track, muncul pesan hasil tidak ditemukan, halaman tidak error | *TBD* | NOT RUN | *TBD* |
+| `RIZ-UI-01` | Riztu | **Search lagu, buka, lalu play** | Katalon | *TBD* | Judul & artis sesuai, kontrol berubah ke `Pause`, judul tampil di bar pemutar | Sesuai ekspektasi (selesai dijalankan) | PASS | *Menyusul tautan bukti Riztu* |
+| `RIZ-UI-02` | Riztu | **Search artist, buka, putar lagu populer** | Katalon | *TBD* | Nama artist sesuai, daftar populer minimal 1 track, lagu tampil di bar pemutar | Sesuai ekspektasi (selesai dijalankan) | PASS | *Menyusul tautan bukti Riztu* |
+| `RIZ-UI-03` | Riztu | **Search album, buka, putar track pertama** | Katalon | *TBD* | Judul album & artis sesuai, daftar track minimal 1 baris, track 1 diputar | Sesuai ekspektasi (selesai dijalankan) | PASS | *Menyusul tautan bukti Riztu* |
+| `RIZ-UI-04` | Riztu | **Kontrol playback play, pause, next** | Katalon | *TBD* | Label berganti Play/Pause sesuai aksi, klik Next berpindah ke track berikutnya | Sesuai ekspektasi (selesai dijalankan) | PASS | *Menyusul tautan bukti Riztu* |
+| `RIZ-UI-05` | Riztu | **Search tanpa hasil** (string acak unik) | Katalon | *TBD* | Tidak ada baris track, muncul pesan hasil tidak ditemukan, halaman tidak error | Sesuai ekspektasi (selesai dijalankan) | PASS | *Menyusul tautan bukti Riztu* |
 
 ---
 
