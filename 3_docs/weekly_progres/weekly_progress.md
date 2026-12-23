@@ -63,11 +63,17 @@
 | `RIZTU-API-02` | Pagination / search | `GET {{baseUrl}}/search?...` | Status `200 OK`; `limit` & `offset` sesuai | Sesuai hasil runner (19/19 lulus) | 23 Des 2026, 01:14 WIB | PASS |
 | `RIZTU-API-05` | Get track invalid ID | `GET {{baseUrl}}/tracks/invalidTrackId123?market=ID` | Status `400` atau `404`; objek error | Sesuai hasil runner (389 ms) | 23 Des 2026, 01:14 WIB | PASS |
 
-### B. Black-box UI Testing (Katalon Studio)
+### B. Black-box UI Testing (Katalon Studio) — Status: SELESAI (5/5 Skenario)
 
-- **Target:** Menyelesaikan dan memverifikasi 5 skenario UI testing Spotify (`RIZ-UI-01` s.d. `RIZ-UI-05`) pada proyek `TSI-K13-RIZTU-UI` (`2_src/Katalon_Project/TSI-K13-RIZTU-UI`, sumber lokal `C:\katalonn neww\TSI-K13-RIZTU-UI`) beserta bukti *screenshot* di `3_docs/evidence/interface/Riztu/`.
-- **Rencana Langkah:**
-  1. Menjalankan dan memverifikasi skrip `RIZ-UI-01` (*Lucid Dreams — Juice WRLD*), `RIZ-UI-02` (*Bon Jovi*), `RIZ-UI-03` (*LANY — SOFT*), `RIZ-UI-04` (*Playback Control LANY*), dan `RIZ-UI-05` (*Search tanpa hasil*) di Katalon Studio.
-  2. Menyimpan 5 file PNG bukti eksekusi ke `3_docs/evidence/interface/Riztu/` dan merapikan proyek ke `2_src/Katalon_Project/TSI-K13-RIZTU-UI`.
-  3. Memperbarui catatan progres di `3_docs/weekly_progres/weekly_progress.md` pada *branch* `feat/riztu-ui-testing`.
-  4. Mengajukan Pull Request ke `main` untuk di-*review* dan di-*merge* bersama tim.
+- **Project:** `TSI-K13-RIZTU-UI` (`2_src/Katalon_Project/TSI-K13-RIZTU-UI` / sumber lokal `C:\katalonn neww\TSI-K13-RIZTU-UI`)
+- **Bukti Eksekusi:** `3_docs/evidence/interface/Riztu/` (`RIZ_UI_01_Lucid_Dreams_Juice_WRLD.png`, `RIZ_UI_02_Bon_Jovi_Popular.png`, `RIZ_UI_03_LANY_SOFT_Track_1.png`, `RIZ_UI_04_LANY_Playback_Control.png`, `RIZ_UI_05_Search_Tanpa_Hasil.png`)
+- **Tanggal Eksekusi:** 23 Desember 2026 WIB
+- **Ringkasan Eksekusi:** 5/5 Skenario dijalankan & diverifikasi via Katalon Studio (`RIZ-UI-01` s.d. `RIZ-UI-05`)
+
+| ID Skenario | Nama Skenario | Aksi / Target Uji | Expected Output | Actual Output | Timestamp | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `RIZ-UI-01` | Search lagu | Cari & buka *Lucid Dreams — Juice WRLD* di Spotify | Hasil lagu tampil & dapat diakses | Sesuai bukti `RIZ_UI_01_Lucid_Dreams_Juice_WRLD.png` | 23 Des 2026 WIB | PASS |
+| `RIZ-UI-02` | Play artist populer | Cari & buka profil/lagu populer *Bon Jovi* | Halaman artis & daftar lagu tampil | Sesuai bukti `RIZ_UI_02_Bon_Jovi_Popular.png` | 23 Des 2026 WIB | PASS |
+| `RIZ-UI-03` | Play album track pertama | Buka *LANY — SOFT* & putar track pertama | Album terbuka & track 1 mulai diputar | Sesuai bukti `RIZ_UI_03_LANY_SOFT_Track_1.png` | 23 Des 2026 WIB | PASS |
+| `RIZ-UI-04` | Playback control | *LANY*: play random → pause → play → next | Kontrol *player* merespons & pindah track | Sesuai bukti `RIZ_UI_04_LANY_Playback_Control.png` | 23 Des 2026 WIB | PASS |
+| `RIZ-UI-05` | Search tanpa hasil | Ketik string acak di kolom search + `Enter` | Tampil hasil kosong / tidak ditemukan | Sesuai bukti `RIZ_UI_05_Search_Tanpa_Hasil.png` | 23 Des 2026 WIB | PASS |
