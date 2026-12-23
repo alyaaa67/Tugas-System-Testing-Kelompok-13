@@ -1,0 +1,162 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_ARA_UI_Library_Follow,Chrome 158.0.8127.108,,,17-12-2026 02:31:11,17-12-2026 02:44:03,12m - 52.076s,PASSED
+,,,,,,,
+Test Cases/ARA-UI-01_Save_Album_To_Your_Library,Chrome 158.0.8127.108,,,17-12-2026 02:31:11,17-12-2026 02:33:47,2m - 35.844s,PASSED
+"albumId = ""5w3zZsY4gg9M0L599NNmV2""",Chrome 158.0.8127.108,,,17-12-2026 02:31:12,17-12-2026 02:31:12,0.004s,PASSED
+"albumTitle = ""a beautiful blur""",Chrome 158.0.8127.108,,,17-12-2026 02:31:12,17-12-2026 02:31:12,0.001s,PASSED
+"callTestCase(findTestCase(""Common/Login_Manual""), [:])",Chrome 158.0.8127.108,,,17-12-2026 02:31:12,17-12-2026 02:33:17,2m - 4.861s,PASSED
+"navigateToUrl(""https://open.spotify.com/search"")",Chrome 158.0.8127.108,,,17-12-2026 02:33:17,17-12-2026 02:33:17,0.654s,PASSED
+"searchInput = byXpath(""//input[@data-testid='search-input']"")",Chrome 158.0.8127.108,,,17-12-2026 02:33:17,17-12-2026 02:33:17,0.003s,PASSED
+to = new com.kms.katalon.core.testobject.TestObject(custom_object),Chrome 158.0.8127.108,,,17-12-2026 02:33:17,17-12-2026 02:33:17,0.018s,PASSED
+"to.addProperty(""xpath"", EQUALS, xpath)",Chrome 158.0.8127.108,,,17-12-2026 02:33:17,17-12-2026 02:33:17,0.017s,PASSED
+return to,Chrome 158.0.8127.108,,,17-12-2026 02:33:17,17-12-2026 02:33:17,0.004s,PASSED
+"waitForElementVisible(searchInput, 20)",Chrome 158.0.8127.108,,,17-12-2026 02:33:17,17-12-2026 02:33:19,1.944s,PASSED
+"setText(searchInput, albumTitle)",Chrome 158.0.8127.108,,,17-12-2026 02:33:19,17-12-2026 02:33:21,1.485s,PASSED
+"sendKeys(searchInput, Keys.chord(ENTER))",Chrome 158.0.8127.108,,,17-12-2026 02:33:21,17-12-2026 02:33:21,0.465s,PASSED
+delay(2),Chrome 158.0.8127.108,,,17-12-2026 02:33:21,17-12-2026 02:33:23,2.170s,PASSED
+"navigateToUrl(""https://open.spotify.com/search/a%20beautiful%20blur/albums"")",Chrome 158.0.8127.108,,,17-12-2026 02:33:23,17-12-2026 02:33:24,0.543s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:33:24,17-12-2026 02:33:27,3.012s,PASSED
+"albumLink = byXpath(""//a[contains(@href, '/album/"" + albumId + ""')]"")",Chrome 158.0.8127.108,,,17-12-2026 02:33:27,17-12-2026 02:33:27,0.004s,PASSED
+to = new com.kms.katalon.core.testobject.TestObject(custom_object),Chrome 158.0.8127.108,,,17-12-2026 02:33:27,17-12-2026 02:33:27,0.001s,PASSED
+"to.addProperty(""xpath"", EQUALS, xpath)",Chrome 158.0.8127.108,,,17-12-2026 02:33:27,17-12-2026 02:33:27,0.001s,PASSED
+return to,Chrome 158.0.8127.108,,,17-12-2026 02:33:27,17-12-2026 02:33:27,0.000s,PASSED
+"waitForElementPresent(albumLink, 20)",Chrome 158.0.8127.108,,,17-12-2026 02:33:27,17-12-2026 02:33:27,0.027s,PASSED
+"albumEl = findWebElement(albumLink, 10)",Chrome 158.0.8127.108,,,17-12-2026 02:33:27,17-12-2026 02:33:27,0.142s,PASSED
+"executeJavaScript(""arguments[0].click();"", Arrays.asList(albumEl))",Chrome 158.0.8127.108,,,17-12-2026 02:33:27,17-12-2026 02:33:27,0.188s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:33:27,17-12-2026 02:33:30,3.053s,PASSED
+"saveButton = byXpath(""//div[@data-testid='action-bar-row']//button[@data-testid='add-button' or contains(@aria-label, 'Save to Your Library')]"")",Chrome 158.0.8127.108,,,17-12-2026 02:33:30,17-12-2026 02:33:30,0.000s,PASSED
+to = new com.kms.katalon.core.testobject.TestObject(custom_object),Chrome 158.0.8127.108,,,17-12-2026 02:33:30,17-12-2026 02:33:30,0.003s,PASSED
+"to.addProperty(""xpath"", EQUALS, xpath)",Chrome 158.0.8127.108,,,17-12-2026 02:33:30,17-12-2026 02:33:30,0.000s,PASSED
+return to,Chrome 158.0.8127.108,,,17-12-2026 02:33:30,17-12-2026 02:33:30,0.001s,PASSED
+"waitForElementPresent(saveButton, 20)",Chrome 158.0.8127.108,,,17-12-2026 02:33:30,17-12-2026 02:33:30,0.011s,PASSED
+"saveEl = findWebElement(saveButton, 10)",Chrome 158.0.8127.108,,,17-12-2026 02:33:30,17-12-2026 02:33:30,0.016s,PASSED
+"executeJavaScript(""arguments[0].click();"", Arrays.asList(saveEl))",Chrome 158.0.8127.108,,,17-12-2026 02:33:30,17-12-2026 02:33:30,0.043s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:33:30,17-12-2026 02:33:33,3.022s,PASSED
+"navigateToUrl(""https://open.spotify.com/collection/albums"")",Chrome 158.0.8127.108,,,17-12-2026 02:33:33,17-12-2026 02:33:34,0.709s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:33:34,17-12-2026 02:33:37,3.019s,PASSED
+refresh(),Chrome 158.0.8127.108,,,17-12-2026 02:33:37,17-12-2026 02:33:38,0.583s,PASSED
+delay(5),Chrome 158.0.8127.108,,,17-12-2026 02:33:38,17-12-2026 02:33:43,5.015s,PASSED
+"verifyTextPresent(""(?i)"" + albumTitle, true)",Chrome 158.0.8127.108,,,17-12-2026 02:33:43,17-12-2026 02:33:43,0.301s,PASSED
+takeScreenshot(),Chrome 158.0.8127.108,,,17-12-2026 02:33:43,17-12-2026 02:33:44,0.516s,PASSED
+delay(2),Chrome 158.0.8127.108,,,17-12-2026 02:33:44,17-12-2026 02:33:46,2.018s,PASSED
+closeBrowser(),Chrome 158.0.8127.108,,,17-12-2026 02:33:46,17-12-2026 02:33:47,1.422s,PASSED
+,,,,,,,
+Test Cases/ARA-UI-02_Remove_Album_From_Your_Library,Chrome 158.0.8127.108,,,17-12-2026 02:33:47,17-12-2026 02:36:22,2m - 34.653s,PASSED
+"albumId = ""5w3zZsY4gg9M0L599NNmV2""",Chrome 158.0.8127.108,,,17-12-2026 02:33:47,17-12-2026 02:33:47,0.002s,PASSED
+"albumTitle = ""a beautiful blur""",Chrome 158.0.8127.108,,,17-12-2026 02:33:47,17-12-2026 02:33:47,0.006s,PASSED
+"callTestCase(findTestCase(""Common/Login_Manual""), [:])",Chrome 158.0.8127.108,,,17-12-2026 02:33:47,17-12-2026 02:35:53,2m - 5.571s,PASSED
+"navigateToUrl(""https://open.spotify.com/collection/albums"")",Chrome 158.0.8127.108,,,17-12-2026 02:35:53,17-12-2026 02:35:53,0.692s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:35:53,17-12-2026 02:35:56,3.023s,PASSED
+"verifyTextPresent(""(?i)"" + albumTitle, true)",Chrome 158.0.8127.108,,,17-12-2026 02:35:56,17-12-2026 02:35:57,0.499s,PASSED
+"navigateToUrl(""https://open.spotify.com/album/"" + albumId)",Chrome 158.0.8127.108,,,17-12-2026 02:35:57,17-12-2026 02:35:58,0.546s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:35:58,17-12-2026 02:36:01,3.014s,PASSED
+"removeButton = byXpath(""//div[@data-testid='action-bar-row']//button[@data-testid='add-button' or contains(@aria-label, 'Remove from Your Library')]"")",Chrome 158.0.8127.108,,,17-12-2026 02:36:01,17-12-2026 02:36:01,0.001s,PASSED
+to = new com.kms.katalon.core.testobject.TestObject(custom_object),Chrome 158.0.8127.108,,,17-12-2026 02:36:01,17-12-2026 02:36:01,0.002s,PASSED
+"to.addProperty(""xpath"", EQUALS, xpath)",Chrome 158.0.8127.108,,,17-12-2026 02:36:01,17-12-2026 02:36:01,0.001s,PASSED
+return to,Chrome 158.0.8127.108,,,17-12-2026 02:36:01,17-12-2026 02:36:01,0.002s,PASSED
+"waitForElementPresent(removeButton, 20)",Chrome 158.0.8127.108,,,17-12-2026 02:36:01,17-12-2026 02:36:01,0.016s,PASSED
+"removeEl = findWebElement(removeButton, 10)",Chrome 158.0.8127.108,,,17-12-2026 02:36:01,17-12-2026 02:36:01,0.014s,PASSED
+"executeJavaScript(""arguments[0].click();"", Arrays.asList(removeEl))",Chrome 158.0.8127.108,,,17-12-2026 02:36:01,17-12-2026 02:36:01,0.028s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:36:01,17-12-2026 02:36:04,3.011s,PASSED
+"navigateToUrl(""https://open.spotify.com/collection/albums"")",Chrome 158.0.8127.108,,,17-12-2026 02:36:04,17-12-2026 02:36:04,0.598s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:36:04,17-12-2026 02:36:07,3.017s,PASSED
+refresh(),Chrome 158.0.8127.108,,,17-12-2026 02:36:07,17-12-2026 02:36:08,0.491s,PASSED
+delay(5),Chrome 158.0.8127.108,,,17-12-2026 02:36:08,17-12-2026 02:36:13,5.011s,PASSED
+"verifyTextNotPresent(""(?i)"" + albumTitle, true)",Chrome 158.0.8127.108,,,17-12-2026 02:36:13,17-12-2026 02:36:13,0.287s,PASSED
+"navigateToUrl(""https://open.spotify.com/search/a%20beautiful%20blur/albums"")",Chrome 158.0.8127.108,,,17-12-2026 02:36:13,17-12-2026 02:36:14,0.559s,PASSED
+delay(4),Chrome 158.0.8127.108,,,17-12-2026 02:36:14,17-12-2026 02:36:18,4.023s,PASSED
+"searchAlbumLink = byXpath(""//a[contains(@href, '/album/"" + albumId + ""')]"")",Chrome 158.0.8127.108,,,17-12-2026 02:36:18,17-12-2026 02:36:18,0.000s,PASSED
+to = new com.kms.katalon.core.testobject.TestObject(custom_object),Chrome 158.0.8127.108,,,17-12-2026 02:36:18,17-12-2026 02:36:18,0.000s,PASSED
+"to.addProperty(""xpath"", EQUALS, xpath)",Chrome 158.0.8127.108,,,17-12-2026 02:36:18,17-12-2026 02:36:18,0.000s,PASSED
+return to,Chrome 158.0.8127.108,,,17-12-2026 02:36:18,17-12-2026 02:36:18,0.002s,PASSED
+"verifyElementPresent(searchAlbumLink, 15)",Chrome 158.0.8127.108,,,17-12-2026 02:36:18,17-12-2026 02:36:18,0.024s,PASSED
+takeScreenshot(),Chrome 158.0.8127.108,,,17-12-2026 02:36:18,17-12-2026 02:36:18,0.396s,PASSED
+delay(2),Chrome 158.0.8127.108,,,17-12-2026 02:36:18,17-12-2026 02:36:20,2.017s,PASSED
+closeBrowser(),Chrome 158.0.8127.108,,,17-12-2026 02:36:20,17-12-2026 02:36:22,1.651s,PASSED
+,,,,,,,
+Test Cases/ARA-UI-03_Follow_And_Unfollow_Artist,Chrome 158.0.8127.108,,,17-12-2026 02:36:22,17-12-2026 02:38:43,2m - 20.817s,PASSED
+"artistId = ""49tQo2QULno7gxHutgccqF""",Chrome 158.0.8127.108,,,17-12-2026 02:36:22,17-12-2026 02:36:22,0.003s,PASSED
+"callTestCase(findTestCase(""Common/Login_Manual""), [:])",Chrome 158.0.8127.108,,,17-12-2026 02:36:22,17-12-2026 02:38:25,2m - 3.688s,PASSED
+"navigateToUrl(""https://open.spotify.com/artist/"" + artistId)",Chrome 158.0.8127.108,,,17-12-2026 02:38:25,17-12-2026 02:38:26,0.840s,PASSED
+delay(4),Chrome 158.0.8127.108,,,17-12-2026 02:38:26,17-12-2026 02:38:30,4.017s,PASSED
+"followBtn = byXpath(""//div[@data-testid='action-bar-row']//button[normalize-space()='Follow']"")",Chrome 158.0.8127.108,,,17-12-2026 02:38:30,17-12-2026 02:38:30,0.004s,PASSED
+to = new com.kms.katalon.core.testobject.TestObject(custom_object),Chrome 158.0.8127.108,,,17-12-2026 02:38:30,17-12-2026 02:38:30,0.001s,PASSED
+"to.addProperty(""xpath"", EQUALS, xpath)",Chrome 158.0.8127.108,,,17-12-2026 02:38:30,17-12-2026 02:38:30,0.000s,PASSED
+return to,Chrome 158.0.8127.108,,,17-12-2026 02:38:30,17-12-2026 02:38:30,0.001s,PASSED
+"waitForElementPresent(followBtn, 20)",Chrome 158.0.8127.108,,,17-12-2026 02:38:30,17-12-2026 02:38:30,0.019s,PASSED
+"followEl = findWebElement(followBtn, 10)",Chrome 158.0.8127.108,,,17-12-2026 02:38:30,17-12-2026 02:38:30,0.013s,PASSED
+"executeJavaScript(""arguments[0].click();"", Arrays.asList(followEl))",Chrome 158.0.8127.108,,,17-12-2026 02:38:30,17-12-2026 02:38:30,0.026s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:38:30,17-12-2026 02:38:33,3.057s,PASSED
+"followingBtn = byXpath(""//div[@data-testid='action-bar-row']//button[normalize-space()='Following']"")",Chrome 158.0.8127.108,,,17-12-2026 02:38:33,17-12-2026 02:38:33,0.001s,PASSED
+to = new com.kms.katalon.core.testobject.TestObject(custom_object),Chrome 158.0.8127.108,,,17-12-2026 02:38:33,17-12-2026 02:38:34,0.097s,PASSED
+"to.addProperty(""xpath"", EQUALS, xpath)",Chrome 158.0.8127.108,,,17-12-2026 02:38:34,17-12-2026 02:38:34,0.000s,PASSED
+return to,Chrome 158.0.8127.108,,,17-12-2026 02:38:34,17-12-2026 02:38:34,0.004s,PASSED
+"verifyElementPresent(followingBtn, 15)",Chrome 158.0.8127.108,,,17-12-2026 02:38:34,17-12-2026 02:38:34,0.014s,PASSED
+takeScreenshot(),Chrome 158.0.8127.108,,,17-12-2026 02:38:34,17-12-2026 02:38:34,0.408s,PASSED
+delay(2),Chrome 158.0.8127.108,,,17-12-2026 02:38:34,17-12-2026 02:38:36,2.006s,PASSED
+"followingEl = findWebElement(followingBtn, 10)",Chrome 158.0.8127.108,,,17-12-2026 02:38:36,17-12-2026 02:38:36,0.020s,PASSED
+"executeJavaScript(""arguments[0].click();"", Arrays.asList(followingEl))",Chrome 158.0.8127.108,,,17-12-2026 02:38:36,17-12-2026 02:38:36,0.018s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:38:36,17-12-2026 02:38:39,3.007s,PASSED
+"verifyElementPresent(followBtn, 15)",Chrome 158.0.8127.108,,,17-12-2026 02:38:39,17-12-2026 02:38:39,0.009s,PASSED
+takeScreenshot(),Chrome 158.0.8127.108,,,17-12-2026 02:38:39,17-12-2026 02:38:40,0.430s,PASSED
+delay(2),Chrome 158.0.8127.108,,,17-12-2026 02:38:40,17-12-2026 02:38:42,2.017s,PASSED
+closeBrowser(),Chrome 158.0.8127.108,,,17-12-2026 02:38:42,17-12-2026 02:38:43,1.012s,PASSED
+,,,,,,,
+Test Cases/ARA-UI-05_Keyboard_Search_And_Navigation,Chrome 158.0.8127.108,,,17-12-2026 02:38:43,17-12-2026 02:39:01,18.519s,PASSED
+"querySearch = ""a beautiful blur""",Chrome 158.0.8127.108,,,17-12-2026 02:38:43,17-12-2026 02:38:43,0.000s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.108,,,17-12-2026 02:38:43,17-12-2026 02:38:44,1.451s,PASSED
+maximizeWindow(),Chrome 158.0.8127.108,,,17-12-2026 02:38:44,17-12-2026 02:38:44,0.091s,PASSED
+"navigateToUrl(""https://open.spotify.com/search"")",Chrome 158.0.8127.108,,,17-12-2026 02:38:44,17-12-2026 02:38:46,2.008s,PASSED
+"searchInput = byXpath(""//input[@data-testid='search-input']"")",Chrome 158.0.8127.108,,,17-12-2026 02:38:46,17-12-2026 02:38:46,0.000s,PASSED
+to = new com.kms.katalon.core.testobject.TestObject(custom_object),Chrome 158.0.8127.108,,,17-12-2026 02:38:46,17-12-2026 02:38:46,0.011s,PASSED
+"to.addProperty(""xpath"", EQUALS, xpath)",Chrome 158.0.8127.108,,,17-12-2026 02:38:46,17-12-2026 02:38:46,0.014s,PASSED
+return to,Chrome 158.0.8127.108,,,17-12-2026 02:38:46,17-12-2026 02:38:46,0.007s,PASSED
+"waitForElementVisible(searchInput, 20)",Chrome 158.0.8127.108,,,17-12-2026 02:38:46,17-12-2026 02:38:47,0.644s,PASSED
+"sendKeys(searchInput, Keys.chord(TAB))",Chrome 158.0.8127.108,,,17-12-2026 02:38:47,17-12-2026 02:38:48,0.714s,PASSED
+click(searchInput),Chrome 158.0.8127.108,,,17-12-2026 02:38:48,17-12-2026 02:38:48,0.840s,PASSED
+"setText(searchInput, querySearch)",Chrome 158.0.8127.108,,,17-12-2026 02:38:48,17-12-2026 02:38:49,1.051s,PASSED
+"sendKeys(searchInput, Keys.chord(ENTER))",Chrome 158.0.8127.108,,,17-12-2026 02:38:49,17-12-2026 02:38:50,0.453s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:38:50,17-12-2026 02:38:53,3.018s,PASSED
+"topResultLink = byXpath(""(//a[contains(@href, '/album/') or contains(@href, '/track/')])[1]"")",Chrome 158.0.8127.108,,,17-12-2026 02:38:53,17-12-2026 02:38:53,0.002s,PASSED
+to = new com.kms.katalon.core.testobject.TestObject(custom_object),Chrome 158.0.8127.108,,,17-12-2026 02:38:53,17-12-2026 02:38:53,0.002s,PASSED
+"to.addProperty(""xpath"", EQUALS, xpath)",Chrome 158.0.8127.108,,,17-12-2026 02:38:53,17-12-2026 02:38:53,0.002s,PASSED
+return to,Chrome 158.0.8127.108,,,17-12-2026 02:38:53,17-12-2026 02:38:53,0.003s,PASSED
+"waitForElementPresent(topResultLink, 15)",Chrome 158.0.8127.108,,,17-12-2026 02:38:53,17-12-2026 02:38:53,0.045s,PASSED
+"sendKeys(topResultLink, Keys.chord(ENTER))",Chrome 158.0.8127.108,,,17-12-2026 02:38:53,17-12-2026 02:38:53,0.421s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:38:53,17-12-2026 02:38:56,3.043s,PASSED
+"verifyTextPresent(""(?i)"" + querySearch, true)",Chrome 158.0.8127.108,,,17-12-2026 02:38:56,17-12-2026 02:38:57,0.281s,PASSED
+takeScreenshot(),Chrome 158.0.8127.108,,,17-12-2026 02:38:57,17-12-2026 02:38:57,0.264s,PASSED
+delay(2),Chrome 158.0.8127.108,,,17-12-2026 02:38:57,17-12-2026 02:38:59,2.007s,PASSED
+closeBrowser(),Chrome 158.0.8127.108,,,17-12-2026 02:38:59,17-12-2026 02:39:01,2.012s,PASSED
+,,,,,,,
+Test Cases/ARA-UI-04_Logout_And_Access_Library,Chrome 158.0.8127.108,,,17-12-2026 02:41:40,17-12-2026 02:44:03,2m - 23.271s,PASSED
+"callTestCase(findTestCase(""Common/Login_Manual""), [:])",Chrome 158.0.8127.108,,,17-12-2026 02:41:40,17-12-2026 02:43:44,2m - 4.250s,PASSED
+"profileBtn = byXpath(""//button[@data-testid='user-widget-link']"")",Chrome 158.0.8127.108,,,17-12-2026 02:43:44,17-12-2026 02:43:44,0.004s,PASSED
+to = new com.kms.katalon.core.testobject.TestObject(custom_object),Chrome 158.0.8127.108,,,17-12-2026 02:43:44,17-12-2026 02:43:44,0.000s,PASSED
+"to.addProperty(""xpath"", EQUALS, xpath)",Chrome 158.0.8127.108,,,17-12-2026 02:43:44,17-12-2026 02:43:44,0.000s,PASSED
+return to,Chrome 158.0.8127.108,,,17-12-2026 02:43:44,17-12-2026 02:43:44,0.001s,PASSED
+"waitForElementPresent(profileBtn, 20)",Chrome 158.0.8127.108,,,17-12-2026 02:43:44,17-12-2026 02:43:44,0.025s,PASSED
+"profileEl = findWebElement(profileBtn, 10)",Chrome 158.0.8127.108,,,17-12-2026 02:43:44,17-12-2026 02:43:44,0.011s,PASSED
+"executeJavaScript(""arguments[0].click();"", Arrays.asList(profileEl))",Chrome 158.0.8127.108,,,17-12-2026 02:43:44,17-12-2026 02:43:44,0.188s,PASSED
+delay(2),Chrome 158.0.8127.108,,,17-12-2026 02:43:44,17-12-2026 02:43:46,2.017s,PASSED
+"logoutBtn = byXpath(""//button[@data-testid='user-widget-dropdown-logout'] | //*[@role='menuitem'][contains(., 'Log out') or contains(., 'Keluar')]"")",Chrome 158.0.8127.108,,,17-12-2026 02:43:46,17-12-2026 02:43:46,0.005s,PASSED
+to = new com.kms.katalon.core.testobject.TestObject(custom_object),Chrome 158.0.8127.108,,,17-12-2026 02:43:46,17-12-2026 02:43:46,0.001s,PASSED
+"to.addProperty(""xpath"", EQUALS, xpath)",Chrome 158.0.8127.108,,,17-12-2026 02:43:46,17-12-2026 02:43:46,0.000s,PASSED
+return to,Chrome 158.0.8127.108,,,17-12-2026 02:43:46,17-12-2026 02:43:46,0.001s,PASSED
+"waitForElementPresent(logoutBtn, 15)",Chrome 158.0.8127.108,,,17-12-2026 02:43:46,17-12-2026 02:43:46,0.011s,PASSED
+"logoutEl = findWebElement(logoutBtn, 10)",Chrome 158.0.8127.108,,,17-12-2026 02:43:46,17-12-2026 02:43:46,0.010s,PASSED
+"executeJavaScript(""arguments[0].click();"", Arrays.asList(logoutEl))",Chrome 158.0.8127.108,,,17-12-2026 02:43:46,17-12-2026 02:43:46,0.041s,PASSED
+delay(4),Chrome 158.0.8127.108,,,17-12-2026 02:43:46,17-12-2026 02:43:50,4.007s,PASSED
+"navigateToUrl(""https://open.spotify.com/collection/playlists"")",Chrome 158.0.8127.108,,,17-12-2026 02:43:50,17-12-2026 02:43:51,0.472s,PASSED
+delay(3),Chrome 158.0.8127.108,,,17-12-2026 02:43:51,17-12-2026 02:43:54,3.025s,PASSED
+refresh(),Chrome 158.0.8127.108,,,17-12-2026 02:43:54,17-12-2026 02:43:54,0.471s,PASSED
+delay(4),Chrome 158.0.8127.108,,,17-12-2026 02:43:54,17-12-2026 02:43:58,4.015s,PASSED
+"loginBtn = byXpath(""//button[@data-testid='login-button']"")",Chrome 158.0.8127.108,,,17-12-2026 02:43:58,17-12-2026 02:43:58,0.015s,PASSED
+to = new com.kms.katalon.core.testobject.TestObject(custom_object),Chrome 158.0.8127.108,,,17-12-2026 02:43:58,17-12-2026 02:43:58,0.000s,PASSED
+"to.addProperty(""xpath"", EQUALS, xpath)",Chrome 158.0.8127.108,,,17-12-2026 02:43:58,17-12-2026 02:43:58,0.002s,PASSED
+return to,Chrome 158.0.8127.108,,,17-12-2026 02:43:58,17-12-2026 02:43:58,0.002s,PASSED
+"verifyElementPresent(loginBtn, 15)",Chrome 158.0.8127.108,,,17-12-2026 02:43:58,17-12-2026 02:43:58,0.041s,PASSED
+"verifyTextNotPresent(""Liked Songs"", false)",Chrome 158.0.8127.108,,,17-12-2026 02:43:58,17-12-2026 02:43:59,0.370s,PASSED
+takeScreenshot(),Chrome 158.0.8127.108,,,17-12-2026 02:43:59,17-12-2026 02:43:59,0.531s,PASSED
+delay(2),Chrome 158.0.8127.108,,,17-12-2026 02:43:59,17-12-2026 02:44:01,2.011s,PASSED
+closeBrowser(),Chrome 158.0.8127.108,,,17-12-2026 02:44:01,17-12-2026 02:44:03,1.698s,PASSED
