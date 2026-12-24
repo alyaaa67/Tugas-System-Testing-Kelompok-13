@@ -1,0 +1,12 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_ALYA_UI_Playlist,Chrome 159.0.8154.113,,,24-12-2026 20:43:30,24-12-2026 20:53:06,9m - 35.427s,PASSED
+,,,,,,,
+Test Cases/ALY-UI-01_Create_Playlist,Chrome 159.0.8154.113,,,24-12-2026 20:43:30,24-12-2026 20:44:48,1m - 17.011s,PASSED
+,,,,,,,
+Test Cases/ALY-UI-02_Add_Track_1,Chrome 159.0.8154.113,,,24-12-2026 20:44:48,24-12-2026 20:46:52,2m - 4.665s,PASSED
+,,,,,,,
+Test Cases/ALY-UI-03_Add_Track_2,Chrome 159.0.8154.113,,,24-12-2026 20:46:52,24-12-2026 20:48:58,2m - 5.621s,PASSED
+,,,,,,,
+Test Cases/ALY-UI-04_Rename_Playlist,Chrome 159.0.8154.113,,,24-12-2026 20:48:58,24-12-2026 20:51:03,2m - 5.587s,PASSED
+,,,,,,,
+Test Cases/ALY-UI-05_Remove_And_Delete,Chrome 159.0.8154.113,,,24-12-2026 20:51:03,24-12-2026 20:53:05,2m - 1.053s,PASSED

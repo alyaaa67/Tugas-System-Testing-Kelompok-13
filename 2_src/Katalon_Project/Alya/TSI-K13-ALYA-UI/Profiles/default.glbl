@@ -6,14 +6,14 @@
    <defaultProfile>true</defaultProfile>
    <GlobalVariableEntity>
       <description></description>
-      <initValue>'[TSI-TEST]-ALYA-17122026'</initValue>
+      <initValue>'[TSI-TEST]-ALYA-24122026'</initValue>
       <name>playlistName</name>
       <protected>false</protected>
       <valueType>STRING</valueType>
    </GlobalVariableEntity>
    <GlobalVariableEntity>
       <description></description>
-      <initValue>'[TSI-TEST]-ALYA-17122026-rev'</initValue>
+      <initValue>'[TSI-TEST]-ALYA-24122026-rev'</initValue>
       <name>playlistNameRev</name>
       <protected>false</protected>
       <valueType>STRING</valueType>

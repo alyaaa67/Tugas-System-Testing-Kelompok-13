@@ -1,20 +1,265 @@
-import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
-import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
-import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
-import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
-import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
-import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
-import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
-import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
-import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
-import com.kms.katalon.core.model.FailureHandling as FailureHandling
-import com.kms.katalon.core.testcase.TestCase as TestCase
-import com.kms.katalon.core.testdata.TestData as TestData
-import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
-import com.kms.katalon.core.testobject.TestObject as TestObject
-import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.model.FailureHandling
+import com.kms.katalon.core.testobject.ConditionType
+import com.kms.katalon.core.testobject.TestObject
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
-import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
-import internal.GlobalVariable as GlobalVariable
-import org.openqa.selenium.Keys as Keys
+import internal.GlobalVariable
 
+TestObject byXpath(String name, String xpath) {
+	TestObject to = new TestObject(name)
+	to.addProperty('xpath', ConditionType.EQUALS, xpath)
+	return to
+}
+
+String markAddButton(String trackKeyword, String query) {
+	Object res = WebUI.executeJavaScript('''
+        const keyword = (arguments[0] || '').toLowerCase();
+        const tokens = (arguments[1] || '').toLowerCase().split(' ').filter(Boolean);
+        document.querySelectorAll('[data-katalon-add-target]').forEach(el => el.removeAttribute('data-katalon-add-target'));
+        const tracklist = document.querySelector('[data-testid="playlist-tracklist"]');
+        const buttons = Array.from(document.querySelectorAll('button')).filter(b => {
+            if (b.disabled) return false;
+            const r = b.getBoundingClientRect();
+            if (r.width === 0 || r.height === 0) return false;
+            if (tracklist && tracklist.contains(b)) return false;
+            const txt = (b.textContent || '').trim().toLowerCase();
+            const aria = (b.getAttribute('aria-label') || '').toLowerCase();
+            return txt === 'add' || txt === 'tambah' || aria.startsWith('add to playlist') || aria.includes('tambahkan ke playlist');
+        });
+        let bestBtn = null;
+        let bestScore = -1;
+        for (const b of buttons) {
+            let row = b.closest('[data-testid="tracklist-row"], [role="row"], [role="listitem"], li');
+            if (!row) {
+                let p = b.parentElement;
+                for (let i = 0; i < 4 && p && p !== document.body; i++) {
+                    const pText = (p.textContent || '');
+                    if (pText.length < 300 && pText.toLowerCase().includes(keyword)) {
+                        row = p;
+                        break;
+                    }
+                    p = p.parentElement;
+                }
+            }
+            if (!row) continue;
+            const rowText = (row.textContent || '').toLowerCase();
+            if (!keyword || !rowText.includes(keyword)) continue;
+            let score = 10;
+            for (const tok of tokens) {
+                if (rowText.includes(tok)) score += 5;
+            }
+            const txt = (b.textContent || '').trim().toLowerCase();
+            if (txt === 'add' || txt === 'tambah') score += 20;
+            if (score > bestScore) {
+                bestScore = score;
+                bestBtn = b;
+            }
+        }
+        if (!bestBtn) return 'NOT_FOUND';
+        bestBtn.scrollIntoView({block: 'center'});
+        bestBtn.setAttribute('data-katalon-add-target', 'true');
+        return 'FOUND:' + (bestBtn.textContent || '').trim();
+    ''', [trackKeyword, query])
+	return res != null ? res.toString() : 'NOT_FOUND'
+}
+
+boolean isTrackInPlaylist(String playlistName, String expectedTrack) {
+	Object res = WebUI.executeJavaScript('''
+        const pName = (arguments[0] || '').toLowerCase();
+        const expected = (arguments[1] || '').toLowerCase();
+        const isValidRow = (r) => {
+            if (r.getAttribute('role') === 'row' && r.getAttribute('data-testid') !== 'tracklist-row' && r.getAttribute('aria-rowindex') === '1') return false;
+            if (r.querySelector('input')) return false;
+            return (r.textContent || '').toLowerCase().includes(expected);
+        };
+        const tracklist = document.querySelector('[data-testid="playlist-tracklist"]');
+        if (tracklist) {
+            const rows = Array.from(tracklist.querySelectorAll('[data-testid="tracklist-row"], [role="row"]'));
+            if (rows.some(isValidRow)) return true;
+        }
+        const grids = Array.from(document.querySelectorAll('[role="grid"]'));
+        for (const g of grids) {
+            const label = (g.getAttribute('aria-label') || '').toLowerCase();
+            if (pName && label.includes(pName)) {
+                const rows = Array.from(g.querySelectorAll('[data-testid="tracklist-row"], [role="row"]'));
+                if (rows.some(isValidRow)) return true;
+            }
+        }
+        const searchEl = Array.from(document.querySelectorAll('section[data-testid="playlist-page"] input, main input')).find(inp => {
+            const p = (inp.getAttribute('placeholder') || '').toLowerCase();
+            return p.includes('songs') || p.includes('episodes') || p.includes('lagu') || inp.getAttribute('role') === 'searchbox';
+        });
+        if (searchEl) {
+            const allRows = Array.from(document.querySelectorAll('main [data-testid="tracklist-row"], main [role="row"]'));
+            if (allRows.some(r => {
+                if (r.contains(searchEl) || searchEl.contains(r)) return false;
+                const pos = r.compareDocumentPosition(searchEl);
+                return (pos & 4) !== 0 && isValidRow(r);
+            })) {
+                return true;
+            }
+            return false;
+        }
+        const page = document.querySelector('section[data-testid="playlist-page"]') || document.querySelector('main');
+        if (page) {
+            const cutoff = Array.from(page.querySelectorAll('h1, h2, h3, button')).find(el => {
+                const t = (el.textContent || '').trim().toLowerCase();
+                return t.includes("let's find something") || t === 'find more' || t === 'recommended' || t === 'disarankan' || t === 'cari lainnya';
+            });
+            const pageRows = Array.from(page.querySelectorAll('[data-testid="tracklist-row"], [role="row"]'));
+            if (pageRows.some(r => {
+                if (cutoff) {
+                    if (r.contains(cutoff) || cutoff.contains(r)) return false;
+                    const pos = r.compareDocumentPosition(cutoff);
+                    if ((pos & 4) === 0) return false;
+                }
+                return isValidRow(r);
+            })) {
+                return true;
+            }
+        }
+        return false;
+    ''', [playlistName, expectedTrack])
+	return Boolean.TRUE.equals(res)
+}
+
+void scrollToPlaylistTop() {
+	WebUI.executeJavaScript('''
+        const tracklist = document.querySelector('[data-testid="playlist-tracklist"]');
+        if (tracklist) {
+            tracklist.scrollIntoView({block: 'start'});
+        } else {
+            window.scrollTo(0, 0);
+        }
+    ''', null)
+	WebUI.delay(1)
+}
+
+WebUI.openBrowser('')
+WebUI.maximizeWindow()
+WebUI.navigateToUrl('https://open.spotify.com/')
+
+TestObject userProfile = byXpath('userProfile', "//button[@data-testid='user-widget-link'] | //*[@data-testid='user-widget-avatar']")
+WebUI.waitForElementVisible(userProfile, 120)
+WebUI.delay(2)
+
+String playlistName = GlobalVariable.playlistName
+String playlistResult = WebUI.executeJavaScript('''
+	const target = arguments[0];
+	const nodes = Array.from(document.querySelectorAll('a, p, span, div')).filter(el => {
+		const r = el.getBoundingClientRect();
+		if (r.width === 0 || r.height === 0) return false;
+		return Array.from(el.childNodes).some(n => n.nodeType === 3 && n.textContent.trim().includes(target));
+	});
+	if (!nodes.length) return 'NOT_FOUND';
+	const el = nodes[0];
+	el.scrollIntoView({block: 'center'});
+	const row = el.closest('[role="listitem"], [role="row"], li, [data-testid="rootlist-item"]') || el.parentElement;
+	const link = (row ? row.querySelector('a[href*="/playlist/"]') : null) || el.closest('a[href*="/playlist/"]');
+	if (link && link.href) return link.href;
+	const r = el.getBoundingClientRect();
+	const topEl = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2) || el;
+	topEl.dispatchEvent(new MouseEvent('mousedown', {bubbles: true, cancelable: true, view: window}));
+	topEl.dispatchEvent(new MouseEvent('mouseup', {bubbles: true, cancelable: true, view: window}));
+	topEl.click();
+	return 'CLICKED';
+''', [playlistName])
+
+if (playlistResult && playlistResult.startsWith('http')) {
+	WebUI.navigateToUrl(playlistResult)
+}
+WebUI.delay(3)
+
+if (!WebUI.getUrl().contains('/playlist/')) {
+	TestObject playlistRow = byXpath('playlistRow', "//*[@role='listitem' or @role='row' or self::li][contains(normalize-space(.), '${playlistName}')]")
+	if (WebUI.waitForElementVisible(playlistRow, 5, FailureHandling.OPTIONAL)) {
+		WebUI.click(playlistRow, FailureHandling.OPTIONAL)
+		WebUI.delay(3)
+	}
+}
+
+WebUI.verifyMatch(WebUI.getUrl(), '.*spotify\\.com/playlist/.*', true)
+
+TestObject searchInput = byXpath('searchInput', "//input[contains(@placeholder, 'Search for songs') or contains(@placeholder, 'songs or episodes') or contains(@placeholder, 'lagu')] | //section[@data-testid='playlist-page']//input[(@role='searchbox' or @type='search' or @type='text' or not(@type)) and not(contains(@placeholder, 'Filter')) and not(contains(@placeholder, 'Search in')) and not(contains(@placeholder, 'What do you want'))]")
+
+if (!WebUI.waitForElementVisible(searchInput, 5, FailureHandling.OPTIONAL)) {
+	WebUI.executeJavaScript('''
+		const btns = Array.from(document.querySelectorAll('button'));
+		const findMore = btns.find(b => b.textContent && b.textContent.trim().toLowerCase().includes('find more'));
+		if (findMore) {
+			findMore.scrollIntoView({block: 'center'});
+			findMore.click();
+		}
+	''', null)
+	WebUI.delay(2)
+}
+
+WebUI.waitForElementVisible(searchInput, 15)
+WebUI.scrollToElement(searchInput, 5, FailureHandling.OPTIONAL)
+WebUI.enhancedClick(searchInput)
+WebUI.clearText(searchInput)
+WebUI.setText(searchInput, GlobalVariable.track1Query)
+WebUI.delay(3)
+
+String markStatus = 'NOT_FOUND'
+for (int i = 0; i < 10; i++) {
+	markStatus = markAddButton(GlobalVariable.expectedTrack1, GlobalVariable.track1Query)
+	if (markStatus.startsWith('FOUND:')) {
+		break
+	}
+	WebUI.delay(1)
+}
+WebUI.verifyEqual(markStatus.startsWith('FOUND:'), true)
+WebUI.delay(1)
+
+TestObject exactBtnAdd = byXpath('exactBtnAdd', "//button[@data-katalon-add-target='true']")
+WebUI.click(exactBtnAdd, FailureHandling.OPTIONAL)
+
+boolean added = false
+for (int i = 0; i < 4; i++) {
+	WebUI.delay(1)
+	added = isTrackInPlaylist(playlistName, GlobalVariable.expectedTrack1)
+	if (added) {
+		break
+	}
+}
+
+if (!added) {
+	WebUI.executeJavaScript('''
+		const btn = document.querySelector('button[data-katalon-add-target="true"]');
+		if (btn) {
+			btn.scrollIntoView({block: 'center'});
+			btn.dispatchEvent(new MouseEvent('mousedown', {bubbles: true, cancelable: true, view: window}));
+			btn.dispatchEvent(new MouseEvent('mouseup', {bubbles: true, cancelable: true, view: window}));
+			btn.click();
+		}
+	''', null)
+	for (int i = 0; i < 4; i++) {
+		WebUI.delay(1)
+		added = isTrackInPlaylist(playlistName, GlobalVariable.expectedTrack1)
+		if (added) {
+			break
+		}
+	}
+}
+
+WebUI.verifyEqual(added, true)
+scrollToPlaylistTop()
+WebUI.takeScreenshot()
+
+WebUI.refresh()
+WebUI.waitForElementVisible(userProfile, 30)
+WebUI.delay(3)
+WebUI.verifyMatch(WebUI.getUrl(), '.*spotify\\.com/playlist/.*', true)
+
+boolean persistsAfterRefresh = false
+for (int i = 0; i < 8; i++) {
+	persistsAfterRefresh = isTrackInPlaylist(playlistName, GlobalVariable.expectedTrack1)
+	if (persistsAfterRefresh) {
+		break
+	}
+	WebUI.delay(1)
+}
+
+WebUI.verifyEqual(persistsAfterRefresh, true)
+scrollToPlaylistTop()
+WebUI.takeScreenshot()
